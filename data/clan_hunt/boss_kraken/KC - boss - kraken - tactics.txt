@@ -3,8 +3,11 @@
 "Ha már melee egység, akkor stormwitch, bone braker, lava golem, ha nincs elég ezekből akkor jöhetnek a további erős bossos egységek."
 "Imádja az alchekat és ahol vannak, onnan szedi fel a többit is, ezért kell teljesen balra tolni, mert akkor csak a közepéig kolbaszolnak el, így talán polip békén hagyja a leglenyegesebb jobb oldalt
 
+preset - [auto off][x1 speed]
+
 ***v1***
 04:55 - [Anavin skill] amint lehet
+04:45 - [Anavin skill] amint lehet
 04:39 - [cannon] amikor a polip balról keresztbe nyúl
 04:24 - [cannon] mielőtt az 1. skill (csáp) betöltene
 04:13 - [cannon] mielőtt az 3. skill (hordó) betöltene
@@ -26,7 +29,6 @@
 00:12 - [cannon] amint lehet
 00:02 - [cannon] amint lehet
 
-preset - [auto off][x1 speed]
 ***v2***
 04:55 - [Anavin skill] amint lehet
 04:39 - [cannon] amikor a polip balról teljesen keresztbe nyúl
