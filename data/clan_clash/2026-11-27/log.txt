@@ -1,0 +1,346 @@
+
+Processing folder (convert / crops): C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-11-27 (48 PNGs, missing only) [cache: beforeRun=true, beforeEachCall=true]
+	[Cache] Cleared before run: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+
+[Processing] Screenshot_2026.11.27_01.19.55.342.png
+	[LLM crops] Screenshot_2026.11.27_01.19.55.342.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[LLM crops] power=6346578 name="TAB CozZ" latin="TAB CozZ" (19.0s)
+	[Conversion] -> 006_346_578-TAB_CozZ.webp
+
+[Processing] Screenshot_2026.11.27_01.20.05.792.png
+	[LLM crops] Screenshot_2026.11.27_01.20.05.792.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9980240 name="Николай" latin="Nikolay" (10.9s)
+	[Conversion] -> 009_980_240-Nikolay.webp
+
+[Processing] Screenshot_2026.11.27_01.20.17.343.png
+	[LLM crops] Screenshot_2026.11.27_01.20.17.343.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=2893987 name="Пекарь" latin="Pekar'" (10.1s)
+	[Conversion] -> 002_893_987-Pekar%27.webp
+
+[Processing] Screenshot_2026.11.27_01.20.54.809.png
+	[LLM crops] Screenshot_2026.11.27_01.20.54.809.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=4407779 name="брат" latin="brat" (10.5s)
+	[Conversion] -> 004_407_779-brat.webp
+
+[Processing] Screenshot_2026.11.27_01.21.07.242.png
+	[LLM crops] Screenshot_2026.11.27_01.21.07.242.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=4463749 name="ИнгвариЦЗ" latin="IngvariCZ" (11.1s)
+	[Conversion] -> 004_463_749-IngvariCZ.webp
+
+[Processing] Screenshot_2026.11.27_01.21.27.841.png
+	[LLM crops] Screenshot_2026.11.27_01.21.27.841.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9258765 name="Алибабаевич CZ" latin="Alibabae维奇 CZ" (11.4s)
+	[Conversion] -> 009_258_765-Alibabae_CZ.webp
+
+[Processing] Screenshot_2026.11.27_01.21.43.291.png
+	[LLM crops] Screenshot_2026.11.27_01.21.43.291.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=12242226 name="Даба" latin="Daba" (9.7s)
+	[Conversion] -> 012_242_226-Daba.webp
+
+[Processing] Screenshot_2026.11.27_01.22.37.975.png
+	[LLM crops] Screenshot_2026.11.27_01.22.37.975.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=3793612 name="Doc" latin="Doc" (8.9s)
+	[Conversion] -> 003_793_612-Doc.webp
+
+[Processing] Screenshot_2026.11.27_01.23.30.858.png
+	[LLM crops] Screenshot_2026.11.27_01.23.30.858.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=2827810 name="ΑΕΑ" latin="AEA" (8.3s)
+	[Conversion] -> 002_827_810-AEA.webp
+
+[Processing] Screenshot_2026.11.27_01.23.48.841.png
+	[LLM crops] Screenshot_2026.11.27_01.23.48.841.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=1735859 name="ALP COIOZ" latin="ALP COIOZ" (11.1s)
+	[Conversion] -> 001_735_859-ALP_COIOZ.webp
+
+[Processing] Screenshot_2026.11.27_01.24.29.458.png
+	[LLM crops] Screenshot_2026.11.27_01.24.29.458.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=2091192 name="joseph5" latin="joseph5" (10.2s)
+	[Conversion] -> 002_091_192-joseph5.webp
+
+[Processing] Screenshot_2026.11.27_01.24.43.525.png
+	[LLM crops] Screenshot_2026.11.27_01.24.43.525.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=3930203 name="Balu" latin="Balu" (9.7s)
+	[Conversion] -> 003_930_203-Balu.webp
+
+[Processing] Screenshot_2026.11.27_01.24.56.241.png
+	[LLM crops] Screenshot_2026.11.27_01.24.56.241.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=1631389 name="den@888*CZ*" latin="den@888*CZ*" (11.0s)
+	[Conversion] -> 001_631_389-den_888%2ACZ%2A.webp
+
+[Processing] Screenshot_2026.11.27_01.25.17.791.png
+	[LLM crops] Screenshot_2026.11.27_01.25.17.791.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=1361574 name="Эльдорадро2" latin="El'doradro2" (9.6s)
+	[Conversion] -> 001_361_574-El%27doradro2.webp
+
+[Processing] Screenshot_2026.11.27_01.25.36.492.png
+	[LLM crops] Screenshot_2026.11.27_01.25.36.492.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=1035254 name="PYC [CZ]" latin="PYC [CZ]" (9.8s)
+	[Conversion] -> 001_035_254-PYC_[CZ].webp
+
+[Processing] Screenshot_2026.11.27_01.25.55.758.png
+	[LLM crops] Screenshot_2026.11.27_01.25.55.758.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=1905173 name="не адыйкат82rus" latin="ne adyikat82rus" (10.3s)
+	[Conversion] -> 001_905_173-ne_adyikat82rus.webp
+
+[Processing] Screenshot_2026.11.27_01.26.32.275.png
+	[LLM crops] Screenshot_2026.11.27_01.26.32.275.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=2094198 name="MarlBoro" latin="MarlBoro" (9.0s)
+	[Conversion] -> 002_094_198-MarlBoro.webp
+
+[Processing] Screenshot_2026.11.27_01.26.46.391.png
+	[LLM crops] Screenshot_2026.11.27_01.26.46.391.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=2253803 name="БЕС ! Венцы!" latin="BES! Venets!" (9.4s)
+	[Conversion] -> 002_253_803-BES_Venets.webp
+
+[Processing] Screenshot_2026.11.27_01.27.01.491.png
+	[LLM crops] Screenshot_2026.11.27_01.27.01.491.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=2169982 name="(Z)loi35rus" latin="(Z)loi35rus" (10.3s)
+	[Conversion] -> 002_169_982-Z_loi35rus.webp
+
+[Processing] Screenshot_2026.11.27_01.27.14.691.png
+	[LLM crops] Screenshot_2026.11.27_01.27.14.691.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=3086177 name="topograff" latin="topograff" (9.9s)
+	[Conversion] -> 003_086_177-topograff.webp
+
+[Processing] Screenshot_2026.11.27_01.27.30.841.png
+	[LLM crops] Screenshot_2026.11.27_01.27.30.841.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=1207312 name="Krovelschik" latin="Krovelschik" (10.3s)
+	[Conversion] -> 001_207_312-Krovelschik.webp
+
+[Processing] Screenshot_2026.11.27_01.27.56.808.png
+	[LLM crops] Screenshot_2026.11.27_01.27.56.808.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=635008 name="Koba" latin="Koba" (8.9s)
+	[Conversion] -> 000_635_008-Koba.webp
+
+[Processing] Screenshot_2026.11.27_01.28.13.491.png
+	[LLM crops] Screenshot_2026.11.27_01.28.13.491.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=1013996 name="Малыш" latin="Malish" (9.0s)
+	[Conversion] -> 001_013_996-Malish.webp
+
+[Processing] Screenshot_2026.11.27_01.28.33.625.png
+	[LLM crops] Screenshot_2026.11.27_01.28.33.625.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=1073476 name="Димон" latin="Dimon" (8.8s)
+	[Conversion] -> 001_073_476-Dimon.webp
+
+[Processing] Screenshot_2026.11.27_01.29.46.941.png
+	[LLM crops] Screenshot_2026.11.27_01.29.46.941.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=635108 name="Serjic★CZ★" latin="Serjic★CZ★" (10.3s)
+	[Conversion] -> 000_635_108-Serjic_CZ.webp
+
+[Processing] Screenshot_2026.11.27_01.34.03.258.png
+	[LLM crops] Screenshot_2026.11.27_01.34.03.258.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9123279 name="Деа Денис" latin="Dea Denis" (10.6s)
+	[Conversion] -> 009_123_279-Dea_Denis.webp
+
+[Processing] Screenshot_2026.11.27_01.34.24.191.png
+	[LLM crops] Screenshot_2026.11.27_01.34.24.191.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8679669 name="ОлегАм" latin="OlegAm" (8.9s)
+	[Conversion] -> 008_679_669-OlegAm.webp
+
+[Processing] Screenshot_2026.11.27_01.34.44.075.png
+	[LLM crops] Screenshot_2026.11.27_01.34.44.075.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9073696 name="★Super★" latin="★Super★" (8.7s)
+	[Conversion] -> 009_073_696-Super.webp
+
+[Processing] Screenshot_2026.11.27_01.35.07.658.png
+	[LLM crops] Screenshot_2026.11.27_01.35.07.658.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8019047 name="(z) xxx" latin="(z) xxx" (8.6s)
+	[Conversion] -> 008_019_047-z_xxx.webp
+
+[Processing] Screenshot_2026.11.27_01.35.50.475.png
+	[LLM crops] Screenshot_2026.11.27_01.35.50.475.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8829595 name="T.600® CZ" latin="T.600® CZ" (11.3s)
+	[Conversion] -> 008_829_595-T.600_CZ.webp
+
+[Processing] Screenshot_2026.11.27_01.36.13.025.png
+	[LLM crops] Screenshot_2026.11.27_01.36.13.025.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=6381044 name="[Z] Techno" latin="[Z] Techno" (8.6s)
+	[Conversion] -> 006_381_044-[Z]_Techno.webp
+
+[Processing] Screenshot_2026.11.27_01.36.34.691.png
+	[LLM crops] Screenshot_2026.11.27_01.36.34.691.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=7026344 name="Князь★CZ★" latin="Knyaz★CZ★" (9.8s)
+	[Conversion] -> 007_026_344-Knyaz_CZ.webp
+
+[Processing] Screenshot_2026.11.27_01.36.53.108.png
+	[LLM crops] Screenshot_2026.11.27_01.36.53.108.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=6156506 name="Акакий(Z)" latin="Akakiy(Z)" (8.9s)
+	[Conversion] -> 006_156_506-Akakiy_Z.webp
+
+[Processing] Screenshot_2026.11.27_01.37.08.541.png
+	[LLM crops] Screenshot_2026.11.27_01.37.08.541.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9791690 name="[Z] Рыжий" latin="[Z] Ryzhii" (9.2s)
+	[Conversion] -> 009_791_690-[Z]_Ryzhii.webp
+
+[Processing] Screenshot_2026.11.27_01.37.26.391.png
+	[LLM crops] Screenshot_2026.11.27_01.37.26.391.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=5921690 name="кидем [Z]" latin="kidem [Z]" (8.8s)
+	[Conversion] -> 005_921_690-kidem_[Z].webp
+
+[Processing] Screenshot_2026.11.27_01.37.44.724.png
+	[LLM crops] Screenshot_2026.11.27_01.37.44.724.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8635770 name="Amkar Perm’CoюZ" latin="Amkar Perm’CoюZ" (9.7s)
+	[Conversion] -> 008_635_770-Amkar_Perm_Co_Z.webp
+
+[Processing] Screenshot_2026.11.27_01.38.00.791.png
+	[LLM crops] Screenshot_2026.11.27_01.38.00.791.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9233314 name="Смайл)" latin="Smail)" (8.2s)
+	[Conversion] -> 009_233_314-Smail.webp
+
+[Processing] Screenshot_2026.11.27_01.38.14.608.png
+	[LLM crops] Screenshot_2026.11.27_01.38.14.608.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=1007112 name="пекк" latin="pekk" (8.3s)
+	[Conversion] -> 001_007_112-pekk.webp
+
+[Processing] Screenshot_2026.11.27_01.38.35.108.png
+	[LLM crops] Screenshot_2026.11.27_01.38.35.108.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=3829772 name="oleg (7.62)" latin="oleg (7.62)" (9.7s)
+	[Conversion] -> 003_829_772-oleg_7.62.webp
+
+[Processing] Screenshot_2026.11.27_01.38.51.841.png
+	[LLM crops] Screenshot_2026.11.27_01.38.51.841.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8309148 name="Виталий★CZ★" latin="Vitaliy★CZ★" (10.7s)
+	[Conversion] -> 008_309_148-Vitaliy_CZ.webp
+
+[Processing] Screenshot_2026.11.27_01.39.10.258.png
+	[LLM crops] Screenshot_2026.11.27_01.39.10.258.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9442181 name="Миро́войCZ" latin="MirovoyCZ" (9.7s)
+	[Conversion] -> 009_442_181-MirovoyCZ.webp
+
+[Processing] Screenshot_2026.11.27_01.39.34.125.png
+	[LLM crops] Screenshot_2026.11.27_01.39.34.125.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8827696 name="Surtur" latin="Surtur" (9.9s)
+	[Conversion] -> 008_827_696-Surtur.webp
+
+[Processing] Screenshot_2026.11.27_01.39.55.941.png
+	[LLM crops] Screenshot_2026.11.27_01.39.55.941.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9169621 name="★KURD★" latin="★KURD★" (10.6s)
+	[Conversion] -> 009_169_621-KURD.webp
+
+[Processing] Screenshot_2026.11.27_01.40.10.558.png
+	[LLM crops] Screenshot_2026.11.27_01.40.10.558.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=3940284 name="ХЛЫСТ★СЗ★" latin="KLYST★CS★" (12.8s)
+	[Conversion] -> 003_940_284-KLYST_CS.webp
+
+[Processing] Screenshot_2026.11.27_01.40.23.725.png
+	[LLM crops] Screenshot_2026.11.27_01.40.23.725.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=5485103 name="DA MIR" latin="DA MIR" (10.6s)
+	[Conversion] -> 005_485_103-DA_MIR.webp
+
+[Processing] Screenshot_2026.11.27_01.40.36.791.png
+	[LLM crops] Screenshot_2026.11.27_01.40.36.791.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=10110812 name="orlovcar" latin="orlovcar" (10.8s)
+	[Conversion] -> 010_110_812-orlovcar.webp
+
+[Processing] Screenshot_2026.11.27_01.40.48.908.png
+	[LLM crops] Screenshot_2026.11.27_01.40.48.908.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9163843 name="Владька★Союз★" latin="Vlad'ka★Soiuz★" (12.3s)
+	[Conversion] -> 009_163_843-Vlad%27ka_Soiuz.webp
+
+[Processing] Screenshot_2026.11.27_01.40.59.341.png
+	[LLM crops] Screenshot_2026.11.27_01.40.59.341.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=7855150 name="Мирная" latin="Mirnaya" (9.3s)
+	[Conversion] -> 007_855_150-Mirnaya.webp
+	[Data] saved data.json
+
+Done (convert / crops): 48 new (LLM), 0 from map only, 0 skipped (complete), 0 failed. LLM min/median/max: 8.2s / 9.8s / 19.0s
+Store: per-folder data.json
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-11-27\index.html
+Repo path: data/clan_clash/2026-11-27
+Extensions: .webp
+Total images in the table: 48
