@@ -17,15 +17,6 @@
     "canonical": "009_980_240-Nikolay.webp",
     "extractedAt": "2026-11-27T00:46:37.817Z"
   },
-  "Screenshot_2026.11.27_01.20.17.343.png": {
-    "name": "Пекарь",
-    "nameLatin": "Pekar'",
-    "power": 2893987,
-    "language": "Russian",
-    "processingMs": 10078,
-    "canonical": "002_893_987-Pekar%27.webp",
-    "extractedAt": "2026-11-27T00:46:48.323Z"
-  },
   "Screenshot_2026.11.27_01.20.54.809.png": {
     "name": "брат",
     "nameLatin": "brat",
@@ -430,5 +421,14 @@
     "processingMs": 9262,
     "canonical": "007_855_150-Mirnaya.webp",
     "extractedAt": "2026-11-27T00:54:27.193Z"
+  },
+  "Screenshot_2026.11.27_02.00.52.275.png": {
+    "name": "Пекарь",
+    "nameLatin": "Pekar'",
+    "power": 2893987,
+    "language": "Russian",
+    "processingMs": 8162,
+    "canonical": "002_893_987-Pekar%27.webp",
+    "extractedAt": "2026-11-27T01:45:15.665Z"
   }
 }

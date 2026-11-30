@@ -344,3 +344,221 @@ Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026
 Repo path: data/clan_clash/2026-11-27
 Extensions: .webp
 Total images in the table: 48
+
+Processing folder (convert / crops): C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-11-27 (48 PNGs, missing only) [cache: beforeRun=true, beforeEachCall=true]
+	[Cache] Cleared before run: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+
+[Skip] Screenshot_2026.11.27_01.19.55.342.png — WebP exists: 006_346_578-TAB_CozZ.webp
+
+[Skip] Screenshot_2026.11.27_01.20.05.792.png — WebP exists: 009_980_240-Nikolay.webp
+
+[Skip] Screenshot_2026.11.27_01.20.17.343.png — WebP exists: 002_893_987-Pekar%27.webp
+
+[Skip] Screenshot_2026.11.27_01.20.54.809.png — WebP exists: 004_407_779-brat.webp
+
+[Skip] Screenshot_2026.11.27_01.21.07.242.png — WebP exists: 004_463_749-IngvariCZ.webp
+
+[Skip] Screenshot_2026.11.27_01.21.27.841.png — WebP exists: 009_258_765-Alibabae_CZ.webp
+
+[Skip] Screenshot_2026.11.27_01.21.43.291.png — WebP exists: 012_242_226-Daba.webp
+
+[Skip] Screenshot_2026.11.27_01.22.37.975.png — WebP exists: 003_793_612-Doc.webp
+
+[Skip] Screenshot_2026.11.27_01.23.30.858.png — WebP exists: 002_827_810-AEA.webp
+
+[Skip] Screenshot_2026.11.27_01.23.48.841.png — WebP exists: 001_735_859-ALP_COIOZ.webp
+
+[Skip] Screenshot_2026.11.27_01.24.29.458.png — WebP exists: 002_091_192-joseph5.webp
+
+[Skip] Screenshot_2026.11.27_01.24.43.525.png — WebP exists: 003_930_203-Balu.webp
+
+[Skip] Screenshot_2026.11.27_01.24.56.241.png — WebP exists: 001_631_389-den_888%2ACZ%2A.webp
+
+[Skip] Screenshot_2026.11.27_01.25.17.791.png — WebP exists: 001_361_574-El%27doradro2.webp
+
+[Skip] Screenshot_2026.11.27_01.25.36.492.png — WebP exists: 001_035_254-PYC_[CZ].webp
+
+[Skip] Screenshot_2026.11.27_01.25.55.758.png — WebP exists: 001_905_173-ne_adyikat82rus.webp
+
+[Skip] Screenshot_2026.11.27_01.26.32.275.png — WebP exists: 002_094_198-MarlBoro.webp
+
+[Skip] Screenshot_2026.11.27_01.26.46.391.png — WebP exists: 002_253_803-BES_Venets.webp
+
+[Skip] Screenshot_2026.11.27_01.27.01.491.png — WebP exists: 002_169_982-Z_loi35rus.webp
+
+[Skip] Screenshot_2026.11.27_01.27.14.691.png — WebP exists: 003_086_177-topograff.webp
+
+[Skip] Screenshot_2026.11.27_01.27.30.841.png — WebP exists: 001_207_312-Krovelschik.webp
+
+[Skip] Screenshot_2026.11.27_01.27.56.808.png — WebP exists: 000_635_008-Koba.webp
+
+[Skip] Screenshot_2026.11.27_01.28.13.491.png — WebP exists: 001_013_996-Malish.webp
+
+[Skip] Screenshot_2026.11.27_01.28.33.625.png — WebP exists: 001_073_476-Dimon.webp
+
+[Skip] Screenshot_2026.11.27_01.29.46.941.png — WebP exists: 000_635_108-Serjic_CZ.webp
+
+[Skip] Screenshot_2026.11.27_01.34.03.258.png — WebP exists: 009_123_279-Dea_Denis.webp
+
+[Skip] Screenshot_2026.11.27_01.34.24.191.png — WebP exists: 008_679_669-OlegAm.webp
+
+[Skip] Screenshot_2026.11.27_01.34.44.075.png — WebP exists: 009_073_696-Super.webp
+
+[Skip] Screenshot_2026.11.27_01.35.07.658.png — WebP exists: 008_019_047-z_xxx.webp
+
+[Skip] Screenshot_2026.11.27_01.35.50.475.png — WebP exists: 008_829_595-T.600_CZ.webp
+
+[Skip] Screenshot_2026.11.27_01.36.13.025.png — WebP exists: 006_381_044-[Z]_Techno.webp
+
+[Skip] Screenshot_2026.11.27_01.36.34.691.png — WebP exists: 007_026_344-Knyaz_CZ.webp
+
+[Skip] Screenshot_2026.11.27_01.36.53.108.png — WebP exists: 006_156_506-Akakiy_Z.webp
+
+[Skip] Screenshot_2026.11.27_01.37.08.541.png — WebP exists: 009_791_690-[Z]_Ryzhii.webp
+
+[Skip] Screenshot_2026.11.27_01.37.26.391.png — WebP exists: 005_921_690-kidem_[Z].webp
+
+[Skip] Screenshot_2026.11.27_01.37.44.724.png — WebP exists: 008_635_770-Amkar_Perm_Co_Z.webp
+
+[Skip] Screenshot_2026.11.27_01.38.00.791.png — WebP exists: 009_233_314-Smail.webp
+
+[Skip] Screenshot_2026.11.27_01.38.14.608.png — WebP exists: 001_007_112-pekk.webp
+
+[Skip] Screenshot_2026.11.27_01.38.35.108.png — WebP exists: 003_829_772-oleg_7.62.webp
+
+[Skip] Screenshot_2026.11.27_01.38.51.841.png — WebP exists: 008_309_148-Vitaliy_CZ.webp
+
+[Skip] Screenshot_2026.11.27_01.39.10.258.png — WebP exists: 009_442_181-MirovoyCZ.webp
+
+[Skip] Screenshot_2026.11.27_01.39.34.125.png — WebP exists: 008_827_696-Surtur.webp
+
+[Skip] Screenshot_2026.11.27_01.39.55.941.png — WebP exists: 009_169_621-KURD.webp
+
+[Skip] Screenshot_2026.11.27_01.40.10.558.png — WebP exists: 003_940_284-KLYST_CS.webp
+
+[Skip] Screenshot_2026.11.27_01.40.23.725.png — WebP exists: 005_485_103-DA_MIR.webp
+
+[Skip] Screenshot_2026.11.27_01.40.36.791.png — WebP exists: 010_110_812-orlovcar.webp
+
+[Skip] Screenshot_2026.11.27_01.40.48.908.png — WebP exists: 009_163_843-Vlad%27ka_Soiuz.webp
+
+[Skip] Screenshot_2026.11.27_01.40.59.341.png — WebP exists: 007_855_150-Mirnaya.webp
+
+Done (convert / crops): 0 new (LLM), 0 from map only, 48 skipped (complete), 0 failed.
+Store: per-folder data.json
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-11-27\index.html
+Repo path: data/clan_clash/2026-11-27
+Extensions: .webp
+Total images in the table: 48
+
+Processing folder (convert / crops): C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-11-27 (48 PNGs, missing only) [cache: beforeRun=true, beforeEachCall=true]
+	[Cache] Cleared before run: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+
+[Skip] Screenshot_2026.11.27_01.19.55.342.png — WebP exists: 006_346_578-TAB_CozZ.webp
+
+[Skip] Screenshot_2026.11.27_01.20.05.792.png — WebP exists: 009_980_240-Nikolay.webp
+
+[Skip] Screenshot_2026.11.27_01.20.54.809.png — WebP exists: 004_407_779-brat.webp
+
+[Skip] Screenshot_2026.11.27_01.21.07.242.png — WebP exists: 004_463_749-IngvariCZ.webp
+
+[Skip] Screenshot_2026.11.27_01.21.27.841.png — WebP exists: 009_258_765-Alibabae_CZ.webp
+
+[Skip] Screenshot_2026.11.27_01.21.43.291.png — WebP exists: 012_242_226-Daba.webp
+
+[Skip] Screenshot_2026.11.27_01.22.37.975.png — WebP exists: 003_793_612-Doc.webp
+
+[Skip] Screenshot_2026.11.27_01.23.30.858.png — WebP exists: 002_827_810-AEA.webp
+
+[Skip] Screenshot_2026.11.27_01.23.48.841.png — WebP exists: 001_735_859-ALP_COIOZ.webp
+
+[Skip] Screenshot_2026.11.27_01.24.29.458.png — WebP exists: 002_091_192-joseph5.webp
+
+[Skip] Screenshot_2026.11.27_01.24.43.525.png — WebP exists: 003_930_203-Balu.webp
+
+[Skip] Screenshot_2026.11.27_01.24.56.241.png — WebP exists: 001_631_389-den_888%2ACZ%2A.webp
+
+[Skip] Screenshot_2026.11.27_01.25.17.791.png — WebP exists: 001_361_574-El%27doradro2.webp
+
+[Skip] Screenshot_2026.11.27_01.25.36.492.png — WebP exists: 001_035_254-PYC_[CZ].webp
+
+[Skip] Screenshot_2026.11.27_01.25.55.758.png — WebP exists: 001_905_173-ne_adyikat82rus.webp
+
+[Skip] Screenshot_2026.11.27_01.26.32.275.png — WebP exists: 002_094_198-MarlBoro.webp
+
+[Skip] Screenshot_2026.11.27_01.26.46.391.png — WebP exists: 002_253_803-BES_Venets.webp
+
+[Skip] Screenshot_2026.11.27_01.27.01.491.png — WebP exists: 002_169_982-Z_loi35rus.webp
+
+[Skip] Screenshot_2026.11.27_01.27.14.691.png — WebP exists: 003_086_177-topograff.webp
+
+[Skip] Screenshot_2026.11.27_01.27.30.841.png — WebP exists: 001_207_312-Krovelschik.webp
+
+[Skip] Screenshot_2026.11.27_01.27.56.808.png — WebP exists: 000_635_008-Koba.webp
+
+[Skip] Screenshot_2026.11.27_01.28.13.491.png — WebP exists: 001_013_996-Malish.webp
+
+[Skip] Screenshot_2026.11.27_01.28.33.625.png — WebP exists: 001_073_476-Dimon.webp
+
+[Skip] Screenshot_2026.11.27_01.29.46.941.png — WebP exists: 000_635_108-Serjic_CZ.webp
+
+[Skip] Screenshot_2026.11.27_01.34.03.258.png — WebP exists: 009_123_279-Dea_Denis.webp
+
+[Skip] Screenshot_2026.11.27_01.34.24.191.png — WebP exists: 008_679_669-OlegAm.webp
+
+[Skip] Screenshot_2026.11.27_01.34.44.075.png — WebP exists: 009_073_696-Super.webp
+
+[Skip] Screenshot_2026.11.27_01.35.07.658.png — WebP exists: 008_019_047-z_xxx.webp
+
+[Skip] Screenshot_2026.11.27_01.35.50.475.png — WebP exists: 008_829_595-T.600_CZ.webp
+
+[Skip] Screenshot_2026.11.27_01.36.13.025.png — WebP exists: 006_381_044-[Z]_Techno.webp
+
+[Skip] Screenshot_2026.11.27_01.36.34.691.png — WebP exists: 007_026_344-Knyaz_CZ.webp
+
+[Skip] Screenshot_2026.11.27_01.36.53.108.png — WebP exists: 006_156_506-Akakiy_Z.webp
+
+[Skip] Screenshot_2026.11.27_01.37.08.541.png — WebP exists: 009_791_690-[Z]_Ryzhii.webp
+
+[Skip] Screenshot_2026.11.27_01.37.26.391.png — WebP exists: 005_921_690-kidem_[Z].webp
+
+[Skip] Screenshot_2026.11.27_01.37.44.724.png — WebP exists: 008_635_770-Amkar_Perm_Co_Z.webp
+
+[Skip] Screenshot_2026.11.27_01.38.00.791.png — WebP exists: 009_233_314-Smail.webp
+
+[Skip] Screenshot_2026.11.27_01.38.14.608.png — WebP exists: 001_007_112-pekk.webp
+
+[Skip] Screenshot_2026.11.27_01.38.35.108.png — WebP exists: 003_829_772-oleg_7.62.webp
+
+[Skip] Screenshot_2026.11.27_01.38.51.841.png — WebP exists: 008_309_148-Vitaliy_CZ.webp
+
+[Skip] Screenshot_2026.11.27_01.39.10.258.png — WebP exists: 009_442_181-MirovoyCZ.webp
+
+[Skip] Screenshot_2026.11.27_01.39.34.125.png — WebP exists: 008_827_696-Surtur.webp
+
+[Skip] Screenshot_2026.11.27_01.39.55.941.png — WebP exists: 009_169_621-KURD.webp
+
+[Skip] Screenshot_2026.11.27_01.40.10.558.png — WebP exists: 003_940_284-KLYST_CS.webp
+
+[Skip] Screenshot_2026.11.27_01.40.23.725.png — WebP exists: 005_485_103-DA_MIR.webp
+
+[Skip] Screenshot_2026.11.27_01.40.36.791.png — WebP exists: 010_110_812-orlovcar.webp
+
+[Skip] Screenshot_2026.11.27_01.40.48.908.png — WebP exists: 009_163_843-Vlad%27ka_Soiuz.webp
+
+[Skip] Screenshot_2026.11.27_01.40.59.341.png — WebP exists: 007_855_150-Mirnaya.webp
+
+[Processing] Screenshot_2026.11.27_02.00.52.275.png
+	[LLM crops] Screenshot_2026.11.27_02.00.52.275.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[LLM crops] power=2893987 name="Пекарь" latin="Pekar'" (8.2s)
+	[Skip] WebP already exists: 002_893_987-Pekar%27.webp
+	[Data] saved data.json
+
+Done (convert / crops): 0 new (LLM), 0 from map only, 48 skipped (complete), 0 failed. LLM min/median/max: 8.2s / 8.2s / 8.2s
+Store: per-folder data.json
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-11-27\index.html
+Repo path: data/clan_clash/2026-11-27
+Extensions: .webp
+Total images in the table: 48
