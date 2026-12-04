@@ -1,0 +1,325 @@
+
+Processing folder (convert / crops): C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04 (45 PNGs, missing only) [cache: beforeRun=true, beforeEachCall=true]
+	[Cache] Cleared before run: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+
+[Processing] Screenshot_2026.12.04_01.56.23.732.png
+	[LLM crops] Screenshot_2026.12.04_01.56.23.732.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[LLM crops] power=11052330 name="ALANINTI" latin="ALANINTI" (10.7s)
+	[Conversion] -> 011_052_330-ALANINTI.webp
+
+[Processing] Screenshot_2026.12.04_01.56.32.615.png
+	[LLM crops] Screenshot_2026.12.04_01.56.32.615.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=10388300 name="Requiemnti" latin="Requiemnti" (8.1s)
+	[Conversion] -> 010_388_300-Requiemnti.webp
+
+[Processing] Screenshot_2026.12.04_01.56.41.915.png
+	[LLM crops] Screenshot_2026.12.04_01.56.41.915.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=6496294 name="Adam® NTI" latin="Adam® NTI" (7.9s)
+	[Conversion] -> 006_496_294-Adam_NTI.webp
+
+[Processing] Screenshot_2026.12.04_01.56.53.115.png
+	[LLM crops] Screenshot_2026.12.04_01.56.53.115.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=4728004 name="BlackLion NTI" latin="BlackLion NTI" (8.2s)
+	[Conversion] -> 004_728_004-BlackLion_NTI.webp
+
+[Processing] Screenshot_2026.12.04_01.57.10.116.png
+	[LLM crops] Screenshot_2026.12.04_01.57.10.116.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=3049839 name="Billi| [NTI]" latin="Billi| [NTI]" (8.0s)
+	[Conversion] -> 003_049_839-Billi%7C_[NTI].webp
+
+[Processing] Screenshot_2026.12.04_02.04.57.248.png
+	[LLM crops] Screenshot_2026.12.04_02.04.57.248.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=3639696 name="Archetto {NT}" latin="Archetto {NT}" (7.3s)
+	[Conversion] -> 003_639_696-Archetto_NT.webp
+
+[Processing] Screenshot_2026.12.04_02.05.14.282.png
+	[LLM crops] Screenshot_2026.12.04_02.05.14.282.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8005601 name="Parmy-NTI" latin="Parmy-NTI" (7.5s)
+	[Conversion] -> 008_005_601-Parmy-NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.05.43.397.png
+	[LLM crops] Screenshot_2026.12.04_02.05.43.397.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=3326616 name="SAINIS NTI" latin="SAINIS NTI" (7.5s)
+	[Conversion] -> 003_326_616-SAINIS_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.05.52.214.png
+	[LLM crops] Screenshot_2026.12.04_02.05.52.214.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=4820834 name="Mbrunz- -NTI" latin="Mbrunz- -NTI" (8.3s)
+	[Conversion] -> 004_820_834-Mbrunz-_-NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.06.06.114.png
+	[LLM crops] Screenshot_2026.12.04_02.06.06.114.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=6549499 name="gebr| NTI" latin="gebr| NTI" (7.5s)
+	[Conversion] -> 006_549_499-gebr%7C_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.06.21.797.png
+	[LLM crops] Screenshot_2026.12.04_02.06.21.797.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=5601485 name="BCHYXND" latin="BCHYXND" (7.5s)
+	[Conversion] -> 005_601_485-BCHYXND.webp
+
+[Processing] Screenshot_2026.12.04_02.06.37.214.png
+	[LLM crops] Screenshot_2026.12.04_02.06.37.214.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=7113342 name="BRUSS KIT" latin="BRUSS KIT" (7.5s)
+	[Conversion] -> 007_113_342-BRUSS_KIT.webp
+
+[Processing] Screenshot_2026.12.04_02.06.49.247.png
+	[LLM crops] Screenshot_2026.12.04_02.06.49.247.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=3096094 name="Di&go NTI" latin="Di&go NTI" (7.5s)
+	[Conversion] -> 003_096_094-Di_go_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.07.12.248.png
+	[LLM crops] Screenshot_2026.12.04_02.07.12.248.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=1515446 name="Fury NTi" latin="Fury NTi" (7.2s)
+	[Conversion] -> 001_515_446-Fury_NTi.webp
+
+[Processing] Screenshot_2026.12.04_02.07.27.965.png
+	[LLM crops] Screenshot_2026.12.04_02.07.27.965.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=787053 name="Dome [NTI]" latin="Dome [NTI]" (7.3s)
+	[Conversion] -> 000_787_053-Dome_[NTI].webp
+
+[Processing] Screenshot_2026.12.04_02.07.39.415.png
+	[LLM crops] Screenshot_2026.12.04_02.07.39.415.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=322883 name="Robin Hood (NTI)" latin="Robin Hood (NTI)" (7.4s)
+	[Conversion] -> 000_322_883-Robin_Hood_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.07.52.647.png
+	[LLM crops] Screenshot_2026.12.04_02.07.52.647.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=360337 name="Phoenix" latin="Phoenix" (6.3s)
+	[Conversion] -> 000_360_337-Phoenix.webp
+
+[Processing] Screenshot_2026.12.04_02.08.10.714.png
+	[LLM crops] Screenshot_2026.12.04_02.08.10.714.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8621 name="axel gilberto" latin="axel gilberto" (8.3s)
+	[Conversion] -> 000_008_621-axel_gilberto.webp
+
+[Processing] Screenshot_2026.12.04_02.08.24.464.png
+	[LLM crops] Screenshot_2026.12.04_02.08.24.464.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=168674 name="Beta" latin="Beta" (6.8s)
+	[Conversion] -> 000_168_674-Beta.webp
+
+[Processing] Screenshot_2026.12.04_02.08.37.581.png
+	[LLM crops] Screenshot_2026.12.04_02.08.37.581.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8487604 name="Superciuk>NTI" latin="Superciuk>NTI" (8.7s)
+	[Conversion] -> 008_487_604-Superciuk%3ENTI.webp
+
+[Processing] Screenshot_2026.12.04_02.09.16.098.png
+	[LLM crops] Screenshot_2026.12.04_02.09.16.098.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=7685114 name="ROCKY IOE NTI®" latin="ROCKY IOE NTI®" (9.1s)
+	[Conversion] -> 007_685_114-ROCKY_IOE_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.09.31.098.png
+	[LLM crops] Screenshot_2026.12.04_02.09.31.098.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8433907 name="Oberon NTI" latin="Oberon NTI" (8.3s)
+	[Conversion] -> 008_433_907-Oberon_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.09.48.714.png
+	[LLM crops] Screenshot_2026.12.04_02.09.48.714.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=7441156 name="Dindistrur/nti" latin="Dindistrur/nti" (8.7s)
+	[Conversion] -> 007_441_156-Dindistrur%2Fnti.webp
+
+[Processing] Screenshot_2026.12.04_02.13.25.831.png
+	[LLM crops] Screenshot_2026.12.04_02.13.25.831.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=7676499 name="(NTI) Paolo" latin="(NTI) Paolo" (7.8s)
+	[Conversion] -> 007_676_499-NTI_Paolo.webp
+
+[Processing] Screenshot_2026.12.04_02.13.47.664.png
+	[LLM crops] Screenshot_2026.12.04_02.13.47.664.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8272314 name="jokerMike NTI" latin="jokerMike NTI" (8.1s)
+	[Conversion] -> 008_272_314-jokerMike_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.14.10.098.png
+	[LLM crops] Screenshot_2026.12.04_02.14.10.098.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=7507583 name="Play78 NTI" latin="Play78 NTI" (8.2s)
+	[Conversion] -> 007_507_583-Play78_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.15.48.081.png
+	[LLM crops] Screenshot_2026.12.04_02.15.48.081.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=6996745 name="Lubo STI" latin="Lubo STI" (8.0s)
+	[Conversion] -> 006_996_745-Lubo_STI.webp
+
+[Processing] Screenshot_2026.12.04_02.16.03.731.png
+	[LLM crops] Screenshot_2026.12.04_02.16.03.731.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=6635621 name="Panzer NTI" latin="Panzer NTI" (7.9s)
+	[Conversion] -> 006_635_621-Panzer_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.16.19.715.png
+	[LLM crops] Screenshot_2026.12.04_02.16.19.715.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=4860896 name="Arkantos [NTI]" latin="Arkantos [NTI]" (8.4s)
+	[Conversion] -> 004_860_896-Arkantos_[NTI].webp
+
+[Processing] Screenshot_2026.12.04_02.16.34.848.png
+	[LLM crops] Screenshot_2026.12.04_02.16.34.848.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=12553058 name="NIGHTEYES [NTI]" latin="NIGHTEYES [NTI]" (8.9s)
+	[Conversion] -> 012_553_058-NIGHTEYES_[NTI].webp
+
+[Processing] Screenshot_2026.12.04_02.17.07.498.png
+	[LLM crops] Screenshot_2026.12.04_02.17.07.498.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8011164 name="Athos nTi" latin="Athos nTi" (7.8s)
+	[Conversion] -> 008_011_164-Athos_nTi.webp
+
+[Processing] Screenshot_2026.12.04_02.17.22.031.png
+	[LLM crops] Screenshot_2026.12.04_02.17.22.031.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=6082712 name="WarHawk NTI" latin="WarHawk NTI" (8.1s)
+	[Conversion] -> 006_082_712-WarHawk_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.17.38.348.png
+	[LLM crops] Screenshot_2026.12.04_02.17.38.348.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8888300 name="FLASH NTI" latin="FLASH NTI" (7.7s)
+	[Conversion] -> 008_888_300-FLASH_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.17.49.748.png
+	[LLM crops] Screenshot_2026.12.04_02.17.49.748.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8308145 name="Giomas [NTI]" latin="Giomas [NTI]" (8.4s)
+	[Conversion] -> 008_308_145-Giomas_[NTI].webp
+
+[Processing] Screenshot_2026.12.04_02.18.02.031.png
+	[LLM crops] Screenshot_2026.12.04_02.18.02.031.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9530672 name="NDGNTI" latin="NDGNTI" (7.8s)
+	[Conversion] -> 009_530_672-NDGNTI.webp
+
+[Processing] Screenshot_2026.12.04_02.18.42.297.png
+	[LLM crops] Screenshot_2026.12.04_02.18.42.297.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=8030410 name="INTII Taifun" latin="INTII Taifun" (8.2s)
+	[Conversion] -> 008_030_410-INTII_Taifun.webp
+
+[Processing] Screenshot_2026.12.04_02.18.55.515.png
+	[LLM crops] Screenshot_2026.12.04_02.18.55.515.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9444238 name="Tullo NTI" latin="Tullo NTI" (8.0s)
+	[Conversion] -> 009_444_238-Tullo_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.19.09.464.png
+	[LLM crops] Screenshot_2026.12.04_02.19.09.464.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=9635755 name="AndreaNTI" latin="AndreaNTI" (8.0s)
+	[Conversion] -> 009_635_755-AndreaNTI.webp
+
+[Processing] Screenshot_2026.12.04_02.19.24.331.png
+	[LLM crops] Screenshot_2026.12.04_02.19.24.331.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=12503619 name="ROBY NTI" latin="ROBY NTI" (8.1s)
+	[Conversion] -> 012_503_619-ROBY_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.19.39.398.png
+	[LLM crops] Screenshot_2026.12.04_02.19.39.398.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=5262333 name="STEFANO TI" latin="STEFANO TI" (8.1s)
+	[Conversion] -> 005_262_333-STEFANO_TI.webp
+
+[Processing] Screenshot_2026.12.04_02.20.01.048.png
+	[LLM crops] Screenshot_2026.12.04_02.20.01.048.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=6004158 name="Sett NTI" latin="Sett NTI" (7.8s)
+	[Conversion] -> 006_004_158-Sett_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.20.17.898.png
+	[LLM crops] Screenshot_2026.12.04_02.20.17.898.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=4088145 name="KIMAX NTI" latin="KIMAX NTI" (8.1s)
+	[Conversion] -> 004_088_145-KIMAX_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.20.31.964.png
+	[LLM crops] Screenshot_2026.12.04_02.20.31.964.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=5068301 name="Severus 'NTI'" latin="Severus 'NTI'" (8.5s)
+	[Conversion] -> 005_068_301-Severus_%27NTI%27.webp
+
+[Processing] Screenshot_2026.12.04_02.20.45.014.png
+	[LLM crops] Screenshot_2026.12.04_02.20.45.014.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=6368602 name="Goodman NTI" latin="Goodman NTI" (7.8s)
+	[Conversion] -> 006_368_602-Goodman_NTI.webp
+
+[Processing] Screenshot_2026.12.04_02.21.04.464.png
+	[LLM crops] Screenshot_2026.12.04_02.21.04.464.png (attempt 1/3, timeout 60s, budget 2.0m left)...
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+	[LLM crops] power=70948 name="Player19399" latin="Player19399" (8.1s)
+	[Conversion] -> 000_070_948-Player19399.webp
+	[Data] saved data.json
+
+Done (convert / crops): 45 new (LLM), 0 from map only, 0 skipped (complete), 0 failed. LLM min/median/max: 6.3s / 8.0s / 10.7s
+Store: per-folder data.json
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\index.html
+Repo path: data/clan_clash/2026-12-04
+Extensions: .webp
+Total images in the table: 45
