@@ -1,2 +1,4 @@
 preset - [auto on][x2 speed]
 ***
+05:00 - [auto off]
+04:46 - [auto on]
