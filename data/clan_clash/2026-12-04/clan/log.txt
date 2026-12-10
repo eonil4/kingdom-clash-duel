@@ -1,0 +1,644 @@
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.56.20.815.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 10902707,
+  "name": "HuN|Morfi",
+  "language": "English",
+  "nameLatin": "HuN|Morfi"
+}
+[Time] LLM extraction: 29716ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29716ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.56.25.681.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 9771627,
+  "name": "HuN|Pufi",
+  "language": "English",
+  "nameLatin": "HuN|Pufi"
+}
+[Time] LLM extraction: 28999ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 28999ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.56.35.615.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 9214613,
+  "name": "HuN|Norbee",
+  "language": "English",
+  "nameLatin": "HuN|Norbee"
+}
+[Time] LLM extraction: 28462ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 28462ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.56.40.198.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8848590,
+  "name": "HuN| ÐreÐÐ",
+  "language": "Cyrillic",
+  "nameLatin": "HuN| DreDD"
+}
+[Time] LLM extraction: 29538ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29538ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.56.44.182.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8611601,
+  "name": "HuN|Csati",
+  "language": "Chinese",
+  "nameLatin": "Hun|Csati"
+}
+[Time] LLM extraction: 28834ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 28834ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.56.48.648.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8362565,
+  "name": "HuN | Phoenix",
+  "language": "English",
+  "nameLatin": "HuN | Phoenix"
+}
+[Time] LLM extraction: 27420ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 27420ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.56.54.498.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7975422,
+  "name": "HuN | G-Héro™",
+  "language": "French",
+  "nameLatin": "HuN | G-Héro™"
+}
+[Time] LLM extraction: 28924ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 28924ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.56.59.381.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7850304,
+  "name": "HUN|Elcfe",
+  "language": "Cyrillic",
+  "nameLatin": "HUN|Elcfe"
+}
+[Time] LLM extraction: 28989ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 28989ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.57.05.181.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7732317,
+  "name": "HuN|Lehel",
+  "language": "English",
+  "nameLatin": "HuN|Lehel"
+}
+[Time] LLM extraction: 27833ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 27833ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.57.08.614.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7691717,
+  "name": "HuN|Szabi",
+  "language": "Hungarian",
+  "nameLatin": "Hun|Szabi"
+}
+[Time] LLM extraction: 27680ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 27680ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.57.14.531.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7670006,
+  "name": "HuN | Treff2",
+  "language": "English",
+  "nameLatin": "HuN | Treff2"
+}
+[Time] LLM extraction: 28813ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 28813ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.57.19.531.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7624083,
+  "name": "HUN|B®B;€",
+  "language": "Latin",
+  "nameLatin": "HUN|B®B;€"
+}
+[Time] LLM extraction: 30646ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 30646ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.57.24.614.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7586033,
+  "name": "HuN|Konrád gróf",
+  "language": "Hungarian",
+  "nameLatin": "HuN|Konrad grof"
+}
+[Time] LLM extraction: 29829ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29829ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.57.30.048.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7071447,
+  "name": "HuN|zSepultura",
+  "language": "English",
+  "nameLatin": "HunzSepultura"
+}
+[Time] LLM extraction: 29587ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29587ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.57.34.698.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6673965,
+  "name": "HuN|eonil",
+  "language": "English",
+  "nameLatin": "Huneonil"
+}
+[Time] LLM extraction: 28784ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 28784ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.57.41.748.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6624941,
+  "name": "HuN | საქართველო",
+  "language": "Georgian",
+  "nameLatin": "HuN | Sakartvelo"
+}
+[Time] LLM extraction: 31185ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 31185ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.57.47.148.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6473102,
+  "name": "HuN|Hercules",
+  "language": "English",
+  "nameLatin": "HuN|Hercules"
+}
+[Time] LLM extraction: 29365ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29365ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.57.53.582.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6458916,
+  "name": "HuN| Tillusq01",
+  "language": "English",
+  "nameLatin": "HuN Tillusq01"
+}
+[Time] LLM extraction: 30318ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 30318ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.57.59.331.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6412521,
+  "name": "HuN|Mitit",
+  "language": "English",
+  "nameLatin": "HuN|Mitit"
+}
+[Time] LLM extraction: 29812ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29812ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.58.06.182.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6322753,
+  "name": "HuN|Tamásss",
+  "language": "Hungarian",
+  "nameLatin": "Hun|Tamasss"
+}
+[Time] LLM extraction: 30123ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 30123ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.58.10.864.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6273762,
+  "name": "HuN | Baxi",
+  "language": "English",
+  "nameLatin": "HuN | Baxi"
+}
+[Time] LLM extraction: 28651ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 28651ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.58.16.014.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6254052,
+  "name": "HuN|Hunter ®",
+  "language": "English",
+  "nameLatin": "HuN|Hunter"
+}
+[Time] LLM extraction: 28272ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 28272ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.58.21.181.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6152172,
+  "name": "HuN| Bullpapa",
+  "language": "English",
+  "nameLatin": "HuN| Bullpapa"
+}
+[Time] LLM extraction: 28291ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 28291ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.58.28.381.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5781111,
+  "name": "HuN|NIX",
+  "language": "English",
+  "nameLatin": "HuN|NIX"
+}
+[Time] LLM extraction: 29042ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29042ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.58.32.314.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5774433,
+  "name": "HuN | Elfbear",
+  "language": "English",
+  "nameLatin": "HuN | Elfbear"
+}
+[Time] LLM extraction: 28928ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 28928ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.58.36.531.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5651177,
+  "name": "Batman HuN2",
+  "language": "English",
+  "nameLatin": "Batman HuN2"
+}
+[Time] LLM extraction: 30280ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 30280ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.58.42.564.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5646301,
+  "name": "HuN|Justme#34",
+  "language": "English",
+  "nameLatin": "HuN|Justme#34"
+}
+[Time] LLM extraction: 30527ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 30527ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.58.47.681.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5584179,
+  "name": "HuN|Farkas",
+  "language": "English",
+  "nameLatin": "HuN|Farkas"
+}
+[Time] LLM extraction: 29775ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29775ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.58.52.031.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5542556,
+  "name": "HuN|PlayerX",
+  "language": "English",
+  "nameLatin": "HuN|PlayerX"
+}
+[Time] LLM extraction: 30456ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 30456ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.58.56.414.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5444432,
+  "name": "HuN| Attila",
+  "language": "English",
+  "nameLatin": "HuN| Attila"
+}
+[Time] LLM extraction: 30967ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 30967ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.59.09.598.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5368700,
+  "name": "HuN|Travis",
+  "language": "English",
+  "nameLatin": "HuN|Travis"
+}
+[Time] LLM extraction: 29137ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29137ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.59.14.081.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5209731,
+  "name": "Lõlõ",
+  "language": "Estonian",
+  "nameLatin": "Lõlõ"
+}
+[Time] LLM extraction: 29425ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29425ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.59.18.715.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5124041,
+  "name": "HuN|LordEdmund",
+  "language": "English",
+  "nameLatin": "HuN|LordEdmund"
+}
+[Time] LLM extraction: 30091ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 30091ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.59.24.548.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5062528,
+  "name": "Nachmalem",
+  "language": "German",
+  "nameLatin": "Nachmalem"
+}
+[Time] LLM extraction: 29023ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29023ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.59.29.531.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4956363,
+  "name": "HuN | Vikii",
+  "language": "English",
+  "nameLatin": "HuN | Vikii"
+}
+[Time] LLM extraction: 31761ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 31761ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.59.34.181.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4625338,
+  "name": "HuN|〇尺Y",
+  "language": "Chinese",
+  "nameLatin": "HuN|〇尺Y"
+}
+[Time] LLM extraction: 33739ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 33739ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.59.41.648.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4609177,
+  "name": "HuN|NapSugaR",
+  "language": "English",
+  "nameLatin": "HunNapsugaR"
+}
+[Time] LLM extraction: 30729ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 30729ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.59.46.798.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4489110,
+  "name": "HuN|nudli",
+  "language": "English",
+  "nameLatin": "Hun|nudli"
+}
+[Time] LLM extraction: 32223ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 32223ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_00.59.53.198.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4262080,
+  "name": "HuN | Sven",
+  "language": "English",
+  "nameLatin": "HuN | Sven"
+}
+[Time] LLM extraction: 31368ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 31368ms)
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\Screenshot_2026.12.04_01.00.03.815.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4162677,
+  "name": "HuN|Kensei",
+  "language": "English",
+  "nameLatin": "HuN|Kensei"
+}
+[Time] LLM extraction: 29787ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\data.json (processing 29787ms)
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-04\clan\index.html
+Repo path: data/clan_clash/2026-12-04/clan
+Extensions: .jpg, .png
+Total images in the table: 40

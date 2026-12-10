@@ -230,7 +230,8 @@
     "language": "unknown",
     "extractedAt": "2026-11-20T01:15:35.126Z",
     "processingMs": 25656,
-    "canonical": "005_862_709-UNKNOWN.webp"
+    "canonical": "005_862_709-UNKNOWN.webp",
+    "nameLatin": null
   },
   "Screenshot_2026.11.20_00.03.57.795.png": {
     "name": "HuN| NIX",
