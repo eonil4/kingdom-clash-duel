@@ -483,8 +483,8 @@ export function renderMatrixSection({
 
       if (activeCols.length === 0) continue;
 
-      const rowId = toId(row);
-      html += `<h3 id="row-${rowId}">${escapeHtml(row)}</h3>\n`;
+    const rowId = toId(row);
+    html += `<h3 id="row-${rowId}"><a href="#row-${rowId}">${escapeHtml(row)}</a></h3>\n`;
       html += '<table style="border-collapse: collapse; white-space: nowrap;">\n';
       html += "  <tr>\n";
       if (!args.compact) {

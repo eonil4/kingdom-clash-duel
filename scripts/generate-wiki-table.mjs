@@ -103,7 +103,7 @@ export function generateWikiTable(targetFolderArg, extensionArg = '.webp') {
     const id = displayName.replace(/[^a-z0-9]+/gi, '-').replace(/^-+|-+$/g, '').toLowerCase();
     html += '  <tr>\n';
     html += '    <td align="center" valign="middle">\n';
-    html += `      <h3 id="img-${id}">${safeName}</h3>\n`;
+    html += `      <h3 id="img-${id}"><a href="#img-${id}">${safeName}</a></h3>\n`;
     html += `      <img src="${imageUrl}" height="800" alt="${safeName}" /><br />\n`;
     html += `      <sub><b>${safeName}</b></sub>\n`;
     html += '    </td>\n';
