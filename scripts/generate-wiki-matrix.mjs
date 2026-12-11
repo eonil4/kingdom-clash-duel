@@ -472,7 +472,7 @@ export function renderMatrixSection({
   }
 
   let html = "";
-  // No external headings or TOC; only tables will be emitted.
+  // Section heading (h3) for each row will appear before its table when row-scroll mode is used.
 
   if (args.rowScroll) {
     for (const row of rows) {
@@ -483,7 +483,8 @@ export function renderMatrixSection({
 
       if (activeCols.length === 0) continue;
 
-      // row heading omitted; row label appears in table headers
+      const rowId = toId(row);
+      html += `<h3 id="row-${rowId}">${escapeHtml(row)}</h3>\n`;
       html += '<table style="border-collapse: collapse; white-space: nowrap;">\n';
       html += "  <tr>\n";
       if (!args.compact) {
