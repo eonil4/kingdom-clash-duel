@@ -1,0 +1,434 @@
+{
+  "Screenshot_2026.12.11_01.46.26.907.png": {
+    "name": "XPO[M]",
+    "nameLatin": "XPO[M]",
+    "power": 5177069,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:08:30.539Z",
+    "processingMs": 27954,
+    "canonical": "005_177_069-XPO[M].webp"
+  },
+  "Screenshot_2026.12.11_01.46.36.473.png": {
+    "name": "回凡モロシ[N]",
+    "nameLatin": "Kai Fan Moroshi [N]",
+    "power": 7784244,
+    "language": "Japanese",
+    "extractedAt": "2026-12-11T01:08:59.832Z",
+    "processingMs": 28961,
+    "canonical": "007_784_244-Kai_Fan_Moroshi_[N].webp"
+  },
+  "Screenshot_2026.12.11_01.46.50.475.png": {
+    "name": "[M]AN",
+    "nameLatin": "MAN",
+    "power": 6141057,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:09:28.231Z",
+    "processingMs": 28093,
+    "canonical": "006_141_057-MAN.webp"
+  },
+  "Screenshot_2026.12.11_01.47.06.524.png": {
+    "name": "Garrett[M]",
+    "nameLatin": "Garrett[M]",
+    "power": 6043437,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:09:57.127Z",
+    "processingMs": 28568,
+    "canonical": "006_043_437-Garrett[M].webp"
+  },
+  "Screenshot_2026.12.11_01.47.22.408.png": {
+    "name": "Андр[М]ик",
+    "nameLatin": "Andr[M]ik",
+    "power": 10809608,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:10:27.260Z",
+    "processingMs": 29803,
+    "canonical": "010_809_608-Andr[M]ik.webp"
+  },
+  "Screenshot_2026.12.11_01.47.31.956.png": {
+    "name": "Стэн [M]",
+    "nameLatin": "Sten [M]",
+    "power": 10753681,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:10:58.277Z",
+    "processingMs": 30508,
+    "canonical": "010_753_681-Sten_[M].webp"
+  },
+  "Screenshot_2026.12.11_01.47.47.206.png": {
+    "name": "ХонГильДОН [M]",
+    "nameLatin": "KhongilDON [M]",
+    "power": 10333226,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:11:30.427Z",
+    "processingMs": 31684,
+    "canonical": "010_333_226-KhongilDON_[M].webp"
+  },
+  "Screenshot_2026.12.11_01.48.09.956.png": {
+    "name": "Деа [М]ороз",
+    "nameLatin": "Dea [M]oroz",
+    "power": 8608597,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:12:03.285Z",
+    "processingMs": 32473,
+    "canonical": "008_608_597-Dea_[M]oroz.webp"
+  },
+  "Screenshot_2026.12.11_01.48.24.940.png": {
+    "name": "SVYAT[M]",
+    "nameLatin": "SVYAT[M]",
+    "power": 231,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:12:33.658Z",
+    "processingMs": 29789,
+    "canonical": "000_000_231-SVYAT[M].webp"
+  },
+  "Screenshot_2026.12.11_01.48.37.440.png": {
+    "name": "Юджин[M]",
+    "nameLatin": "Yudzhin[M]",
+    "power": 7300030,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:13:03.839Z",
+    "processingMs": 29652,
+    "canonical": "007_300_030-Yudzhin[M].webp"
+  },
+  "Screenshot_2026.12.11_01.48.59.006.png": {
+    "name": "Artist[M]",
+    "nameLatin": "Artist[M]",
+    "power": 9587878,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:13:33.141Z",
+    "processingMs": 28784,
+    "canonical": "009_587_878-Artist[M].webp"
+  },
+  "Screenshot_2026.12.11_01.49.13.139.png": {
+    "name": "Вован #[M]",
+    "nameLatin": "Vovan #[M]",
+    "power": 3961378,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:14:02.237Z",
+    "processingMs": 28568,
+    "canonical": "003_961_378-Vovan_[M].webp"
+  },
+  "Screenshot_2026.12.11_01.49.31.990.png": {
+    "name": "МАФФИН",
+    "nameLatin": "MAFFIN",
+    "power": 7808575,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:14:31.057Z",
+    "processingMs": 28359,
+    "canonical": "007_808_575-MAFFIN.webp"
+  },
+  "Screenshot_2026.12.11_01.49.48.139.png": {
+    "name": "КОРЖИК[M]",
+    "nameLatin": "Korzhik[M]",
+    "power": 8673006,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:15:00.284Z",
+    "processingMs": 28814,
+    "canonical": "008_673_006-Korzhik[M].webp"
+  },
+  "Screenshot_2026.12.11_01.50.03.356.png": {
+    "name": "ЛОРД [N]",
+    "nameLatin": "LORD [N]",
+    "power": 10697702,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:15:30.116Z",
+    "processingMs": 29382,
+    "canonical": "010_697_702-LORD_[N].webp"
+  },
+  "Screenshot_2026.12.11_01.50.20.907.png": {
+    "name": "Kop[N]",
+    "nameLatin": "Kop[N]",
+    "power": 6074265,
+    "language": "Cyrillic",
+    "extractedAt": "2026-12-11T01:15:59.136Z",
+    "processingMs": 28637,
+    "canonical": "006_074_265-Kop[N].webp"
+  },
+  "Screenshot_2026.12.11_01.50.36.340.png": {
+    "name": "[M]SKULL",
+    "nameLatin": "M Skull",
+    "power": 5690292,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:16:28.337Z",
+    "processingMs": 28745,
+    "canonical": "005_690_292-M_Skull.webp"
+  },
+  "Screenshot_2026.12.11_01.50.51.006.png": {
+    "name": "T|I|M|A|F|E|I",
+    "nameLatin": "TIMAFEI",
+    "power": 9943604,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:16:58.309Z",
+    "processingMs": 29511,
+    "canonical": "009_943_604-TIMAFEI.webp"
+  },
+  "Screenshot_2026.12.11_01.51.08.023.png": {
+    "name": "Zenit[M]",
+    "nameLatin": "Zenit[M]",
+    "power": 7711296,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:17:28.216Z",
+    "processingMs": 29485,
+    "canonical": "007_711_296-Zenit[M].webp"
+  },
+  "Screenshot_2026.12.11_01.51.29.490.png": {
+    "name": "[M]EDVED'",
+    "nameLatin": "Medved'",
+    "power": 8918296,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:17:57.969Z",
+    "processingMs": 29263,
+    "canonical": "008_918_296-Medved%27.webp"
+  },
+  "Screenshot_2026.12.11_01.51.49.473.png": {
+    "name": "WaR[M]",
+    "nameLatin": "War[M]",
+    "power": 8081549,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:18:26.957Z",
+    "processingMs": 28531,
+    "canonical": "008_081_549-War[M].webp"
+  },
+  "Screenshot_2026.12.11_01.52.20.590.png": {
+    "name": "Argu[M]ent",
+    "nameLatin": "Argu[M]ent",
+    "power": 9636931,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:18:57.486Z",
+    "processingMs": 30057,
+    "canonical": "009_636_931-Argu[M]ent.webp"
+  },
+  "Screenshot_2026.12.11_01.52.37.356.png": {
+    "name": "[M]adCat",
+    "nameLatin": "MadCat",
+    "power": 9956226,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:19:28.006Z",
+    "processingMs": 30022,
+    "canonical": "009_956_226-MadCat.webp"
+  },
+  "Screenshot_2026.12.11_01.52.51.356.png": {
+    "name": "Фанат[M]",
+    "nameLatin": "Fanat[M]",
+    "power": 5736386,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:19:57.742Z",
+    "processingMs": 29202,
+    "canonical": "005_736_386-Fanat[M].webp"
+  },
+  "Screenshot_2026.12.11_01.53.28.407.png": {
+    "name": "IMIyx",
+    "nameLatin": "IMIyx",
+    "power": 9048439,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:20:28.754Z",
+    "processingMs": 30456,
+    "canonical": "009_048_439-IMIyx.webp"
+  },
+  "Screenshot_2026.12.11_01.53.49.024.png": {
+    "name": "Komar [M]",
+    "nameLatin": "Komar [M]",
+    "power": 6481617,
+    "language": "Polish",
+    "extractedAt": "2026-12-11T01:20:59.506Z",
+    "processingMs": 30188,
+    "canonical": "006_481_617-Komar_[M].webp"
+  },
+  "Screenshot_2026.12.11_01.54.02.790.png": {
+    "name": "OSA[M]",
+    "nameLatin": "OSA[M]",
+    "power": 11194279,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:21:30.919Z",
+    "processingMs": 30868,
+    "canonical": "011_194_279-OSA[M].webp"
+  },
+  "Screenshot_2026.12.11_01.54.19.940.png": {
+    "name": "это я [M]",
+    "nameLatin": "eto ya [M]",
+    "power": 7037122,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:22:02.422Z",
+    "processingMs": 30774,
+    "canonical": "007_037_122-eto_ya_[M].webp"
+  },
+  "Screenshot_2026.12.11_01.55.09.824.png": {
+    "name": "Captain [M]",
+    "nameLatin": "Captain [M]",
+    "power": 4831537,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:22:31.818Z",
+    "processingMs": 28545,
+    "canonical": "004_831_537-Captain_[M].webp"
+  },
+  "Screenshot_2026.12.11_01.55.24.640.png": {
+    "name": "Зажировка [M]",
+    "nameLatin": "Zajirovka [M]",
+    "power": 5651689,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:22:59.451Z",
+    "processingMs": 26968,
+    "canonical": "005_651_689-Zajirovka_[M].webp"
+  },
+  "Screenshot_2026.12.11_01.55.45.290.png": {
+    "name": "ПЧЕЛА[M]",
+    "nameLatin": "PCHELA[M]",
+    "power": 9354822,
+    "language": "Cyrillic",
+    "extractedAt": "2026-12-11T01:23:25.735Z",
+    "processingMs": 25805,
+    "canonical": "009_354_822-PCHELA[M].webp"
+  },
+  "Screenshot_2026.12.11_01.56.22.507.png": {
+    "name": "Ти[M]",
+    "nameLatin": "Ti[M]",
+    "power": 3956566,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:23:51.383Z",
+    "processingMs": 25217,
+    "canonical": "003_956_566-Ti[M].webp"
+  },
+  "Screenshot_2026.12.11_01.56.56.723.png": {
+    "name": "[М]_АЛИ",
+    "nameLatin": "M_ALI",
+    "power": 10259636,
+    "language": "Cyrillic",
+    "extractedAt": "2026-12-11T01:24:16.826Z",
+    "processingMs": 24990,
+    "canonical": "010_259_636-M_ALI.webp"
+  },
+  "Screenshot_2026.12.11_01.57.41.756.png": {
+    "name": "DAS[M]",
+    "nameLatin": "DAS[M]",
+    "power": 9803759,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:24:41.369Z",
+    "processingMs": 24099,
+    "canonical": "009_803_759-DAS[M].webp"
+  },
+  "Screenshot_2026.12.11_01.58.09.907.png": {
+    "name": "ФАКТ[M]",
+    "nameLatin": "Fakt[M]",
+    "power": 4447805,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:25:06.234Z",
+    "processingMs": 24412,
+    "canonical": "004_447_805-Fakt[M].webp"
+  },
+  "Screenshot_2026.12.11_01.58.59.740.png": {
+    "name": "СИННИЙ[M]",
+    "nameLatin": "SINNIY[M]",
+    "power": 9688736,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:25:31.579Z",
+    "processingMs": 24886,
+    "canonical": "009_688_736-SINNIY[M].webp"
+  },
+  "Screenshot_2026.12.11_01.59.42.691.png": {
+    "name": "[M]ΔOH",
+    "nameLatin": "MΔOH",
+    "power": 7863798,
+    "language": "Greek",
+    "extractedAt": "2026-12-11T01:25:56.605Z",
+    "processingMs": 24522,
+    "canonical": "007_863_798-M_OH.webp"
+  },
+  "Screenshot_2026.12.11_02.00.07.123.png": {
+    "name": "RUS[M]",
+    "nameLatin": "RUS[M]",
+    "power": 11155716,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:26:21.968Z",
+    "processingMs": 24853,
+    "canonical": "011_155_716-RUS[M].webp"
+  },
+  "Screenshot_2026.12.11_02.00.30.407.png": {
+    "name": "Α[M]ΔΡΙΟΧΑ",
+    "nameLatin": "AMDRIOXA",
+    "power": 9096594,
+    "language": "Greek",
+    "extractedAt": "2026-12-11T01:26:48.648Z",
+    "processingMs": 26175,
+    "canonical": "009_096_594-AMDRIOXA.webp"
+  },
+  "Screenshot_2026.12.11_02.01.05.123.png": {
+    "name": "NoFx[N]",
+    "nameLatin": "NoFx[N]",
+    "power": 8453147,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:27:13.805Z",
+    "processingMs": 24575,
+    "canonical": "008_453_147-NoFx[N].webp"
+  },
+  "Screenshot_2026.12.11_02.01.32.374.png": {
+    "name": "СОФА[M]",
+    "nameLatin": "SOFA[M]",
+    "power": 4520307,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:27:39.261Z",
+    "processingMs": 24862,
+    "canonical": "004_520_307-SOFA[M].webp"
+  },
+  "Screenshot_2026.12.11_02.03.25.773.png": {
+    "name": "Δεα[M]",
+    "nameLatin": "Dea[M]",
+    "power": 3660403,
+    "language": "Greek",
+    "extractedAt": "2026-12-11T01:28:04.603Z",
+    "processingMs": 24737,
+    "canonical": "003_660_403-Dea[M].webp"
+  },
+  "Screenshot_2026.12.11_02.03.57.540.png": {
+    "name": "[M]Plat",
+    "nameLatin": "M Plat",
+    "power": 5734933,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:28:29.688Z",
+    "processingMs": 24541,
+    "canonical": "005_734_933-M_Plat.webp"
+  },
+  "Screenshot_2026.12.11_02.04.10.173.png": {
+    "name": "AZART [M]",
+    "nameLatin": "Azart [M]",
+    "power": 5076110,
+    "language": "English",
+    "extractedAt": "2026-12-11T01:28:55.172Z",
+    "processingMs": 24845,
+    "canonical": "005_076_110-Azart_[M].webp"
+  },
+  "Screenshot_2026.12.11_02.04.20.740.png": {
+    "name": "ВИКТОР[M]",
+    "nameLatin": "Viktor[M]",
+    "power": 7751918,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:29:21.010Z",
+    "processingMs": 25251,
+    "canonical": "007_751_918-Viktor[M].webp"
+  },
+  "Screenshot_2026.12.11_02.04.32.973.png": {
+    "name": "Скипидар[M]",
+    "nameLatin": "Skypidar[M]",
+    "power": 9731018,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:29:46.773Z",
+    "processingMs": 25061,
+    "canonical": "009_731_018-Skypidar[M].webp"
+  },
+  "Screenshot_2026.12.11_02.04.43.440.png": {
+    "name": "Юрик [M]",
+    "nameLatin": "Yurik [M]",
+    "power": 9923202,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:30:12.740Z",
+    "processingMs": 25286,
+    "canonical": "009_923_202-Yurik_[M].webp"
+  },
+  "Screenshot_2026.12.11_02.04.55.440.png": {
+    "name": "ЛУЧЕЗАРНЫЙ [М]",
+    "nameLatin": "LUCHESARNYI [M]",
+    "power": 9571472,
+    "language": "Russian",
+    "extractedAt": "2026-12-11T01:30:39.862Z",
+    "processingMs": 26404,
+    "canonical": "009_571_472-LUCHESARNYI_[M].webp"
+  }
+}
