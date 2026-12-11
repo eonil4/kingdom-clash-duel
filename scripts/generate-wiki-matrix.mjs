@@ -472,19 +472,7 @@ export function renderMatrixSection({
   }
 
   let html = "";
-  if (showHeading && title) {
-    html += `<h2>${escapeHtml(title)}</h2>\n\n`;
-  }
-
-  // Section TOC: links to each row (h3)
-  if (rows && rows.length > 0) {
-    html += '<div class="section-toc" style="margin-bottom:8px;">\n';
-    for (const r of rows) {
-      const rid = toId(r);
-      html += `  <a href="#row-${rid}" style="margin-right:12px;">${escapeHtml(r)}</a>\n`;
-    }
-    html += '</div>\n\n';
-  }
+  // No external headings or TOC; only tables will be emitted.
 
   if (args.rowScroll) {
     for (const row of rows) {
@@ -495,8 +483,7 @@ export function renderMatrixSection({
 
       if (activeCols.length === 0) continue;
 
-      const rowId = toId(row);
-      html += `<h3 id="row-${rowId}">${escapeHtml(row)}</h3>\n`;
+      // row heading omitted; row label appears in table headers
       html += '<table style="border-collapse: collapse; white-space: nowrap;">\n';
       html += "  <tr>\n";
       if (!args.compact) {
@@ -719,18 +706,7 @@ export async function runMatrixGenerator(args) {
 
   let html = "";
 
-  if (args.slider) {
-    html += `<!-- Zoom Toolbar (10% - 100%, 10% step) -->\n`;
-    html += `<div id="zoom-toolbar" style="position: sticky; top: 0; z-index: 1000; background: #ffffff; padding: 10px 16px; margin-bottom: 16px; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); display: flex; align-items: center; gap: 14px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; font-size: 14px;">\n`;
-    html += `  <label for="zoom-slider" style="font-weight: 600; cursor: pointer; user-select: none;">Zoom:</label>\n`;
-    html += `  <input type="range" id="zoom-slider" min="10" max="100" step="10" value="${initialPercent}" style="cursor: pointer; width: 220px;" />\n`;
-    html += `  <span id="zoom-value" style="font-weight: 600; min-width: 48px; user-select: none;">${initialPercent}%</span>\n`;
-    html += `  <button type="button" id="zoom-reset-100" style="padding: 4px 10px; font-size: 12px; cursor: pointer; border: 1px solid #d0d7de; border-radius: 4px; background: #f6f8fa;">100%</button>\n`;
-    if (initialPercent !== 100) {
-      html += `  <button type="button" id="zoom-reset-default" style="padding: 4px 10px; font-size: 12px; cursor: pointer; border: 1px solid #d0d7de; border-radius: 4px; background: #f6f8fa;">Reset (${initialPercent}%)</button>\n`;
-    }
-    html += `</div>\n\n`;
-  }
+  // No slider or scripts — output tables only.
 
   for (const s of sections) {
     html += renderMatrixSection({
@@ -747,74 +723,10 @@ export async function runMatrixGenerator(args) {
     });
   }
 
-  if (args.slider) {
-    html += `<script>\n`;
-    html += `(function() {\n`;
-    html += `  const slider = document.getElementById('zoom-slider');\n`;
-    html += `  const valueDisplay = document.getElementById('zoom-value');\n`;
-    html += `  const btn100 = document.getElementById('zoom-reset-100');\n`;
-    html += `  const btnDef = document.getElementById('zoom-reset-default');\n`;
-    html += `  if (!slider) return;\n\n`;
-    html += `  function updateZoom(percent) {\n`;
-    html += `    const factor = percent / 100;\n`;
-    html += `    if (valueDisplay) valueDisplay.textContent = percent + '%';\n\n`;
-    html += `    // Scale images\n`;
-    html += `    document.querySelectorAll('img[data-orig-w]').forEach(img => {\n`;
-    html += `      const origW = parseFloat(img.getAttribute('data-orig-w'));\n`;
-    html += `      if (origW && !isNaN(origW)) {\n`;
-    html += `        const newW = Math.round(origW * factor);\n`;
-    html += `        img.width = newW;\n`;
-    html += `        img.style.minWidth = newW + 'px';\n`;
-    html += `      }\n`;
-    html += `      if (img.hasAttribute('height') && img.hasAttribute('data-orig-h')) {\n`;
-    html += `        const origH = parseFloat(img.getAttribute('data-orig-h'));\n`;
-    html += `        if (origH && !isNaN(origH)) {\n`;
-    html += `          img.height = Math.round(origH * factor);\n`;
-    html += `        }\n`;
-    html += `      }\n`;
-    html += `    });\n\n`;
-    html += `    // Scale column widths (th and empty td)\n`;
-    html += `    document.querySelectorAll('th[data-orig-w], td[data-orig-w]').forEach(cell => {\n`;
-    html += `      const origW = parseFloat(cell.getAttribute('data-orig-w'));\n`;
-    html += `      if (origW && !isNaN(origW)) {\n`;
-    html += `        const newW = Math.round(origW * factor);\n`;
-    html += `        cell.width = newW;\n`;
-    html += `        cell.style.minWidth = newW + 'px';\n`;
-    html += `      }\n`;
-    html += `    });\n\n`;
-    html += `    // Scale spacer text so non-breaking spaces don't prevent shrinking\n`;
-    html += `    document.querySelectorAll('.col-spacer').forEach(sp => {\n`;
-    html += `      sp.style.fontSize = Math.max(1, Math.round(14 * factor)) + 'px';\n`;
-    html += `      sp.style.lineHeight = '1';\n`;
-    html += `    });\n`;
-    html += `  }\n\n`;
-    html += `  slider.addEventListener('input', function() {\n`;
-    html += `    updateZoom(parseInt(this.value, 10));\n`;
-    html += `  });\n\n`;
-    html += `  if (btn100) {\n`;
-    html += `    btn100.addEventListener('click', function() {\n`;
-    html += `      slider.value = 100;\n`;
-    html += `      updateZoom(100);\n`;
-    html += `    });\n`;
-    html += `  }\n\n`;
-    if (initialPercent !== 100) {
-      html += `  if (btnDef) {\n`;
-      html += `    btnDef.addEventListener('click', function() {\n`;
-      html += `      slider.value = ${initialPercent};\n`;
-      html += `      updateZoom(${initialPercent});\n`;
-      html += `    });\n`;
-      html += `  }\n`;
-    }
-    html += `})();\n`;
-    html += `</script>\n`;
-  }
+  // No slider scripts added.
 
   const outputPath = path.join(targetFolder, "index.html");
-  fs.writeFileSync(
-    outputPath,
-    wrapHtmlDocument({ title: repoRelativePath, body: html }),
-    "utf8",
-  );
+  fs.writeFileSync(outputPath, html, "utf8");
 
   return {
     outputPath,

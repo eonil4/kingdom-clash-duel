@@ -100,25 +100,18 @@ export function generateWikiTable(targetFolderArg, extensionArg = '.webp') {
     const displayName = path.basename(imageName, path.extname(imageName));
     const safeName = escapeHtml(displayName);
 
-    const id = displayName.replace(/[^a-z0-9]+/gi, '-').replace(/^-+|-+$/g, '').toLowerCase();
-    // Add H3 anchor similar to duels for quick navigation
-    html += `  <tr>\n`;
-    html += `    <td align="center" valign="middle">\n`;
-    html += `      <h3 id="img-${id}"><a href="#img-${id}">${safeName}</a></h3>\n`;
+    html += '  <tr>\n';
+    html += '    <td align="center" valign="middle">\n';
     html += `      <img src="${imageUrl}" height="800" alt="${safeName}" /><br />\n`;
     html += `      <sub><b>${safeName}</b></sub>\n`;
-    html += `    </td>\n`;
-    html += `  </tr>\n`;
+    html += '    </td>\n';
+    html += '  </tr>\n';
   }
   html += '</table>\n';
 
   // 3. Save the output as index.html in the target folder
   const outputPath = path.join(targetFolder, 'index.html');
-  fs.writeFileSync(
-    outputPath,
-    wrapHtmlDocument({ title: repoRelativePath, body: html }),
-    'utf8',
-  );
+  fs.writeFileSync(outputPath, html, 'utf8');
 
   return { empty: false, images: images.length, outputPath, repoRelativePath, extensions, html };
 }
