@@ -19,6 +19,7 @@ import { formatPowerForFilename } from "../enemy-records.mjs";
 import { resolveCropConfig, resolveRoiReference, scaleRoiToImage } from "../roi.mjs";
 import { toSafeEnemyFilenameToken } from "../ocr/enemy-filename-tokens.mjs";
 import { log as logger } from "../log.mjs";
+import { writeWebpFromRasterFile } from "./enemy-image-webp.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -647,6 +648,26 @@ export async function runVisionExtract({
       "[Data] failed to write data.json:",
       err instanceof Error ? err.message : String(err),
     );
+  }
+
+  // Create canonical webp in the same folder if missing (do not overwrite)
+  try {
+    const folder = path.dirname(resolved);
+    const canonicalPath = path.join(folder, canonicalBase);
+    try {
+      await fs.access(canonicalPath);
+      // exists
+    } catch {
+      // create from original raster
+      try {
+        await writeWebpFromRasterFile(resolved, canonicalPath);
+        logger.info(`[Convert] wrote canonical webp: ${canonicalPath}`);
+      } catch (err) {
+        logger.warn(`[Convert] failed to write canonical webp: ${err instanceof Error ? err.message : String(err)}`);
+      }
+    }
+  } catch {
+    // ignore
   }
 
   if (logPerFolder) {

@@ -1,0 +1,1702 @@
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\llm\llm-formation-extract.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+node:internal/modules/cjs/loader:1607
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\C:\DEV\workspace\kingdom-clash-duel\scripts\generate-wiki-table.mjs'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)
+    at Module._load (node:internal/modules/cjs/loader:1370:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v26.14.0
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.13.00.764.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 10877803,
+  "name": "HuN|Morfi",
+  "language": "English",
+  "nameLatin": "HuN|Morfi"
+}
+[Time] LLM extraction: 7971ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 7971ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\010_877_803-HuN%7CMorfi.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.13.07.781.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 10234726,
+  "name": "HuN|Pufi",
+  "language": "English",
+  "nameLatin": "HuN|Pufi"
+}
+[Time] LLM extraction: 8589ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 8589ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\010_234_726-HuN%7CPufi.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.13.30.797.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 9080446,
+  "name": "HuN|Norbee",
+  "language": "English",
+  "nameLatin": "HuN|Norbee"
+}
+[Time] LLM extraction: 31064ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 31064ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\009_080_446-HuN%7CNorbee.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.13.45.330.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8875106,
+  "name": "HuN| ̈DreDD",
+  "language": "Cyrillic",
+  "nameLatin": "HuN| DreDD"
+}
+[Time] LLM extraction: 29657ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 29657ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\008_875_106-HuN%7C_DreDD.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.13.54.346.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8611601,
+  "name": "HuN|Csati",
+  "language": "Czech",
+  "nameLatin": "Hun|Csati"
+}
+[Time] LLM extraction: 28789ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 28789ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\008_611_601-Hun%7CCsati.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.14.04.863.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8202833,
+  "name": "HuN | Phoenix",
+  "language": "English",
+  "nameLatin": "HuN | Phoenix"
+}
+[Time] LLM extraction: 28689ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 28689ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\008_202_833-HuN_%7C_Phoenix.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.14.19.346.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8067642,
+  "name": "HuN | G-Héro™",
+  "language": "French",
+  "nameLatin": "HuN | G-Héro™"
+}
+[Time] LLM extraction: 28931ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 28931ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\008_067_642-HuN_%7C_G-H_ro.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.14.25.796.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7850304,
+  "name": "HUN|Elcfe",
+  "language": "Cyrillic",
+  "nameLatin": "HUN|Elcfe"
+}
+[Time] LLM extraction: 29252ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 29252ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\007_850_304-HUN%7CElcfe.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.14.50.796.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7757963,
+  "name": "HuN|Lehel",
+  "language": "English",
+  "nameLatin": "HuN|Lehel"
+}
+[Time] LLM extraction: 28330ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 28330ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\007_757_963-HuN%7CLehel.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.15.15.830.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7719362,
+  "name": "HUN|B®B;€",
+  "language": "Cyrillic",
+  "nameLatin": "HUN|B®B;€"
+}
+[Time] LLM extraction: 30570ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 30570ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\007_719_362-HUN%7CB_B.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.15.29.930.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7691717,
+  "name": "HuN|Szabi",
+  "language": "Hungarian",
+  "nameLatin": "Hun|Szabi"
+}
+[Time] LLM extraction: 30523ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 30523ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\007_691_717-Hun%7CSzabi.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.15.49.846.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7611889,
+  "name": "HuN|Konrád gróf",
+  "language": "Hungarian",
+  "nameLatin": "HuN|Konrad grof"
+}
+[Time] LLM extraction: 32888ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32888ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\007_611_889-HuN%7CKonrad_grof.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.16.07.980.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7574438,
+  "name": "HuN | Treff2",
+  "language": "English",
+  "nameLatin": "HuN | Treff2"
+}
+[Time] LLM extraction: 30273ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 30273ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\007_574_438-HuN_%7C_Treff2.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.17.12.247.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7124415,
+  "name": "HuN|LordEdmund",
+  "language": "English",
+  "nameLatin": "HuN|LordEdmund"
+}
+[Time] LLM extraction: 30157ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 30157ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\007_124_415-HuN%7CLordEdmund.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.21.09.563.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7064561,
+  "name": "HuN|zSepultura",
+  "language": "English",
+  "nameLatin": "HunzSepultura"
+}
+[Time] LLM extraction: 30556ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 30556ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\007_064_561-HunzSepultura.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.22.06.930.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6733065,
+  "name": "HuN|eonil",
+  "language": "English",
+  "nameLatin": "Huneonil"
+}
+[Time] LLM extraction: 30400ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 30400ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\006_733_065-Huneonil.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.22.15.063.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6663526,
+  "name": "HuN | საქართველო",
+  "language": "Georgian",
+  "nameLatin": "HuN | Sakartvelo"
+}
+[Time] LLM extraction: 33828ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 33828ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\006_663_526-HuN_%7C_Sakartvelo.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.22.35.463.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6509777,
+  "name": "HuN|Hercules",
+  "language": "English",
+  "nameLatin": "Hun|Hercules"
+}
+[Time] LLM extraction: 33306ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 33306ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\006_509_777-Hun%7CHercules.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.24.10.896.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6497074,
+  "name": "HuN|Tillusq01",
+  "language": "English",
+  "nameLatin": "HuN|Tillusq01"
+}
+[Time] LLM extraction: 33812ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 33812ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\006_497_074-HuN%7CTillusq01.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.24.36.814.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6412521,
+  "name": "HuN|Mitit",
+  "language": "English",
+  "nameLatin": "HuN|Mitit"
+}
+[Time] LLM extraction: 31363ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 31363ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\006_412_521-HuN%7CMitit.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.24.46.913.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6381596,
+  "name": "HuN| Bullpapa",
+  "language": "English",
+  "nameLatin": "HuN| Bullpapa"
+}
+[Time] LLM extraction: 32222ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32222ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\006_381_596-HuN%7C_Bullpapa.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.26.04.847.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6342370,
+  "name": "HuN|Tamásss",
+  "language": "Hungarian",
+  "nameLatin": "Hun|Tamasss"
+}
+[Time] LLM extraction: 33095ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 33095ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\006_342_370-Hun%7CTamasss.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.26.22.530.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6334214,
+  "name": "HuN | Baxi",
+  "language": "English",
+  "nameLatin": "HuN | Baxi"
+}
+[Time] LLM extraction: 32177ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32177ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\006_334_214-HuN_%7C_Baxi.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.26.31.063.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6300690,
+  "name": "HuN|Hunter ®",
+  "language": "English",
+  "nameLatin": "HuN|Hunter"
+}
+[Time] LLM extraction: 32525ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32525ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\006_300_690-HuN%7CHunter.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.26.47.863.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5886493,
+  "name": "HuN|NIX",
+  "language": "English",
+  "nameLatin": "HuN|NIX"
+}
+[Time] LLM extraction: 29217ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 29217ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\005_886_493-HuN%7CNIX.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.26.55.496.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5806987,
+  "name": "HuN | Elfbear",
+  "language": "English",
+  "nameLatin": "HuN | Elfbear"
+}
+[Time] LLM extraction: 29629ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 29629ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\005_806_987-HuN_%7C_Elfbear.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.27.03.496.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5788870,
+  "name": "HuN|Farkas",
+  "language": "English",
+  "nameLatin": "HuN|Farkas"
+}
+[Time] LLM extraction: 30649ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 30649ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\005_788_870-HuN%7CFarkas.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.28.03.764.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5767728,
+  "name": "HuN|Tivadar",
+  "language": "English",
+  "nameLatin": "HuN|Tivadar"
+}
+[Time] LLM extraction: 31603ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 31603ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\005_767_728-HuN%7CTivadar.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.28.31.180.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5745312,
+  "name": "HuN|Justme#34",
+  "language": "English",
+  "nameLatin": "HuN|Justme#34"
+}
+[Time] LLM extraction: 31741ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 31741ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\005_745_312-HuN%7CJustme_34.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.29.04.231.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5633019,
+  "name": "HuN|PlayerX",
+  "language": "English",
+  "nameLatin": "HuN|PlayerX"
+}
+[Time] LLM extraction: 34665ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 34665ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\005_633_019-HuN%7CPlayerX.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.29.21.096.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5471438,
+  "name": "HuN|Travis",
+  "language": "English",
+  "nameLatin": "HuN|Travis"
+}
+[Time] LLM extraction: 33469ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 33469ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\005_471_438-HuN%7CTravis.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.29.51.930.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5444432,
+  "name": "HuN| Attila",
+  "language": "English",
+  "nameLatin": "HuN| Attila"
+}
+[Time] LLM extraction: 33705ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 33705ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\005_444_432-HuN%7C_Attila.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.30.11.079.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5263996,
+  "name": "Batman HuN2",
+  "language": "English",
+  "nameLatin": "Batman HuN2"
+}
+[Time] LLM extraction: 32939ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32939ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\005_263_996-Batman_HuN2.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.30.21.180.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5123545,
+  "name": "Nachmalem",
+  "language": "German",
+  "nameLatin": "Nachmalem"
+}
+[Time] LLM extraction: 32717ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32717ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\005_123_545-Nachmalem.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.30.29.880.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4998856,
+  "name": "HuN | Vikii",
+  "language": "English",
+  "nameLatin": "HuN | Vikii"
+}
+[Time] LLM extraction: 32146ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32146ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\004_998_856-HuN_%7C_Vikii.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.32.28.680.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4647693,
+  "name": "HuN|図尺Yツ",
+  "language": "Japanese",
+  "nameLatin": "Hun|Tsu"
+}
+[Time] LLM extraction: 31679ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 31679ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\004_647_693-Hun%7CTsu.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.32.38.530.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4635880,
+  "name": "HuN|NapSugaR",
+  "language": "English",
+  "nameLatin": "HunNapsugaR"
+}
+[Time] LLM extraction: 32556ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32556ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\004_635_880-HunNapsugaR.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.32.57.463.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4489110,
+  "name": "HuN|nudli",
+  "language": "English",
+  "nameLatin": "Hun|nudli"
+}
+[Time] LLM extraction: 32238ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32238ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\004_489_110-Hun%7Cnudli.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.33.05.163.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4317709,
+  "name": "HuN | Sven",
+  "language": "English",
+  "nameLatin": "HuN | Sven"
+}
+[Time] LLM extraction: 33273ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 33273ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\004_317_709-HuN_%7C_Sven.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.33.12.863.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4162677,
+  "name": "HuN|Kensei",
+  "language": "English",
+  "nameLatin": "HuN|Kensei"
+}
+[Time] LLM extraction: 31900ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 31900ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\004_162_677-HuN%7CKensei.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.33.19.796.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 3781838,
+  "name": "HuN|Peet04",
+  "language": "English",
+  "nameLatin": "HuN|Peet04"
+}
+[Time] LLM extraction: 32135ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32135ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\003_781_838-HuN%7CPeet04.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.33.26.113.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 3388100,
+  "name": "HuN|Godd",
+  "language": "English",
+  "nameLatin": "HuN|Godd"
+}
+[Time] LLM extraction: 31918ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 31918ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\003_388_100-HuN%7CGodd.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.33.37.913.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 3335548,
+  "name": "HuN|AxeLock",
+  "language": "English",
+  "nameLatin": "HuN|AxeLock"
+}
+[Time] LLM extraction: 31983ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 31983ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\003_335_548-HuN%7CAxeLock.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.34.01.530.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 3200678,
+  "name": "HuN|Tomi7",
+  "language": "English",
+  "nameLatin": "Hun|Tomi7"
+}
+[Time] LLM extraction: 31507ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 31507ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\003_200_678-Hun%7CTomi7.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.34.07.830.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 3093443,
+  "name": "HuN|C◎Rgu$",
+  "language": "Chinese",
+  "nameLatin": "Hun|C◎Rgu$"
+}
+[Time] LLM extraction: 32256ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32256ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\003_093_443-Hun%7CC_Rgu.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.34.16.513.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 2724431,
+  "name": "HUN| Norbert",
+  "language": "Hungarian",
+  "nameLatin": "HUN| Norbert"
+}
+[Time] LLM extraction: 31459ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 31459ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\002_724_431-HUN%7C_Norbert.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.34.23.413.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 2085926,
+  "name": "HuN | TOLDI",
+  "language": "English",
+  "nameLatin": "HuN | TOLDI"
+}
+[Time] LLM extraction: 32206ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 32206ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\002_085_926-HuN_%7C_TOLDI.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\Screenshot_2026.12.11_00.34.32.663.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 1395623,
+  "name": "Lõlõ",
+  "language": "Latin",
+  "nameLatin": "Lõlõ"
+}
+[Time] LLM extraction: 31550ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\data.json (processing 31550ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\001_395_623-L_l.webp
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-11\clan\index.html
+Repo path: data/clan_clash/2026-12-11/clan
+Extensions: .png
+Total images in the table: 48
