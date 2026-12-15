@@ -8,7 +8,11 @@ coverage
 data/battle/examples/battleResult.json
 
 # APK / native bundles — exceed GitHub's 100 MB per-file limit (keep locally only)
+data/apk/
 data/**/*_APKPure.zip
+data/**/*.war
+#!data/**/*.war/
+data/**/*.apk
 data/**/*.xapk
 data/**/*_APKPure/main/assets/assetpack/main
 data/**/*_APKPure/**/libil2cpp.so
