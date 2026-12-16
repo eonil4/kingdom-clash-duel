@@ -13,8 +13,13 @@ export default defineConfig({
       provider: "v8",
       reporter: ["text", "json-summary"],
       include: ["scripts/**/*.mjs"],
-      // run-llm-real-test is a manual LM Studio integration script, not unit-testable.
-      exclude: ["scripts/**/tests/**", "scripts/llm/run-llm-real-test.mjs"],
+      // These scripts run real LM Studio extraction workflows and are integration entrypoints.
+      exclude: [
+        "scripts/**/tests/**",
+        "scripts/llm/run-llm-real-test.mjs",
+        "scripts/llm/run-clan-folder.mjs",
+        "scripts/llm/run-enemies-folder.mjs",
+      ],
       // Measured 93.8 stmts / 82.5 branch / 82.7 funcs; keep ~1 point of margin.
       thresholds: {
         statements: 93,

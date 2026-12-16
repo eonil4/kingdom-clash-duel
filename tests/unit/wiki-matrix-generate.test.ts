@@ -82,7 +82,7 @@ describe("matrix option parsers", () => {
 });
 
 describe("runMatrixGenerator", () => {
-  it("renders both sections in row-scroll mode with the zoom toolbar", async () => {
+  it("renders linked H3 row titles and table fragments without a document wrapper", async () => {
     const dir = await sampleFolder();
     const result = await runMatrixGenerator(parseArgs([dir]));
 
@@ -95,11 +95,10 @@ describe("runMatrixGenerator", () => {
     expect(result.initialPercent).toBe(100);
 
     const html = await fs.readFile(result.outputPath, "utf8");
-    expect(html).toContain("<!DOCTYPE html>");
-    expect(html).toContain("<h2>Enemies</h2>");
-    expect(html).toContain("<h2>Clan</h2>");
-    expect(html).toContain('id="zoom-toolbar"');
-    expect(html).toContain('id="row-alfa"');
+    expect(html).not.toMatch(/<!doctype html>|<html\b|<body\b/i);
+    expect(html).not.toContain("<h2>");
+    expect(html).not.toContain("zoom-toolbar");
+    expect(html).toContain('<h3 id="row-alfa"><a href="#row-alfa">Alfa</a></h3>');
     expect(html).toContain("data-orig-w");
     expect(html).toContain("Alfa%23Beta");
   });
@@ -123,8 +122,9 @@ describe("runMatrixGenerator", () => {
       parseArgs([dir, "--compact", "--view", "clan"]),
     );
     expect(compact.sections).toEqual(["Clan"]);
-    expect(compact.html).toContain("<h2>Clan</h2>");
-    expect(compact.html).not.toContain("<h2>Enemies</h2>");
+    expect(compact.html).toContain('<h3 id="row-alfa"><a href="#row-alfa">Alfa</a></h3>');
+    expect(compact.html).not.toContain("<h2>");
+    expect(compact.html).not.toContain("row-gamma");
 
     const sized = await runMatrixGenerator(
       parseArgs([dir, "--single-table", "--max-height", "300px"]),
@@ -132,15 +132,17 @@ describe("runMatrixGenerator", () => {
     expect(sized.html).toContain("max-height: 300px;");
   });
 
-  it("derives the initial zoom from width, height and scale", async () => {
+  it("derives the initial display size from width, height and scale without a zoom toolbar", async () => {
     const dir = await sampleFolder();
     const byWidth = await runMatrixGenerator(parseArgs([dir, "--width", "10px"]));
     expect(byWidth.initialPercent).toBe(50);
+    expect(byWidth.html).toContain('width="10"');
     const byHeight = await runMatrixGenerator(parseArgs([dir, "--height", "5px"]));
     expect(byHeight.initialPercent).toBe(50);
     const byScale = await runMatrixGenerator(parseArgs([dir, "--scale", "40%"]));
     expect(byScale.initialPercent).toBe(40);
-    expect(byWidth.html).toContain("Reset (50%)");
+    expect(byWidth.html).not.toContain("Reset (50%)");
+    expect(byWidth.html).not.toContain("zoom-toolbar");
   });
 
   it("covers explicit dimensions, extension filters and enemy-only views", async () => {

@@ -26,7 +26,7 @@ afterEach(async () => {
 });
 
 describe("generateWikiTable", () => {
-  it("writes a self-describing table for matching extensions", async () => {
+  it("writes a table fragment with linked H3 titles for matching extensions", async () => {
     const dir = await tmpDir();
     await fs.writeFile(path.join(dir, "b.webp"), "");
     await fs.writeFile(path.join(dir, "a.webp"), "");
@@ -35,8 +35,9 @@ describe("generateWikiTable", () => {
     const result = generateWikiTable(dir, ".webp");
     expect(result).toMatchObject({ empty: false, images: 2 });
     const html = await fs.readFile(result.outputPath, "utf8");
-    expect(html).toContain("<!DOCTYPE html>");
-    expect(html).toContain('<h3 id="img-a">');
+    expect(html.trimStart()).toMatch(/^<table>/);
+    expect(html).not.toMatch(/<!doctype html>|<html\b|<body\b/i);
+    expect(html).toContain('<h3 id="img-a"><a href="#img-a">a</a></h3>');
     expect(html).toContain("a.webp");
     expect(html).not.toContain("c.png");
   });
