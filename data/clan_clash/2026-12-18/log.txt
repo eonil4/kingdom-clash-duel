@@ -1,0 +1,832 @@
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.07.38.639.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 3415875,
+  "name": "GW|jorik",
+  "language": "English",
+  "nameLatin": "GW jorik"
+}
+[Time] LLM extraction: 36439ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 36439ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\003_415_875-GW_jorik.webp
+[2026-12-18T11:27:54.094Z] Screenshot_2026.12.18_12.07.38.639.png processed 36439ms name="GW|jorik"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.07.48.439.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 10891962,
+  "name": "GW|Wicht",
+  "language": "German",
+  "nameLatin": "GW|Wicht"
+}
+[Time] LLM extraction: 32953ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 32953ms)
+[2026-12-18T11:28:27.465Z] Screenshot_2026.12.18_12.07.48.439.png processed 32953ms name="GW|Wicht"
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\010_891_962-GW%7CWicht.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.07.58.572.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 9374182,
+  "name": "[GW]MAINHÄTTEN",
+  "language": "German",
+  "nameLatin": "GWMAINHATTEN"
+}
+[Time] LLM extraction: 33987ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33987ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\009_374_182-GWMAINHATTEN.webp
+[2026-12-18T11:29:01.745Z] Screenshot_2026.12.18_12.07.58.572.png processed 33987ms name="[GW]MAINHÄTTEN"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.08.10.172.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 3553594,
+  "name": "GW Poseidon",
+  "language": "English",
+  "nameLatin": "GW Poseidon"
+}
+[Time] LLM extraction: 32610ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 32610ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\003_553_594-GW_Poseidon.webp
+[2026-12-18T11:29:34.646Z] Screenshot_2026.12.18_12.08.10.172.png processed 32610ms name="GW Poseidon"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.08.24.489.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 3680937,
+  "name": "GW | Sal1891",
+  "language": "English",
+  "nameLatin": "GW | Sal1891"
+}
+[Time] LLM extraction: 33706ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33706ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\003_680_937-GW_%7C_Sal1891.webp
+[2026-12-18T11:30:08.702Z] Screenshot_2026.12.18_12.08.24.489.png processed 33706ms name="GW | Sal1891"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.08.37.372.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5772889,
+  "name": "GW I Austin",
+  "language": "English",
+  "nameLatin": "GW I Austin"
+}
+[Time] LLM extraction: 32321ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 32321ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\005_772_889-GW_I_Austin.webp
+[2026-12-18T11:30:41.446Z] Screenshot_2026.12.18_12.08.37.372.png processed 32321ms name="GW I Austin"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.08.51.271.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7838935,
+  "name": "GW Medju",
+  "language": "English",
+  "nameLatin": "GW Medju"
+}
+[Time] LLM extraction: 32864ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 32864ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\007_838_935-GW_Medju.webp
+[2026-12-18T11:31:14.641Z] Screenshot_2026.12.18_12.08.51.271.png processed 32864ms name="GW Medju"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.09.01.688.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5477694,
+  "name": "GW|Wotan9",
+  "language": "English",
+  "nameLatin": "GW Wotan9"
+}
+[Time] LLM extraction: 33315ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33315ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\005_477_694-GW_Wotan9.webp
+[2026-12-18T11:31:48.246Z] Screenshot_2026.12.18_12.09.01.688.png processed 33315ms name="GW|Wotan9"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.09.15.138.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 3298839,
+  "name": "GW | Bungie",
+  "language": "English",
+  "nameLatin": "GW | Bungie"
+}
+[Time] LLM extraction: 33556ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33556ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\003_298_839-GW_%7C_Bungie.webp
+[2026-12-18T11:32:22.213Z] Screenshot_2026.12.18_12.09.15.138.png processed 33556ms name="GW | Bungie"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.09.24.921.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 239,
+  "name": "GW | Butcher",
+  "language": "English",
+  "nameLatin": "GW | Butcher"
+}
+[Time] LLM extraction: 33368ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33368ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\000_000_239-GW_%7C_Butcher.webp
+[2026-12-18T11:32:56.097Z] Screenshot_2026.12.18_12.09.24.921.png processed 33368ms name="GW | Butcher"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.09.35.121.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4337787,
+  "name": "GW | Maacke300",
+  "language": "English",
+  "nameLatin": "GW | Maacke300"
+}
+[Time] LLM extraction: 34371ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 34371ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\004_337_787-GW_%7C_Maacke300.webp
+[2026-12-18T11:33:30.864Z] Screenshot_2026.12.18_12.09.35.121.png processed 34371ms name="GW | Maacke300"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.09.49.288.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 978671,
+  "name": "haji perog",
+  "language": "English",
+  "nameLatin": "haji perog"
+}
+[Time] LLM extraction: 33374ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33374ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\000_978_671-haji_perog.webp
+[2026-12-18T11:34:04.610Z] Screenshot_2026.12.18_12.09.49.288.png processed 33374ms name="haji perog"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.10.02.371.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8876326,
+  "name": "GW FOTIAS",
+  "language": "Greek",
+  "nameLatin": "GW FOTIAS"
+}
+[Time] LLM extraction: 33041ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33041ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\008_876_326-GW_FOTIAS.webp
+[2026-12-18T11:34:38.066Z] Screenshot_2026.12.18_12.10.02.371.png processed 33041ms name="GW FOTIAS"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.10.16.138.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 9291231,
+  "name": "GW | Crixus",
+  "language": "English",
+  "nameLatin": "GW | Crixus"
+}
+[Time] LLM extraction: 33451ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33451ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\009_291_231-GW_%7C_Crixus.webp
+[2026-12-18T11:35:11.872Z] Screenshot_2026.12.18_12.10.16.138.png processed 33451ms name="GW | Crixus"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.10.30.722.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 309,
+  "name": "GW | Spakalutzi",
+  "language": "English",
+  "nameLatin": "GW | Spakalutzi"
+}
+[Time] LLM extraction: 33425ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33425ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\000_000_309-GW_%7C_Spakalutzi.webp
+[2026-12-18T11:35:45.697Z] Screenshot_2026.12.18_12.10.30.722.png processed 33425ms name="GW | Spakalutzi"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.10.45.604.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5279214,
+  "name": "GW | Lord",
+  "language": "English",
+  "nameLatin": "GW | Lord"
+}
+[Time] LLM extraction: 33331ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33331ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\005_279_214-GW_%7C_Lord.webp
+[2026-12-18T11:36:19.443Z] Screenshot_2026.12.18_12.10.45.604.png processed 33331ms name="GW | Lord"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.11.00.438.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6855565,
+  "name": "GW | Streuner",
+  "language": "German",
+  "nameLatin": "GW | Streuner"
+}
+[Time] LLM extraction: 33279ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33279ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\006_855_565-GW_%7C_Streuner.webp
+[2026-12-18T11:36:53.135Z] Screenshot_2026.12.18_12.11.00.438.png processed 33279ms name="GW | Streuner"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.11.11.787.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5619348,
+  "name": "GW | Maximus",
+  "language": "English",
+  "nameLatin": "GW | Maximus"
+}
+[Time] LLM extraction: 34605ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 34605ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\005_619_348-GW_%7C_Maximus.webp
+[2026-12-18T11:37:28.245Z] Screenshot_2026.12.18_12.11.11.787.png processed 34605ms name="GW | Maximus"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.11.24.821.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8834897,
+  "name": "GW|Aseler",
+  "language": "English",
+  "nameLatin": "GW|Aseler"
+}
+[Time] LLM extraction: 34539ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 34539ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\008_834_897-GW%7CAseler.webp
+[2026-12-18T11:38:03.292Z] Screenshot_2026.12.18_12.11.24.821.png processed 34539ms name="GW|Aseler"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.11.40.821.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 11600647,
+  "name": "GW | Mauro",
+  "language": "English",
+  "nameLatin": "GW | Mauro"
+}
+[Time] LLM extraction: 33630ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33630ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\011_600_647-GW_%7C_Mauro.webp
+[2026-12-18T11:38:37.423Z] Screenshot_2026.12.18_12.11.40.821.png processed 33630ms name="GW | Mauro"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.11.56.288.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7096436,
+  "name": "GW | Thunder66",
+  "language": "English",
+  "nameLatin": "GW | Thunder66"
+}
+[Time] LLM extraction: 33686ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33686ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\007_096_436-GW_%7C_Thunder66.webp
+[2026-12-18T11:39:11.577Z] Screenshot_2026.12.18_12.11.56.288.png processed 33686ms name="GW | Thunder66"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.12.09.388.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7379268,
+  "name": "GW | Bax",
+  "language": "English",
+  "nameLatin": "GW | Bax"
+}
+[Time] LLM extraction: 33388ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 33388ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\007_379_268-GW_%7C_Bax.webp
+[2026-12-18T11:39:45.362Z] Screenshot_2026.12.18_12.12.09.388.png processed 33388ms name="GW | Bax"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.12.43.388.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8160039,
+  "name": "GW | hypi1",
+  "language": "English",
+  "nameLatin": "GW | hypi1"
+}
+[Time] LLM extraction: 34881ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 34881ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\008_160_039-GW_%7C_hypi1.webp
+[2026-12-18T11:40:20.641Z] Screenshot_2026.12.18_12.12.43.388.png processed 34881ms name="GW | hypi1"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.15.01.771.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 9975071,
+  "name": "GW|HaNnO",
+  "language": "English",
+  "nameLatin": "GWHaNnO"
+}
+[Time] LLM extraction: 34081ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 34081ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\009_975_071-GWHaNnO.webp
+[2026-12-18T11:40:55.071Z] Screenshot_2026.12.18_12.15.01.771.png processed 34081ms name="GW|HaNnO"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.15.14.521.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8458955,
+  "name": "GW | Arno",
+  "language": "English",
+  "nameLatin": "GW | Arno"
+}
+[Time] LLM extraction: 30373ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 30373ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\008_458_955-GW_%7C_Arno.webp
+[2026-12-18T11:41:25.742Z] Screenshot_2026.12.18_12.15.14.521.png processed 30373ms name="GW | Arno"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.15.27.888.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8468592,
+  "name": "GW|The Nikey",
+  "language": "English",
+  "nameLatin": "GW|The Nikey"
+}
+[Time] LLM extraction: 30212ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 30212ms)
+[2026-12-18T11:41:56.250Z] Screenshot_2026.12.18_12.15.27.888.png processed 30212ms name="GW|The Nikey"
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\008_468_592-GW%7CThe_Nikey.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.15.45.938.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 205,
+  "name": "GW El_Doedelero",
+  "language": "English",
+  "nameLatin": "GW El_Doedelero"
+}
+[Time] LLM extraction: 28236ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 28236ms)
+[2026-12-18T11:42:24.902Z] Screenshot_2026.12.18_12.15.45.938.png processed 28236ms name="GW El_Doedelero"
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\000_000_205-GW_El_Doedelero.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.16.04.038.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 9213089,
+  "name": "GW♠Parabellum",
+  "language": "English",
+  "nameLatin": "GW Parabellum"
+}
+[Time] LLM extraction: 28277ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 28277ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\009_213_089-GW_Parabellum.webp
+[2026-12-18T11:42:53.561Z] Screenshot_2026.12.18_12.16.04.038.png processed 28277ms name="GW♠Parabellum"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.16.22.954.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 7562565,
+  "name": "GW|Hosein",
+  "language": "Persian",
+  "nameLatin": "GW|Hosein"
+}
+[Time] LLM extraction: 29489ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 29489ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\007_562_565-GW%7CHosein.webp
+[2026-12-18T11:43:23.549Z] Screenshot_2026.12.18_12.16.22.954.png processed 29489ms name="GW|Hosein"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.16.40.671.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 205,
+  "name": "GW |Schau mamoi",
+  "language": "German",
+  "nameLatin": "GW Schau mamoi"
+}
+[Time] LLM extraction: 27923ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 27923ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\000_000_205-GW_Schau_mamoi.webp
+[2026-12-18T11:43:51.998Z] Screenshot_2026.12.18_12.16.40.671.png processed 27923ms name="GW |Schau mamoi"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.16.55.971.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 245,
+  "name": "GW | Pottkopp",
+  "language": "German",
+  "nameLatin": "GW | Pottkopp"
+}
+[Time] LLM extraction: 30998ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 30998ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\000_000_245-GW_%7C_Pottkopp.webp
+[2026-12-18T11:44:23.511Z] Screenshot_2026.12.18_12.16.55.971.png processed 30998ms name="GW | Pottkopp"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.17.17.688.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 9292108,
+  "name": "GW | Taurus 500",
+  "language": "English",
+  "nameLatin": "GW | Taurus 500"
+}
+[Time] LLM extraction: 32526ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 32526ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\009_292_108-GW_%7C_Taurus_500.webp
+[2026-12-18T11:44:56.522Z] Screenshot_2026.12.18_12.17.17.688.png processed 32526ms name="GW | Taurus 500"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.17.44.021.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8615275,
+  "name": "GW|agon",
+  "language": "English",
+  "nameLatin": "GWagon"
+}
+[Time] LLM extraction: 29761ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 29761ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\008_615_275-GWagon.webp
+[2026-12-18T11:45:26.812Z] Screenshot_2026.12.18_12.17.44.021.png processed 29761ms name="GW|agon"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.18.00.171.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 215,
+  "name": "GW| Mr Ripp",
+  "language": "English",
+  "nameLatin": "GW Mr Ripp"
+}
+[Time] LLM extraction: 29954ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 29954ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\000_000_215-GW_Mr_Ripp.webp
+[2026-12-18T11:45:57.222Z] Screenshot_2026.12.18_12.18.00.171.png processed 29954ms name="GW| Mr Ripp"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.20.18.339.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4399893,
+  "name": "GW | Aragorn",
+  "language": "English",
+  "nameLatin": "GW | Aragorn"
+}
+[Time] LLM extraction: 30694ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 30694ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\004_399_893-GW_%7C_Aragorn.webp
+[2026-12-18T11:46:28.377Z] Screenshot_2026.12.18_12.20.18.339.png processed 30694ms name="GW | Aragorn"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.20.31.271.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6174395,
+  "name": "GW I just Fun",
+  "language": "English",
+  "nameLatin": "GW I just Fun"
+}
+[Time] LLM extraction: 30393ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 30393ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\006_174_395-GW_I_just_Fun.webp
+[2026-12-18T11:46:59.327Z] Screenshot_2026.12.18_12.20.31.271.png processed 30393ms name="GW I just Fun"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.20.56.521.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 10719298,
+  "name": "GW | Klex",
+  "language": "English",
+  "nameLatin": "GW | Klex"
+}
+[Time] LLM extraction: 30925ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 30925ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\010_719_298-GW_%7C_Klex.webp
+[2026-12-18T11:47:30.760Z] Screenshot_2026.12.18_12.20.56.521.png processed 30925ms name="GW | Klex"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.21.11.788.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 10971776,
+  "name": "GW | Nordlicht",
+  "language": "German",
+  "nameLatin": "GW | Nordlicht"
+}
+[Time] LLM extraction: 30748ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 30748ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\010_971_776-GW_%7C_Nordlicht.webp
+[2026-12-18T11:48:02.051Z] Screenshot_2026.12.18_12.21.11.788.png processed 30748ms name="GW | Nordlicht"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.21.25.271.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 9589987,
+  "name": "GW | Ben",
+  "language": "English",
+  "nameLatin": "GW | Ben"
+}
+[Time] LLM extraction: 29473ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 29473ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\009_589_987-GW_%7C_Ben.webp
+[2026-12-18T11:48:32.030Z] Screenshot_2026.12.18_12.21.25.271.png processed 29473ms name="GW | Ben"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.21.38.121.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4929396,
+  "name": "GW Den87",
+  "language": "English",
+  "nameLatin": "GW Den87"
+}
+[Time] LLM extraction: 28487ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 28487ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\004_929_396-GW_Den87.webp
+[2026-12-18T11:49:01.070Z] Screenshot_2026.12.18_12.21.38.121.png processed 28487ms name="GW Den87"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.21.49.654.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 9598011,
+  "name": "GW | Zerro",
+  "language": "English",
+  "nameLatin": "GW | Zerro"
+}
+[Time] LLM extraction: 28136ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 28136ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\009_598_011-GW_%7C_Zerro.webp
+[2026-12-18T11:49:29.783Z] Screenshot_2026.12.18_12.21.49.654.png processed 28136ms name="GW | Zerro"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.22.00.938.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5083713,
+  "name": "GW Athos 8",
+  "language": "English",
+  "nameLatin": "GW Athos 8"
+}
+[Time] LLM extraction: 28121ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 28121ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\005_083_713-GW_Athos_8.webp
+[2026-12-18T11:49:58.442Z] Screenshot_2026.12.18_12.22.00.938.png processed 28121ms name="GW Athos 8"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.22.12.688.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8984118,
+  "name": "GW | Tunix",
+  "language": "English",
+  "nameLatin": "GW | Tunix"
+}
+[Time] LLM extraction: 27923ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 27923ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\008_984_118-GW_%7C_Tunix.webp
+[2026-12-18T11:50:26.916Z] Screenshot_2026.12.18_12.22.12.688.png processed 27923ms name="GW | Tunix"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.22.22.838.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5916729,
+  "name": "GW • Füma*",
+  "language": "German",
+  "nameLatin": "GW • Fuma*"
+}
+[Time] LLM extraction: 28464ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 28464ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\005_916_729-GW_Fuma%2A.webp
+[2026-12-18T11:50:56.008Z] Screenshot_2026.12.18_12.22.22.838.png processed 28464ms name="GW • Füma*"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.22.53.805.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 5765696,
+  "name": "GW/SirLancelot",
+  "language": "English",
+  "nameLatin": "GW/SirLancelot"
+}
+[Time] LLM extraction: 28526ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 28526ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\005_765_696-GW%2FSirLancelot.webp
+[2026-12-18T11:51:25.181Z] Screenshot_2026.12.18_12.22.53.805.png processed 28526ms name="GW/SirLancelot"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\Screenshot_2026.12.18_12.23.06.021.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4656744,
+  "name": "GW | Hauwech",
+  "language": "German",
+  "nameLatin": "GW | Hauwech"
+}
+[Time] LLM extraction: 28512ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\data.json (processing 28512ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\004_656_744-GW_%7C_Hauwech.webp
+[2026-12-18T11:51:54.363Z] Screenshot_2026.12.18_12.23.06.021.png processed 28512ms name="GW | Hauwech"
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-18\index.html
+Repo path: data/clan_clash/2026-12-18
+Extensions: .webp
+Total images in the table: 46
