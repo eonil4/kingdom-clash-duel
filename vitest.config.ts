@@ -20,12 +20,11 @@ export default defineConfig({
         "scripts/llm/run-clan-folder.mjs",
         "scripts/llm/run-enemies-folder.mjs",
       ],
-      // Measured 93.8 stmts / 82.5 branch / 82.7 funcs; keep ~1 point of margin.
       thresholds: {
-        statements: 93,
-        branches: 81,
-        functions: 81,
-        lines: 93,
+        statements: 100,
+        branches: 100,
+        functions: 100,
+        lines: 100,
       },
     },
   },
