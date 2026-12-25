@@ -25,7 +25,6 @@ export function cleanupPower(text) {
   let bestGroupedLen = 0;
   for (const m of raw.matchAll(groupedPattern)) {
     const digits = m[0].replace(/[^\d]+/g, "");
-    if (!digits) continue;
     if (digits.length > bestGroupedLen) {
       bestGroupedLen = digits.length;
       bestGrouped = Number(digits);
@@ -39,9 +38,7 @@ export function cleanupPower(text) {
     return Number(numericChunks[0]);
   }
 
-  const digits = raw.replace(/[^\d]+/g, "");
-  if (!digits) return undefined;
-  return Number(digits);
+  return undefined;
 }
 
 /**

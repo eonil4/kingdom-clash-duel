@@ -49,6 +49,21 @@ describe("log", () => {
     expect(out).toHaveBeenCalledTimes(2);
   });
 
+  it("normalizes configured levels and falls back for unknown levels", () => {
+    const out = vi.spyOn(console, "log").mockImplementation(() => {});
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+
+    process.env.LOG_LEVEL = "  WARN ";
+    log.warn("visible");
+    log.info("hidden");
+    expect(warn).toHaveBeenCalledWith("visible");
+    expect(out).not.toHaveBeenCalled();
+
+    process.env.LOG_LEVEL = "not-a-level";
+    log.info("fallback");
+    expect(out).toHaveBeenCalledWith("fallback");
+  });
+
   it("logOnce dedupes per key and level", () => {
     process.env.LOG_LEVEL = "debug";
     const warn = vi.spyOn(console, "warn").mockImplementation(() => {});

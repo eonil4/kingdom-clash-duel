@@ -1,11 +1,13 @@
 // check-imports:ignore-file — the import-like strings below are fixtures, not imports.
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import fs from "fs/promises";
 import os from "os";
 import path from "path";
+import { fileURLToPath } from "node:url";
 import {
   collectScriptFiles,
   findBrokenImports,
+  runIfMain,
   runImportCheck,
 } from "../../scripts/check-imports.mjs";
 
@@ -54,6 +56,22 @@ describe("runImportCheck", () => {
     });
     expect(ok.code).toBe(0);
     expect(logs[0]).toContain("All relative imports resolve (1 files");
+  });
+
+  it("uses the default roots after filtering separator and undefined arguments", () => {
+    const logs: string[] = [];
+    const errors: string[] = [];
+    const result = runImportCheck([undefined as unknown as string, "--"], {
+      log: (line) => logs.push(String(line)),
+      error: (line) => errors.push(String(line)),
+    });
+
+    expect(result.code).toBe(0);
+    expect(result.files).toContain(
+      fileURLToPath(new URL("../../scripts/check-imports.mjs", import.meta.url)),
+    );
+    expect(logs[0]).toContain("scripts, tests");
+    expect(errors).toEqual([]);
   });
 });
 
@@ -126,5 +144,40 @@ describe("findBrokenImports", () => {
       "utf8",
     );
     expect(findBrokenImports([file])).toEqual([]);
+  });
+});
+
+describe("check-imports CLI entry point", () => {
+  it("runs main only for the matching module path", async () => {
+    const validDir = await tmpDir();
+    await fs.writeFile(path.join(validDir, "ok.mjs"), "");
+    const brokenDir = await tmpDir();
+    await fs.writeFile(
+      path.join(brokenDir, "broken.mjs"),
+      'import value from "./missing.mjs";\n',
+    );
+
+    const entryPath = fileURLToPath(
+      new URL("../../scripts/check-imports.mjs", import.meta.url),
+    );
+    const log = vi.spyOn(console, "log").mockImplementation(() => {});
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+    const exit = vi.spyOn(process, "exit").mockImplementation(() => undefined as never);
+
+    try {
+      runIfMain([validDir], path.join(validDir, "not-the-entrypoint.mjs"));
+      expect(exit).not.toHaveBeenCalled();
+
+      runIfMain([validDir], entryPath);
+      expect(log).toHaveBeenCalledWith(expect.stringContaining("All relative imports resolve"));
+
+      runIfMain([brokenDir], entryPath);
+      expect(error).toHaveBeenCalledWith(expect.stringContaining("MISSING"));
+      expect(exit).toHaveBeenCalledWith(1);
+    } finally {
+      log.mockRestore();
+      error.mockRestore();
+      exit.mockRestore();
+    }
   });
 });

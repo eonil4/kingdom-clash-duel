@@ -44,13 +44,11 @@ export async function writeJsonAtomic(
   );
   await fs.writeFile(tmpPath, `${JSON.stringify(value, null, indent)}\n`, "utf8");
 
-  let lastErr;
   for (let attempt = 0; attempt < RENAME_ATTEMPTS; attempt++) {
     try {
       await rename(tmpPath, filePath);
       return;
     } catch (err) {
-      lastErr = err;
       if (!isRetryableFsError(err) || attempt === RENAME_ATTEMPTS - 1) {
         try {
           await fs.unlink(tmpPath);
@@ -62,5 +60,4 @@ export async function writeJsonAtomic(
       await delay(RETRY_BASE_MS * (attempt + 1));
     }
   }
-  throw lastErr;
 }

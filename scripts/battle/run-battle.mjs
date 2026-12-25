@@ -211,27 +211,72 @@ export async function runBattle(args) {
   return { result, outputPath: outAbs };
 }
 
-async function main() {
-  const args = parseArgs(process.argv.slice(2));
-  const { result, outputPath } = await runBattle(args);
+/**
+ * @param {string[]} [argv]
+ * @param {{ run?: typeof runBattle, log?: (...args: any[]) => void }} [deps]
+ */
+export async function runBattleCli(
+  argv = process.argv.slice(2),
+  { run = runBattle, log = (...args) => console.log(...args) } = {},
+) {
+  const args = parseArgs(argv);
+  const { result, outputPath } = await run(args);
 
-  console.log(
+  log(
     `${result.outcome} (${result.outcomeReason}) in ${result.durationSec}s` +
       ` | atkPower=${result.attacker.armyPower} defPower=${result.defender.armyPower}` +
       ` | dmg ${result.attacker.damageDealt}/${result.defender.damageDealt}` +
       ` | points~${result.clash.pointsEstimate}`,
   );
-  console.log(`Wrote ${outputPath}`);
+  log(`Wrote ${outputPath}`);
+  return { result, outputPath };
 }
 
-if (isMain(import.meta.url)) {
-  main().catch((err) => {
+/**
+ * CLI error boundary; returns a status instead of exiting so reporting can be tested.
+ * @param {string[]} [argv]
+ * @param {{ run?: typeof runBattle, log?: (...args: any[]) => void }} [deps]
+ */
+export async function runBattleMain(argv = process.argv.slice(2), deps = {}) {
+  try {
+    const result = await runBattleCli(argv, deps);
+    return { code: 0, result };
+  } catch (err) {
     if (err instanceof UsageError) {
       console.error(err.message);
       usage();
     } else {
       console.error(err instanceof Error ? err.message : err);
     }
-    process.exit(1);
-  });
+    return { code: 1 };
+  }
+}
+
+/**
+ * @param {string[]} [argv]
+ * @param {{
+ *   run?: typeof runBattle,
+ *   log?: (...args: any[]) => void,
+ *   exit?: (code: number) => void,
+ * }} [deps]
+ */
+export async function main(argv = process.argv.slice(2), deps = {}) {
+  const { code } = await runBattleMain(argv, deps);
+  if (code !== 0) (deps.exit ?? ((status) => process.exit(status)))(code);
+}
+
+/**
+ * @param {unknown} err
+ * @param {{ logError?: (...args: any[]) => void, exit?: (code: number) => void }} [deps]
+ */
+export function handleMainError(
+  err,
+  { logError = (...args) => console.error(...args), exit = (code) => process.exit(code) } = {},
+) {
+  logError(err instanceof Error ? err.message : err);
+  exit(1);
+}
+
+if (isMain(import.meta.url)) {
+  main().catch((err) => handleMainError(err));
 }

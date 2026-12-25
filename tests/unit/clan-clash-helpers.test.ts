@@ -1,15 +1,25 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import fs from "fs/promises";
+import fsSync from "fs";
+import { syncBuiltinESMExports } from "module";
+import { EventEmitter } from "events";
 import os from "os";
 import path from "path";
+import { fileURLToPath } from "url";
 import {
   collectDirsUpToDepth,
   dirExistsAndNotEmpty,
   loadDefaultModel,
+  parseArgs,
+  parseFullFlag,
+  parseRecursiveLevel,
   processFolder,
+  resolveConvertTarget,
   resolveDefaultDir,
   runClanClash,
+  runClanClashCli,
   runNode,
+  runWikiTable,
   runWikiTablesAfterConvert,
 } from "../../scripts/llm/clan-clash.mjs";
 
@@ -45,6 +55,34 @@ describe("discovery helpers", () => {
     expect(loadDefaultModel()).toMatch(/\S/);
   });
 
+  it("uses the fallback model when the config file cannot be read", () => {
+    const readFile = vi.spyOn(fsSync, "readFileSync").mockImplementation(() => {
+      throw new Error("config unavailable");
+    });
+    syncBuiltinESMExports();
+
+    try {
+      expect(loadDefaultModel()).toBe("qwen/qwen3-vl-8b");
+    } finally {
+      readFile.mockRestore();
+      syncBuiltinESMExports();
+    }
+  });
+
+  it("uses the fallback model when the configured model is blank", () => {
+    const readFile = vi
+      .spyOn(fsSync, "readFileSync")
+      .mockReturnValue(JSON.stringify({ defaultModel: "  " }) as never);
+    syncBuiltinESMExports();
+
+    try {
+      expect(loadDefaultModel()).toBe("qwen/qwen3-vl-8b");
+    } finally {
+      readFile.mockRestore();
+      syncBuiltinESMExports();
+    }
+  });
+
   it("resolves the latest dated clan-clash folder", async () => {
     const root = await tmpDir();
     await fs.mkdir(path.join(root, "2026-01-01"));
@@ -71,6 +109,10 @@ describe("discovery helpers", () => {
     ]);
     expect(collectDirsUpToDepth(root, 2)).toContain(path.join(root, "a", "x"));
     expect(collectDirsUpToDepth(root, 2)).not.toContain(path.join(root, ".hidden"));
+
+    const file = path.join(root, "not-a-directory");
+    await fs.writeFile(file, "");
+    expect(collectDirsUpToDepth(file, 1)).toEqual([file]);
   });
 
   it("detects non-empty directories", async () => {
@@ -87,6 +129,74 @@ describe("discovery helpers", () => {
     expect(dirExistsAndNotEmpty(full)).toBe(true);
     expect(dirExistsAndNotEmpty(file)).toBe(false);
     expect(dirExistsAndNotEmpty(path.join(root, "missing"))).toBe(false);
+  });
+});
+
+describe("clan-clash CLI parsing", () => {
+  it("parses script, model, full, recursive, and passthrough options", () => {
+    expect(
+      parseArgs([
+        "--script",
+        "convert",
+        "--model",
+        "vision-model",
+        "--full=false",
+        "--recursive",
+        "2",
+        "--force",
+        "data/clan_clash/2026-01-02",
+      ]),
+    ).toEqual({
+      dir: "data/clan_clash/2026-01-02",
+      script: "convert",
+      model: "vision-model",
+      full: false,
+      recursive: 2,
+      passthrough: ["--force"],
+    });
+
+    expect(parseArgs(["--full"]).full).toBe(true);
+    expect(parseArgs(["--no-full"]).full).toBe(false);
+    expect(parseArgs(["--script"]).script).toBe("convert2");
+    expect(parseArgs(["-m", "alternate-model"]).model).toBe("alternate-model");
+    expect(parseArgs(["--", "folder"]).dir).toBe("folder");
+    expect(parseArgs(["--recursive", "folder"])).toMatchObject({
+      recursive: 1,
+      dir: "folder",
+    });
+    expect(parseArgs(["-r", "0"]).recursive).toBe(0);
+    expect(parseArgs(["--recursive=2"]).recursive).toBe(2);
+    expect(parseArgs(["--recursive", "-2", "folder"])).toMatchObject({
+      recursive: 1,
+      dir: "folder",
+      passthrough: ["-2"],
+    });
+    expect(parseArgs(["--mystery", "folder"]).passthrough).toEqual(["--mystery"]);
+    expect(parseArgs(["--full=yes", "--clear-cache"]).passthrough).toEqual([
+      "--clear-cache",
+    ]);
+  });
+
+  it("validates full and recursive values and maps scripts to extraction modes", () => {
+    expect(parseFullFlag(undefined)).toBe(true);
+    expect(parseFullFlag(null)).toBe(true);
+    expect(parseFullFlag("")).toBe(true);
+    expect(parseFullFlag("off")).toBe(false);
+    expect(parseFullFlag("yes")).toBe(true);
+    expect(parseFullFlag("on")).toBe(true);
+    expect(parseFullFlag("0")).toBe(false);
+    expect(() => parseFullFlag("sometimes")).toThrow("Invalid --full value");
+    expect(parseRecursiveLevel(undefined)).toBe(0);
+    expect(parseRecursiveLevel(null)).toBe(0);
+    expect(parseRecursiveLevel("")).toBe(0);
+    expect(() => parseRecursiveLevel("1.5")).toThrow("Invalid --recursive value");
+    expect(() => parseRecursiveLevel("NaN")).toThrow("Invalid --recursive value");
+    expect(() => parseRecursiveLevel("-1")).toThrow("Invalid --recursive value");
+    expect(resolveConvertTarget("convert")).toMatchObject({ mode: "screenshot" });
+    expect(resolveConvertTarget("convert2")).toMatchObject({ mode: "crops" });
+    expect(resolveConvertTarget("convert.js")).toMatchObject({ mode: "screenshot" });
+    expect(resolveConvertTarget("convert2.js")).toMatchObject({ mode: "crops" });
+    expect(() => resolveConvertTarget("unknown")).toThrow("Unknown --script");
   });
 });
 
@@ -109,9 +219,54 @@ describe("runNode", () => {
     },
     20_000,
   );
+
+  it("uses exit code 1 when the child closes without a code", async () => {
+    const child = new EventEmitter();
+    const spawn = vi.fn(() => child);
+    const result = runNode(["unused"], { spawn: spawn as never });
+
+    child.emit("close", null);
+
+    await expect(result).resolves.toBe(1);
+    expect(spawn).toHaveBeenCalledOnce();
+  });
+
+  it(
+    "tees stderr and appends child output to the supplied log file",
+    async () => {
+      const dir = await tmpDir();
+      const logPath = path.join(dir, "child.log");
+      const logFd = fsSync.openSync(logPath, "a");
+      const stdout = vi.spyOn(process.stdout, "write").mockImplementation(() => true);
+      const stderr = vi.spyOn(process.stderr, "write").mockImplementation(() => true);
+      try {
+        expect(
+          await runNode(
+            ["-e", "process.stdout.write('out'); process.stderr.write('err')"],
+            { logFd },
+          ),
+        ).toBe(0);
+      } finally {
+        fsSync.closeSync(logFd);
+      }
+      expect(stdout.mock.calls.some(([chunk]) => String(chunk).includes("out"))).toBe(true);
+      expect(stderr.mock.calls.some(([chunk]) => String(chunk).includes("err"))).toBe(true);
+      const logged = await fs.readFile(logPath, "utf8");
+      expect(logged).toContain("out");
+      expect(logged).toContain("err");
+    },
+    20_000,
+  );
 });
 
 describe("wiki helpers", () => {
+  it("uses the absolute folder when the wiki target is the repository root", async () => {
+    const { run, calls } = fakeRun(0);
+
+    await expect(runWikiTable(process.cwd(), ["webp"], undefined, run)).resolves.toBe(0);
+    expect(calls[0].args[1]).toBe(process.cwd());
+  });
+
   it("runs formation extraction and wiki tables for clan folders", async () => {
     const root = await tmpDir();
     const clan = path.join(root, "clan");
@@ -147,6 +302,98 @@ describe("wiki helpers", () => {
     const failing = fakeRun(5);
     expect(await runWikiTablesAfterConvert(root, undefined, {}, failing.run)).toBe(5);
     expect(failing.calls).toHaveLength(1);
+  });
+
+  it("generates the clan wiki without launching extraction when there are no images", async () => {
+    const root = await tmpDir();
+    const clan = path.join(root, "clan");
+    await fs.mkdir(clan);
+    await fs.writeFile(path.join(clan, "README.txt"), "no screenshots");
+    const { run, calls } = fakeRun(0);
+
+    expect(await runWikiTablesAfterConvert(root, undefined, {}, run)).toBe(0);
+    expect(calls).toHaveLength(2);
+    expect(calls.some((call) => path.basename(call.args[0]) === "llm-formation-extract.mjs")).toBe(
+      false,
+    );
+    expect(path.basename(calls.at(-1)!.args[0])).toBe("generate-wiki-table.mjs");
+  });
+
+  it("continues to the clan wiki when listing formation images fails", async () => {
+    const root = await tmpDir();
+    const clan = path.join(root, "clan");
+    await fs.mkdir(clan);
+    await fs.writeFile(path.join(clan, "README.txt"), "screenshots are unavailable");
+    const originalReaddir = fsSync.readdirSync.bind(fsSync);
+    let clanReads = 0;
+    const readdir = vi.spyOn(fsSync, "readdirSync").mockImplementation((dir, options) => {
+      if (path.resolve(String(dir)) === path.resolve(clan)) {
+        clanReads++;
+        if (clanReads === 2) throw new Error("cannot list images");
+        return ["member.png"] as never;
+      }
+      return originalReaddir(dir, options as never) as never;
+    });
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+
+    try {
+      const { run, calls } = fakeRun(0);
+      expect(await runWikiTablesAfterConvert(root, undefined, {}, run)).toBe(0);
+      expect(clanReads).toBe(2);
+      expect(calls).toHaveLength(2);
+      expect(warn).toHaveBeenCalledWith(
+        expect.stringContaining("error while processing clan folder"),
+      );
+    } finally {
+      readdir.mockRestore();
+      warn.mockRestore();
+    }
+  });
+
+  it("handles non-Error listing failures and closes only opened clan logs", async () => {
+    const root = await tmpDir();
+    const clan = path.join(root, "clan");
+    await fs.mkdir(clan);
+    await fs.writeFile(path.join(clan, "README.txt"), "not an image");
+
+    const originalReaddir = fsSync.readdirSync.bind(fsSync);
+    let clanReads = 0;
+    const readdir = vi.spyOn(fsSync, "readdirSync").mockImplementation((dir, options) => {
+      if (path.resolve(String(dir)) === path.resolve(clan)) {
+        clanReads++;
+        if (clanReads === 2) throw "listing denied";
+      }
+      return originalReaddir(dir, options as never) as never;
+    });
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+    const { run, calls } = fakeRun(0);
+
+    try {
+      expect(await runWikiTablesAfterConvert(root, undefined, {}, run)).toBe(0);
+      expect(warn).toHaveBeenCalledWith(
+        expect.stringContaining("error while processing clan folder: listing denied"),
+      );
+      expect(calls).toHaveLength(2);
+    } finally {
+      readdir.mockRestore();
+      warn.mockRestore();
+    }
+
+    const noLog = await tmpDir();
+    const noLogClan = path.join(noLog, "clan");
+    await fs.mkdir(noLogClan);
+    await fs.writeFile(path.join(noLogClan, "README.txt"), "not an image");
+    const open = vi.spyOn(fsSync, "openSync").mockImplementation(() => {
+      return undefined as never;
+    });
+
+    try {
+      const noLogRun = fakeRun(0);
+      expect(await runWikiTablesAfterConvert(noLog, undefined, {}, noLogRun.run)).toBe(0);
+      expect(noLogRun.calls).toHaveLength(2);
+    } finally {
+      open.mockRestore();
+    }
   });
 
   it("continues after a failed formation extractor and stops on failing clan/duel wikis", async () => {
@@ -214,6 +461,26 @@ describe("processFolder and runClanClash", () => {
     expect(failing.calls).toHaveLength(1);
   });
 
+  it("uses the absolute repository root when reporting the root folder", async () => {
+    const root = process.cwd();
+    const { run, calls } = fakeRun(0);
+
+    expect(await processFolder(job(root), run)).toBe(0);
+    expect(calls[0].args[1]).toBe(root);
+
+    const open = vi.spyOn(fsSync, "openSync").mockReturnValue(9876 as never);
+    const close = vi.spyOn(fsSync, "closeSync").mockImplementation(() => {});
+    try {
+      const rootRun = fakeRun(0);
+      expect(await runClanClash({ dirAbs: root, model: "test-model" }, { run: rootRun.run, env: {} }))
+        .toBe(0);
+      expect(rootRun.calls).toHaveLength(1);
+    } finally {
+      open.mockRestore();
+      close.mockRestore();
+    }
+  });
+
   it("runs wiki folders after a successful --full convert", async () => {
     const root = await tmpDir();
     const { run, calls } = fakeRun(0);
@@ -265,5 +532,89 @@ describe("processFolder and runClanClash", () => {
     const { run, calls } = fakeRun(0);
     await runClanClash({ dirAbs: root }, { run, env: { LLM_MODEL: "env-model" } });
     expect(calls[0].options?.env?.LLM_MODEL).toBe("env-model");
+  });
+
+  it("resolves the default model when neither CLI nor environment supplies one", async () => {
+    const root = await tmpDir();
+    const { run, calls } = fakeRun(0);
+
+    await runClanClash({ dirAbs: root }, { run, env: {} });
+
+    expect(calls[0].options?.env?.LLM_MODEL).toMatch(/\S/);
+  });
+});
+
+describe("runClanClashCli", () => {
+  it("reports missing or invalid folders and runs a valid folder", async () => {
+    const errors: string[] = [];
+    expect(
+      await runClanClashCli([], {
+        resolveDefault: () => undefined,
+        error: (message: unknown) => errors.push(String(message)),
+      }),
+    ).toBe(1);
+    expect(errors[0]).toContain("Usage:");
+
+    const root = await tmpDir();
+    expect(
+      await runClanClashCli([path.join(root, "missing")], {
+        error: (message: unknown) => errors.push(String(message)),
+      }),
+    ).toBe(1);
+    expect(errors[1]).toContain("Not a directory");
+
+    const file = path.join(root, "not-a-folder.txt");
+    await fs.writeFile(file, "");
+    expect(
+      await runClanClashCli([file], {
+        error: (message: unknown) => errors.push(String(message)),
+      }),
+    ).toBe(1);
+    expect(errors[2]).toContain("Not a directory");
+
+    const { run, calls } = fakeRun(0);
+    expect(
+      await runClanClashCli([root], {
+        run,
+        env: { LLM_MODEL: "test-model" },
+      }),
+    ).toBe(0);
+    expect(calls).toHaveLength(1);
+    expect(calls[0].args).toContain("--mode");
+    expect(calls[0].args).toContain("crops");
+  });
+
+  it("runs the direct entrypoint and handles Error and non-Error failures", async () => {
+    const entry = fileURLToPath(new URL("../../scripts/llm/clan-clash.mjs", import.meta.url));
+    const originalArgv = process.argv;
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+    const exit = vi.spyOn(process, "exit").mockImplementation(() => undefined as never);
+
+    try {
+      for (const failure of [new Error("filesystem failed"), "filesystem failed"]) {
+        vi.resetModules();
+        process.argv = [process.execPath, entry, "ignored"];
+        const exists = vi.spyOn(fsSync, "existsSync").mockImplementation(() => {
+          throw failure;
+        });
+
+        try {
+          await import("../../scripts/llm/clan-clash.mjs");
+          await vi.waitFor(() => expect(exit).toHaveBeenCalledWith(1));
+          expect(error).toHaveBeenCalledWith(
+            failure instanceof Error ? failure.message : failure,
+          );
+        } finally {
+          exists.mockRestore();
+          exit.mockClear();
+          error.mockClear();
+        }
+      }
+    } finally {
+      process.argv = originalArgv;
+      error.mockRestore();
+      exit.mockRestore();
+      vi.restoreAllMocks();
+    }
   });
 });

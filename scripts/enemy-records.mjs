@@ -158,7 +158,7 @@ export async function loadEnemyMap(workspaceRoot = WORKSPACE_ROOT) {
                     path.join(dir, sourceName),
                     {
                       power: Number(e.power),
-                      nameLatinRaw: e.nameLatin || e.name || "",
+                      nameLatinRaw: e.nameLatin || e.name,
                       nameEnglish: undefined,
                       nameRaw: e.name || undefined,
                     },
@@ -184,11 +184,11 @@ export async function loadEnemyMap(workspaceRoot = WORKSPACE_ROOT) {
       logOnce(
         "warn",
         `data-json-parse:${failedPath}`,
-        `[Data] ignoring unparseable ${failedPath}: ${err instanceof Error ? err.message : String(err)}`,
+        `[Data] ignoring unparseable ${failedPath}: ${err.message}`,
       );
     }
 
-    for (const e of entries || []) {
+    for (const e of entries) {
       if (e.isDirectory()) {
         await walkDirs(path.join(dir, e.name));
       }
@@ -215,8 +215,8 @@ export function parsePowerFromOriginalBasename(fileBasename) {
   const stem = fileBasename.replace(/\.[^/.]+$/, "");
   const m = stem.match(/^(\d{3})_(\d{3})_(\d{3})(?:-|$)/);
   if (!m) return undefined;
-  const n = Number(`${m[1]}${m[2]}${m[3]}`);
-  return Number.isFinite(n) && n >= 0 ? n : undefined;
+  // The pattern contains only nine decimal digits, so this is finite and non-negative.
+  return Number(`${m[1]}${m[2]}${m[3]}`);
 }
 
 /**

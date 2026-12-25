@@ -1,8 +1,8 @@
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import fs from "fs/promises";
 import os from "os";
 import path from "path";
-import { readArmy, runBattle } from "../../scripts/battle/run-battle.mjs";
+import { readArmy, runBattleCli } from "../../scripts/battle/run-battle.mjs";
 
 const dirs: string[] = [];
 
@@ -52,6 +52,7 @@ const TABLES: Record<string, unknown> = {
 };
 
 afterEach(async () => {
+  vi.restoreAllMocks();
   for (const dir of dirs.splice(0)) {
     await fs.rm(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 50 });
   }
@@ -88,21 +89,26 @@ describe("runBattle", () => {
       displayName: id,
       slots: [{ kind: "troop", troopId: "T1", level: 1, slotIndex: 0 }],
     });
-    await fs.writeFile(attacker, JSON.stringify(army("atk")));
+    await fs.writeFile(
+      attacker,
+      JSON.stringify({ ...army("atk"), seed: 7 }),
+    );
     await fs.writeFile(defender, JSON.stringify(army("def")));
 
-    const { result, outputPath } = await runBattle({
+    const log = vi.spyOn(console, "log").mockImplementation(() => {});
+    const { result, outputPath } = await runBattleCli([
       attacker,
       defender,
       output,
-      seed: 7,
+      "--config-dir",
       configDir,
-    });
+    ]);
 
     expect(outputPath).toBe(output);
     expect(result).toMatchObject({
       mode: "clan_clash",
       seed: 7,
+      maxDurationSec: 300,
       outcome: expect.stringMatching(/^(Victory|Defeat|Draw)$/),
     });
     expect(result.attacker.armyPower).toBe(1000);
@@ -112,8 +118,24 @@ describe("runBattle", () => {
     expect(result.report.unitSummaries.defender).toHaveLength(3);
     expect(typeof result.clash.pointsEstimate).toBe("number");
     expect(result.engine.configSource).toBe(configDir);
+    expect(log).toHaveBeenCalledTimes(2);
+    expect(log.mock.calls[0][0]).toContain("points~");
+    expect(log.mock.calls[1][0]).toBe(`Wrote ${output}`);
 
     const written = JSON.parse(await fs.readFile(output, "utf8"));
     expect(written).toEqual(result);
+
+    const explicitSeed = await runBattleCli(
+      [
+        attacker,
+        defender,
+        path.join(workDir, "out", "explicit-seed.json"),
+        "--seed=9",
+        "--config-dir",
+        configDir,
+      ],
+      { log: () => {} },
+    );
+    expect(explicitSeed.result.seed).toBe(9);
   });
 });

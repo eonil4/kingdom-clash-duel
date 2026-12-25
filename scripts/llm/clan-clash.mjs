@@ -219,13 +219,13 @@ export function dirExistsAndNotEmpty(dirAbs) {
 
 /**
  * @param {string[]} nodeArgs
- * @param {{ cwd?: string, env?: NodeJS.ProcessEnv, logFd?: number }} [options]
+ * @param {{ cwd?: string, env?: NodeJS.ProcessEnv, logFd?: number, spawn?: typeof spawn }} [options]
  * @returns {Promise<number>}
  */
 export function runNode(nodeArgs, options = {}) {
-  const { cwd = ROOT, env = process.env, logFd } = options;
+  const { cwd = ROOT, env = process.env, logFd, spawn: spawnChild = spawn } = options;
   return new Promise((resolve) => {
-    const child = spawn(process.execPath, nodeArgs, {
+    const child = spawnChild(process.execPath, nodeArgs, {
       cwd,
       env,
       stdio: ["inherit", "pipe", "pipe"],
@@ -403,25 +403,41 @@ export async function runClanClash(
   return worstCode;
 }
 
-async function main() {
-  const parsed = parseArgs(process.argv.slice(2));
-  const dir = parsed.dir ?? resolveDefaultDir();
+/**
+ * CLI entry point split out for tests; returns the child exit code rather than exiting.
+ * @param {string[]} [argv]
+ * @param {{
+ *   run?: typeof runNode,
+ *   env?: NodeJS.ProcessEnv,
+ *   resolveDefault?: typeof resolveDefaultDir,
+ *   error?: (...args: any[]) => void,
+ * }} [options]
+ */
+export async function runClanClashCli(
+  argv = process.argv.slice(2),
+  { run = runNode, env = process.env, resolveDefault = resolveDefaultDir, error = console.error } = {},
+) {
+  const parsed = parseArgs(argv);
+  const dir = parsed.dir ?? resolveDefault();
   if (!dir) {
-    console.error(
+    error(
       "Usage: node scripts/llm/clan-clash.mjs [<dir>] [--full] [--recursive <n>] [--force] [--model <id>]\n" +
         "(no dir given and no data/clan_clash/YYYY-MM-DD folder found)",
     );
-    process.exit(1);
+    return 1;
   }
 
   const dirAbs = path.isAbsolute(dir) ? dir : path.resolve(ROOT, dir);
   if (!fs.existsSync(dirAbs) || !fs.statSync(dirAbs).isDirectory()) {
-    console.error(`Not a directory: ${dirAbs}`);
-    process.exit(1);
+    error(`Not a directory: ${dirAbs}`);
+    return 1;
   }
 
-  const code = await runClanClash({ dirAbs, ...parsed });
-  process.exit(code);
+  return runClanClash({ dirAbs, ...parsed }, { run, env });
+}
+
+async function main() {
+  process.exit(await runClanClashCli());
 }
 
 if (isMain(import.meta.url)) {

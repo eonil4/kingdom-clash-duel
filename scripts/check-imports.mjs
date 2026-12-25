@@ -102,6 +102,15 @@ function main(argv) {
   if (code !== 0) process.exit(code);
 }
 
-if (isMain(import.meta.url)) {
-  main(process.argv.slice(2));
+/**
+ * Run the CLI only when this module is the process entry point.
+ * @param {string[]} [argv]
+ * @param {string | undefined} [argv1]
+ */
+export function runIfMain(argv = process.argv.slice(2), argv1 = process.argv[1]) {
+  if (isMain(import.meta.url, argv1)) {
+    main(argv);
+  }
 }
+
+runIfMain();

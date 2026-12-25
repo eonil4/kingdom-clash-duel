@@ -3,6 +3,7 @@ import fs from "fs/promises";
 import os from "os";
 import path from "path";
 import sharp from "sharp";
+import { fileURLToPath } from "url";
 import {
   applyRenamePlans,
   buildTargetBasename,
@@ -33,6 +34,8 @@ async function tmpDir() {
 }
 
 afterEach(async () => {
+  vi.restoreAllMocks();
+  vi.resetModules();
   if (savedSkipOcr === undefined) delete process.env.RENAME_SKIP_OCR;
   else process.env.RENAME_SKIP_OCR = savedSkipOcr;
   for (const dir of dirs.splice(0)) {
@@ -46,6 +49,11 @@ describe("rename-enemies parseArgs", () => {
       only: "x.png",
       skipOcr: true,
     });
+    expect(parseArgs(["--", "--only", "after-separator.png"])).toEqual({
+      only: "after-separator.png",
+      skipOcr: false,
+    });
+    expect(parseArgs(["--unknown"])).toEqual({ only: undefined, skipOcr: false });
   });
 
   it("honours RENAME_SKIP_OCR=1", () => {
@@ -74,6 +82,8 @@ describe("buildTargetBasename", () => {
     expect(buildTargetBasename({ power: 5, nameLatin: String.raw`Babka\MAG` })).toBe(
       "000_000_005-Babka%5CMAG.webp",
     );
+    expect(buildTargetBasename({ power: 5 })).toBe("000_000_005-.webp");
+    expect(buildTargetBasename(null as never)).toMatch(/\.webp$/);
   });
 });
 
@@ -100,6 +110,9 @@ describe("map navigation helpers", () => {
     expect(
       getNestedMapping(tree, "data/clan_clash/2026-01-02/000_000_005-N.webp/extra"),
     ).toBeUndefined();
+    expect(getNestedMapping([], "data")).toBeUndefined();
+    expect(getNestedMapping({ data: [] }, "data/clan_clash")).toBeUndefined();
+    expect(getNestedMapping({ data: [] }, "data")).toBeUndefined();
   });
 
   it("reads folder nodes", () => {
@@ -107,6 +120,7 @@ describe("map navigation helpers", () => {
       "000_000_005-N.webp": { power: 5 },
     });
     expect(getNestedFolderNode(tree, "data/none")).toBeUndefined();
+    expect(getNestedFolderNode([], "data")).toBeUndefined();
   });
 
   it("builds workspace-relative map keys", () => {
@@ -139,6 +153,69 @@ describe("plan and apply helpers", () => {
     ]);
     expect(await collectRenamePlansFromMap(map, "does-not-match")).toEqual([]);
     expect(await collectRenamePlansFromMap(map, "000_000_005-Name.webp")).toHaveLength(1);
+
+    const alreadyCanonical = path.join(dir, "000_000_005-Name.webp");
+    await fs.writeFile(alreadyCanonical, "");
+    expect(
+      await collectRenamePlansFromMap(
+        {
+          [rel]: {
+            "000_000_005-Name.webp": {
+              power: 5,
+              name: "Name",
+              originalFileName: "000_000_005-Name.webp",
+            },
+          },
+        },
+        undefined,
+      ),
+    ).toEqual([]);
+
+    expect(
+      await collectRenamePlansFromMap(
+        {
+          [rel]: {
+            "000_000_005-Name.webp": {
+              power: 5,
+              name: "Name",
+              originalFileName: "./000_000_005-Name.webp",
+            },
+          },
+        },
+        undefined,
+      ),
+    ).toEqual([]);
+
+    expect(
+      await collectRenamePlansFromMap(
+        { [rel]: { "000_000_007-WithoutSource.webp": { power: 7, name: "N" } } },
+        undefined,
+      ),
+    ).toEqual([]);
+  });
+
+  it("falls back to entry originalFileName when the collected row omits it", async () => {
+    const dir = await workspaceTmpDir();
+    const source = path.join(dir, "entry-source.png");
+    await fs.writeFile(source, "");
+    const collectRows = vi.fn(() => [
+      {
+        folderAbs: dir,
+        originalFileName: undefined,
+        canonicalKey: "000_000_005-Name.webp",
+        entry: { originalFileName: "entry-source.png" },
+      },
+    ]);
+
+    await expect(
+      collectRenamePlansFromMap({}, undefined, WORKSPACE_ROOT, collectRows as never),
+    ).resolves.toEqual([
+      {
+        filePath: source,
+        newPath: path.join(dir, "000_000_005-Name.webp"),
+        mode: "convert",
+      },
+    ]);
   });
 
   it("finds mappings by direct key, original name and single-file pairing", async () => {
@@ -157,10 +234,131 @@ describe("plan and apply helpers", () => {
     };
     expect(await getMappingForRename(byOriginal, filePath)).toMatchObject({ power: 5 });
 
-    const pairing = { [rel]: { "000_000_005-Name.webp": entry } };
+    const bySourceFile = {
+      [rel]: { "000_000_005-Name.webp": { ...entry, sourceFile: "Screenshot_1.png" } },
+    };
+    expect(await getMappingForRename(bySourceFile, filePath)).toMatchObject({ power: 5 });
+
+    const mismatchDir = await workspaceTmpDir();
+    const mismatchRel = path.relative(WORKSPACE_ROOT, mismatchDir).split(path.sep).join("/");
+    const mismatchFile = path.join(mismatchDir, "unmapped.png");
+    await fs.writeFile(mismatchFile, "");
+    await fs.writeFile(path.join(mismatchDir, "another.png"), "");
+    const mismatchedSources = {
+      [mismatchRel]: {
+        "000_000_005-Name.webp": {
+          ...entry,
+          originalFileName: "different.png",
+          sourceFile: "different.png",
+        },
+        metadata: "not a mapping",
+        empty: null,
+      },
+    };
+    expect(await getMappingForRename(mismatchedSources, mismatchFile)).toBeUndefined();
+
+    const pairing = {
+      [rel]: {
+        "000_000_005-Name.webp": entry,
+        metadata: "not a file mapping",
+      },
+    };
     expect(await getMappingForRename(pairing, filePath)).toBe(entry);
     await fs.writeFile(path.join(dir, "Screenshot_2.png"), "");
     expect(await getMappingForRename(pairing, filePath)).toBeUndefined();
+
+    const nested = {
+      [rel]: {
+        "Screenshot_1.png": {
+          metadata: {},
+          "000_000_005-Name.webp": entry,
+        },
+      },
+    };
+    expect(await getMappingForRename(nested, filePath)).toBe(entry);
+    expect(
+      await getMappingForRename({}, path.join(WORKSPACE_ROOT, "root-level.png")),
+    ).toBeUndefined();
+
+    const nestedDir = await workspaceTmpDir();
+    const nestedRel = path.relative(WORKSPACE_ROOT, nestedDir).split(path.sep).join("/");
+    const loneSource = path.join(nestedDir, "lone.png");
+    await fs.writeFile(loneSource, "");
+    const nestedIndex = {
+      [nestedRel]: {
+        "source-group": {
+          metadata: {},
+          "000_000_005-Name.webp": entry,
+        },
+      },
+    };
+    expect(await getMappingForRename(nestedIndex, loneSource)).toBe(entry);
+
+    const absentDir = path.join(nestedDir, "absent");
+    const absentParts = path.relative(WORKSPACE_ROOT, absentDir).split(path.sep);
+    const absentMap: Record<string, unknown> = {};
+    let cursor: Record<string, unknown> = absentMap;
+    for (const part of absentParts) {
+      const next: Record<string, unknown> = {};
+      cursor[part] = next;
+      cursor = next;
+    }
+    expect(await getMappingForRename(absentMap, path.join(absentDir, "missing.png"))).toBeUndefined();
+
+    const readFailure = vi.spyOn(fs, "readdir").mockRejectedValue(new Error("unreadable folder"));
+    try {
+      expect(
+        await getMappingForRename(
+          { [nestedRel]: {} },
+          path.join(nestedDir, "unmapped.png"),
+        ),
+      ).toBeUndefined();
+    } finally {
+      readFailure.mockRestore();
+    }
+  });
+
+  it("plans WebP renames and skips map rows with missing source files", async () => {
+    const dir = await workspaceTmpDir();
+    const rel = path.relative(WORKSPACE_ROOT, dir).split(path.sep).join("/");
+    const source = path.join(dir, "source.webp");
+    await fs.writeFile(source, "");
+    const entry = {
+      power: 5,
+      name: "Name",
+      nameLatin: "Name",
+      originalFileName: "source.webp",
+    };
+    expect(
+      await collectRenamePlansFromMap(
+        { [rel]: { "000_000_005-Name.webp": entry } },
+        undefined,
+      ),
+    ).toEqual([
+      {
+        filePath: source,
+        newPath: path.join(dir, "000_000_005-Name.webp"),
+        mode: "rename",
+      },
+    ]);
+
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+    await expect(
+      collectRenamePlansFromMap(
+        {
+          [rel]: {
+            "000_000_006-Missing.webp": {
+              power: 6,
+              name: "Missing",
+              originalFileName: "not-on-disk.png",
+            },
+          },
+        },
+        undefined,
+      ),
+    ).resolves.toEqual([]);
+    expect(warn.mock.calls[0][0]).toContain("Map entry missing source file");
+    warn.mockRestore();
   });
 
   it("applies rename, convert and target-exists plans", async () => {
@@ -188,6 +386,10 @@ describe("plan and apply helpers", () => {
     await applyRenamePlans([{ filePath: leftover, newPath: target, mode: "convert" }]);
     expect(await fs.readFile(target, "utf8")).toBe("existing");
     await expect(fs.access(leftover)).rejects.toThrow();
+
+    await applyRenamePlans([
+      { filePath: path.join(dir, "already-removed.png"), newPath: target, mode: "convert" },
+    ]);
   });
 });
 
@@ -222,6 +424,24 @@ describe("disk planning and OCR refresh", () => {
       {
         filePath: source,
         newPath: path.join(dir, "000_000_005-Name.webp"),
+        mode: "convert",
+      },
+    ]);
+  });
+
+  it("falls back to a generated canonical basename when no folder key is indexed", async () => {
+    const dir = await workspaceTmpDir();
+    const source = path.join(dir, "unindexed.png");
+    await fs.writeFile(source, "");
+    const mapping = { power: 5, name: "Fallback" };
+    const getMapping = vi.fn(async () => mapping);
+
+    await expect(
+      collectRenamePlansFromDisk({}, [source], undefined, new Set(), getMapping as never),
+    ).resolves.toEqual([
+      {
+        filePath: source,
+        newPath: path.join(dir, buildTargetBasename(mapping)),
         mode: "convert",
       },
     ]);
@@ -279,10 +499,17 @@ describe("disk planning and OCR refresh", () => {
 
   it("finds direct and nested canonical keys", () => {
     const entry = { power: 1, name: "N" };
-    const folderNode = { "000_000_001-N.webp": entry, nestedFolder: { "002.webp": {} } };
+    const nestedEntry = { power: 2, name: "Nested" };
+    const folderNode = {
+      "000_000_001-N.webp": entry,
+      nestedFolder: { "002.webp": nestedEntry },
+    };
     expect(findCanonicalKey(folderNode, entry)).toBe("000_000_001-N.webp");
+    expect(findCanonicalKey(folderNode, nestedEntry)).toBe("002.webp");
     expect(findCanonicalKey(folderNode, folderNode.nestedFolder)).toBeNull();
     expect(findCanonicalKey({}, entry)).toBeNull();
+    expect(findCanonicalKey(null as never, entry)).toBeNull();
+    expect(findCanonicalKey([], entry)).toBeNull();
   });
 
   it("wraps the OCR refresh child process", async () => {
@@ -302,6 +529,16 @@ describe("disk planning and OCR refresh", () => {
     const failing = refreshFileMapWithOcr({}, (() => failingChild) as never);
     failingChild.emit("exit", 2);
     await expect(failing).rejects.toThrow("exit code 2");
+
+    const unknownExitChild = new EventEmitter();
+    const unknownExit = refreshFileMapWithOcr({}, (() => unknownExitChild) as never);
+    unknownExitChild.emit("exit", null);
+    await expect(unknownExit).rejects.toThrow("exit code unknown");
+
+    const spawnErrorChild = new EventEmitter();
+    const spawnError = refreshFileMapWithOcr({}, (() => spawnErrorChild) as never);
+    spawnErrorChild.emit("error", new Error("spawn failed"));
+    await expect(spawnError).rejects.toThrow("spawn failed");
   });
 });
 
@@ -311,9 +548,17 @@ describe("runRenameEnemies", () => {
     dirs.push(dir);
     const rel = path.relative(WORKSPACE_ROOT, dir).split(path.sep).join("/");
     const source = path.join(dir, "Screenshot_1.png");
+    const webpSource = path.join(dir, "Screenshot_2.webp");
     await fs.writeFile(source, "");
+    await fs.writeFile(webpSource, "");
     const map = {
       [rel]: {
+        "000_000_006-Other.webp": {
+          power: 6,
+          name: "Other",
+          nameLatin: "Other",
+          originalFileName: "Screenshot_2.webp",
+        },
         "000_000_005-Name.webp": {
           power: 5,
           name: "Name",
@@ -328,15 +573,18 @@ describe("runRenameEnemies", () => {
     const result = await runRenameEnemies(["--skip-ocr"], {
       loadMap: async () => map,
       loadFolders: async () => [{ absPath: dir, relPath: rel }],
-      collect: async () => [source],
+      collect: async () => [source, webpSource],
       apply,
-      log: (line) => logs.push(String(line)),
+      log: (line: unknown) => logs.push(String(line)),
     });
 
-    expect(result.renamePlans).toHaveLength(1);
+    expect(result.renamePlans).toHaveLength(2);
+    expect(
+      result.renamePlans.map((plan: { mode: "rename" | "convert" }) => plan.mode),
+    ).toEqual(["convert", "rename"]);
     expect(apply).toHaveBeenCalledWith(result.renamePlans);
     expect(logs.join("\n")).toContain("Skipping OCR");
-    expect(logs.join("\n")).toContain("Applying 1");
+    expect(logs.join("\n")).toContain("Applying 2");
   });
 
   it("refreshes the map when OCR is not skipped", async () => {
@@ -348,11 +596,55 @@ describe("runRenameEnemies", () => {
       collect: async () => [],
       refresh,
       apply: async () => {},
-      log: (line) => logs.push(String(line)),
+      log: (line: unknown) => logs.push(String(line)),
     });
     expect(refresh).toHaveBeenCalledWith({ only: undefined });
     expect(logs[0]).toContain("Refreshing");
     expect(logs.join("\n")).toContain("Configured folders: (none)");
+  });
+
+  it("orders mixed conversions and renames deterministically", async () => {
+    const dir = await fs.mkdtemp(path.join(WORKSPACE_ROOT, ".tmp-rename-"));
+    dirs.push(dir);
+    const rel = path.relative(WORKSPACE_ROOT, dir).split(path.sep).join("/");
+    const sources = ["first.png", "middle.webp", "last.png"].map((name) =>
+      path.join(dir, name),
+    );
+    for (const source of sources) await fs.writeFile(source, "");
+
+    const map = {
+      [rel]: {
+        "000_000_005-First.webp": {
+          power: 5,
+          name: "First",
+          originalFileName: "first.png",
+        },
+        "000_000_006-Middle.webp": {
+          power: 6,
+          name: "Middle",
+          originalFileName: "middle.webp",
+        },
+        "000_000_007-Last.webp": {
+          power: 7,
+          name: "Last",
+          originalFileName: "last.png",
+        },
+      },
+    };
+
+    const { renamePlans } = await runRenameEnemies(["--skip-ocr"], {
+      loadMap: async () => map,
+      loadFolders: async () => [{ absPath: dir, relPath: rel }],
+      collect: async () => sources,
+      apply: async () => {},
+      log: () => {},
+    });
+
+    expect(renamePlans.map((plan: { mode: "rename" | "convert" }) => plan.mode)).toEqual([
+      "convert",
+      "convert",
+      "rename",
+    ]);
   });
 });
 
@@ -361,12 +653,24 @@ describe("file helpers", () => {
     const dir = await tmpDir();
     await fs.writeFile(path.join(dir, "a.png"), "");
     await fs.writeFile(path.join(dir, "b.WEBP"), "");
+    for (const extension of [".jpg", ".jpeg", ".bmp", ".tif", ".tiff", ".gif"]) {
+      await fs.writeFile(path.join(dir, `supported${extension}`), "");
+    }
     await fs.writeFile(path.join(dir, "c.txt"), "");
     await fs.mkdir(path.join(dir, "sub"));
     await fs.writeFile(path.join(dir, "sub", "d.png"), "");
 
     const files = await collectImageFilesInFolderOnly(dir);
-    expect(files.map((f) => path.basename(f)).sort()).toEqual(["a.png", "b.WEBP"]);
+    expect(files.map((f: string) => path.basename(f)).sort()).toEqual([
+      "a.png",
+      "b.WEBP",
+      "supported.bmp",
+      "supported.gif",
+      "supported.jpeg",
+      "supported.jpg",
+      "supported.tif",
+      "supported.tiff",
+    ]);
   });
 
   it("unlinks an existing file and rejects a missing one", async () => {
@@ -376,5 +680,119 @@ describe("file helpers", () => {
     await unlinkWithRetry(file);
     await expect(fs.access(file)).rejects.toThrow();
     await expect(unlinkWithRetry(file, { attempts: 1 })).rejects.toThrow();
+    await expect(unlinkWithRetry(file, { attempts: 0 })).rejects.toBeUndefined();
+
+    const denied = vi.spyOn(fs, "unlink").mockRejectedValue(new Error("plain unlink failure"));
+    try {
+      await expect(unlinkWithRetry(file, { attempts: 2 })).rejects.toThrow("plain unlink failure");
+      expect(denied).toHaveBeenCalledOnce();
+    } finally {
+      denied.mockRestore();
+    }
+  });
+
+  it("retries EPERM failures before unlinking", async () => {
+    const dir = await tmpDir();
+    const file = path.join(dir, "retry-permission.txt");
+    await fs.writeFile(file, "");
+    const unlink = vi.spyOn(fs, "unlink").mockRejectedValueOnce(
+      Object.assign(new Error("permission busy"), { code: "EPERM" }),
+    );
+
+    try {
+      await unlinkWithRetry(file, { attempts: 2, baseMs: 0 });
+      expect(unlink).toHaveBeenCalledTimes(2);
+    } finally {
+      unlink.mockRestore();
+    }
+
+    const lockedFile = path.join(dir, "single-attempt.txt");
+    await fs.writeFile(lockedFile, "");
+    const locked = vi.spyOn(fs, "unlink").mockRejectedValue(
+      Object.assign(new Error("still locked"), { code: "EPERM" }),
+    );
+    try {
+      await expect(unlinkWithRetry(lockedFile, { attempts: 1, baseMs: 0 })).rejects.toThrow(
+        "still locked",
+      );
+      expect(locked).toHaveBeenCalledOnce();
+    } finally {
+      locked.mockRestore();
+    }
+  });
+
+  it("retries transient busy-file errors and stops after the configured attempts", async () => {
+    const dir = await tmpDir();
+    const retryFile = path.join(dir, "retry.txt");
+    await fs.writeFile(retryFile, "");
+    const retrySpy = vi.spyOn(fs, "unlink").mockRejectedValueOnce(
+      Object.assign(new Error("busy"), { code: "EBUSY" }),
+    );
+    await unlinkWithRetry(retryFile, { attempts: 2, baseMs: 0 });
+    expect(retrySpy).toHaveBeenCalledTimes(2);
+    retrySpy.mockRestore();
+
+    const busySpy = vi.spyOn(fs, "unlink").mockRejectedValue(
+      Object.assign(new Error("busy"), { code: "EBUSY" }),
+    );
+    await expect(
+      unlinkWithRetry(retryFile, { attempts: 2, baseMs: 0 }),
+    ).rejects.toThrow("busy");
+    expect(busySpy).toHaveBeenCalledTimes(2);
+    busySpy.mockRestore();
+  });
+});
+
+describe("rename-enemies CLI entrypoint", () => {
+  it("runs safely with empty mappings and handles a rejected map load", async () => {
+    const entry = fileURLToPath(new URL("../../scripts/llm/rename-enemies.mjs", import.meta.url));
+    const originalArgv = process.argv;
+    const logs: string[] = [];
+    const errors: unknown[] = [];
+    const log = vi.spyOn(console, "log").mockImplementation((...args) => {
+      logs.push(args.join(" "));
+    });
+    const error = vi.spyOn(console, "error").mockImplementation((value) => {
+      errors.push(value);
+    });
+    const exit = vi.spyOn(process, "exit").mockImplementation(() => undefined as never);
+
+    try {
+      process.argv = [process.execPath, entry, "--skip-ocr"];
+      vi.doMock("../../scripts/enemy-records.mjs", () => ({
+        collectEnemyEntriesFromMap: () => [],
+        formatPowerForFilename: (power: number) => String(power),
+        isFileEntryNode: () => false,
+        loadConfiguredFoldersFromRoot: async () => [],
+        loadEnemyMap: async () => ({}),
+        WORKSPACE_ROOT: process.cwd(),
+      }));
+      await import("../../scripts/llm/rename-enemies.mjs");
+      await vi.waitFor(() => expect(logs).toContain("Done."));
+      expect(exit).not.toHaveBeenCalled();
+      vi.doUnmock("../../scripts/enemy-records.mjs");
+
+      vi.resetModules();
+      process.argv = [process.execPath, entry, "--skip-ocr"];
+      vi.doMock("../../scripts/enemy-records.mjs", () => ({
+        collectEnemyEntriesFromMap: () => [],
+        formatPowerForFilename: (power: number) => String(power),
+        isFileEntryNode: () => false,
+        loadConfiguredFoldersFromRoot: async () => [],
+        loadEnemyMap: async () => {
+          throw "map unavailable";
+        },
+        WORKSPACE_ROOT: process.cwd(),
+      }));
+      await import("../../scripts/llm/rename-enemies.mjs");
+      await vi.waitFor(() => expect(exit).toHaveBeenCalledWith(1));
+      expect(errors).toContain("map unavailable");
+    } finally {
+      process.argv = originalArgv;
+      vi.doUnmock("../../scripts/enemy-records.mjs");
+      log.mockRestore();
+      error.mockRestore();
+      exit.mockRestore();
+    }
   });
 });

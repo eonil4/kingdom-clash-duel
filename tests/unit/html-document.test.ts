@@ -17,9 +17,9 @@ describe("wrapHtmlDocument", () => {
   });
 
   it("escapes the title and language", () => {
-    const html = wrapHtmlDocument({ title: "A&B <x>", body: "", lang: "en" });
+    const html = wrapHtmlDocument({ title: "A&B <x>", body: "", lang: 'en&<"' });
     expect(html).toContain("<title>A&amp;B &lt;x&gt;</title>");
-    expect(html).toContain('<html lang="en">');
+    expect(html).toContain('<html lang="en&amp;&lt;&quot;">');
   });
 });
 
@@ -35,5 +35,6 @@ describe("decodeFilenameDisplay", () => {
     expect(decodeFilenameDisplay("Khranitel%27%7C_SF")).toBe("Khranitel'|_SF");
     expect(decodeFilenameDisplay("literal%2527")).toBe("literal%27");
     expect(decodeFilenameDisplay("bad%ZZ%27")).toBe("bad%ZZ'");
+    expect(decodeFilenameDisplay("bad%E0%ZZ")).toBe("bad%E0%ZZ");
   });
 });

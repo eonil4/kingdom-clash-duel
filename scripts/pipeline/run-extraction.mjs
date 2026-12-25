@@ -42,9 +42,8 @@ async function resolveExistingOutput(sourceIndex, imagePath) {
   }
 }
 
-/** @param {object | undefined} entry */
+/** @param {object} entry */
 function mapEntryFromRow(entry) {
-  if (!entry || typeof entry !== "object") return undefined;
   const power = Number(entry.power);
   const name = typeof entry.name === "string" ? entry.name.trim() : "";
   if (!Number.isFinite(power) || !name) return undefined;

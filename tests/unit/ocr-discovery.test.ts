@@ -55,4 +55,31 @@ describe("discoverClanFolders", () => {
     const root = await tmpDir();
     expect(await discoverClanFolders(root)).toEqual([]);
   });
+
+  it("ignores non-date, missing, and unsupported folders and sorts supported results", async () => {
+    const root = await tmpDir();
+    const dataRoot = path.join(root, "data", "clan_clash");
+    await fs.mkdir(dataRoot, { recursive: true });
+    await fs.writeFile(path.join(dataRoot, "README.md"), "not a date folder");
+    await fs.mkdir(path.join(dataRoot, "2026-01-01"));
+
+    const unsupported = path.join(dataRoot, "2026-01-02", "clan");
+    await fs.mkdir(unsupported, { recursive: true });
+    await fs.writeFile(path.join(unsupported, "notes.txt"), "not an image");
+
+    const later = path.join(dataRoot, "2026-02-03", "clan");
+    await fs.mkdir(later, { recursive: true });
+    await fs.writeFile(path.join(later, "shot.JPEG"), "");
+
+    const earlier = path.join(dataRoot, "2026-01-30", "clan");
+    await fs.mkdir(earlier, { recursive: true });
+    await fs.writeFile(path.join(earlier, "shot.TIFF"), "");
+
+    const found = await discoverClanFolders(root);
+
+    expect(found.map((folder) => folder.relPath)).toEqual([
+      "data/clan_clash/2026-01-30/clan",
+      "data/clan_clash/2026-02-03/clan",
+    ]);
+  });
 });

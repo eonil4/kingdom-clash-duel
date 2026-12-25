@@ -217,15 +217,31 @@ export async function runConvert(
   return stats;
 }
 
-async function main() {
-  const parsed = parseArgs(process.argv.slice(2));
+/**
+ * Parse the CLI args and run conversion; an injected runner keeps usage handling testable.
+ * @param {string[]} [argv]
+ * @param {Parameters<typeof runConvert>[1] & {
+ *   execute?: typeof runConvert,
+ *   error?: (...args: any[]) => void,
+ * }} [options]
+ */
+export async function runConvertCli(
+  argv = process.argv.slice(2),
+  { execute = runConvert, error = console.error, ...deps } = {},
+) {
+  const parsed = parseArgs(argv);
   if (!parsed.folder) {
-    console.error(
+    error(
       "Usage: node scripts/llm/convert.mjs <folder> [--extractor llm|ocr] [--mode crops|screenshot] [--force] [--model <id>] [--clear-cache|--no-clear-cache]",
     );
-    process.exit(1);
+    return { usage: true };
   }
-  await runConvert(parsed);
+  return execute(parsed, deps);
+}
+
+async function main() {
+  const outcome = await runConvertCli();
+  if ("usage" in outcome) process.exit(1);
 }
 
 if (isMain(import.meta.url)) {

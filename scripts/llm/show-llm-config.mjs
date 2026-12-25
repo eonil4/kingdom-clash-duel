@@ -44,13 +44,14 @@ export function composeConfigSummary(config = {}, envLocal = {}, env = process.e
   const host = envLocal.LLM_HOST ?? env.LLM_HOST ?? config.host ?? "http://127.0.0.1:1234";
   const model = envLocal.LLM_MODEL ?? env.LLM_MODEL ?? config.defaultModel ?? null;
   const token = envLocal.LM_API_TOKEN ?? env.LM_API_TOKEN ?? null;
+  const tokenSource = token ? (envLocal.LM_API_TOKEN ? ".env.local" : "env") : null;
   const skipCache = envLocal.LLM_SKIP_CACHE_CLEAR ?? env.LLM_SKIP_CACHE_CLEAR ?? null;
 
   return {
     host: formatSource(host, envLocal.LLM_HOST ? ".env.local" : env.LLM_HOST ? "env" : "config"),
     model: formatSource(model, envLocal.LLM_MODEL ? ".env.local" : env.LLM_MODEL ? "env" : "config"),
     tokenPresent: !!token,
-    tokenSource: token ? (envLocal.LM_API_TOKEN ? ".env.local" : env.LM_API_TOKEN ? "env" : null) : null,
+    tokenSource,
     requestTimeoutMs: formatSource(config.requestTimeoutMs ?? 180000, "config"),
     clearPredictionCacheBeforeRun: formatSource(
       config.clearPredictionCacheBeforeRun === true,

@@ -35,6 +35,10 @@ describe("cleanupName", () => {
     expect(cleanupName("foo BAR baz")).toBe("BAR");
   });
 
+  it("falls back to the last candidate when there is no mixed or title case", () => {
+    expect(cleanupName("lowercase second")).toBe("second");
+  });
+
   it("drops digit-only and symbol-only candidates", () => {
     expect(cleanupName("012 HuN")).toBe("HuN");
     expect(cleanupName("123 !!!")).toBe("");
@@ -76,6 +80,7 @@ describe("scoreNameCandidate", () => {
     expect(scoreNameCandidate("HuN|Leonil")).toBe(14);
     expect(scoreNameCandidate(String.raw`Babka\MAG`)).toBe(21);
     expect(scoreNameCandidate(String.raw`Бабка\MAG`)).toBe(27);
+    expect(scoreNameCandidate("HuN[ZR]")).toBe(16);
   });
 
   it("penalises HUD-like tokens", () => {
@@ -94,6 +99,8 @@ describe("scoreNamePhrase", () => {
 
   it("still rejects pure digit phrases", () => {
     expect(scoreNamePhrase("123 456")).toBe(-1);
+    expect(scoreNamePhrase("   ")).toBe(-1);
+    expect(scoreNamePhrase(undefined as unknown as string)).toBe(-1);
   });
 });
 
@@ -108,12 +115,23 @@ describe("arenaCandidatePenalty", () => {
   it("penalises a leading letterless icon fragment", () => {
     expect(arenaCandidatePenalty("] IHOPYMK SP")).toBeGreaterThanOrEqual(15);
     expect(arenaCandidatePenalty("[MAG] HuN")).toBe(0);
+    expect(arenaCandidatePenalty("[*] Name")).toBe(0);
+    expect(arenaCandidatePenalty(String.raw`5ата\К`)).toBeGreaterThanOrEqual(40);
+  });
+
+  it("leaves a single token and legitimate two-letter tags unpenalised", () => {
+    expect(arenaCandidatePenalty("Myasnik")).toBe(0);
+    expect(arenaCandidatePenalty("Name ZR")).toBe(0);
+    expect(arenaCandidatePenalty("Name ab")).toBeGreaterThan(0);
+    expect(arenaCandidatePenalty("!!!")).toBeGreaterThan(0);
+    expect(arenaCandidatePenalty(undefined as unknown as string)).toBe(0);
   });
 });
 
 describe("arenaNameLineQuality", () => {
   it("rewards tags and mixed scripts", () => {
     expect(arenaNameLineQuality(String.raw`Babka\MAG`)).toBe(35);
+    expect(arenaNameLineQuality("Babka/MAG")).toBe(35);
     expect(arenaNameLineQuality("[MAG] HuN")).toBe(22);
     expect(arenaNameLineQuality("Бабка MAG")).toBe(25);
   });
@@ -140,6 +158,7 @@ describe("extractBestPhraseFromRawText", () => {
   it("skips HUD lines and prefers multi-word phrases", () => {
     expect(extractBestPhraseFromRawText("VS\n004 653\nHuN MAG")).toBe("HuN MAG");
     expect(extractBestPhraseFromRawText("one two")).toBe("one two");
+    expect(extractBestPhraseFromRawText("Alpha Beta\nГорький СФ")).toBe("Горький СФ");
   });
 
   it("biases towards Cyrillic phrases", () => {
@@ -149,12 +168,16 @@ describe("extractBestPhraseFromRawText", () => {
   it("returns empty when only HUD noise is present", () => {
     expect(extractBestPhraseFromRawText("VS\n12")).toBe("");
     expect(extractBestPhraseFromRawText("")).toBe("");
+    expect(extractBestPhraseFromRawText(undefined as unknown as string)).toBe("");
+    expect(extractBestPhraseFromRawText("123 | 456")).toBe("");
+    expect(extractBestPhraseFromRawText("HuN")).toBe("");
   });
 });
 
 describe("isLikelyOcrNoise", () => {
   it("flags empty and generic HUD tokens", () => {
     expect(isLikelyOcrNoise("")).toBe(true);
+    expect(isLikelyOcrNoise(undefined as unknown as string)).toBe(true);
     expect(isLikelyOcrNoise("PRT")).toBe(true);
     expect(isLikelyOcrNoise("BCDF")).toBe(true);
   });
@@ -176,6 +199,7 @@ describe("isLikelyOcrNoisePhrase", () => {
     expect(isLikelyOcrNoisePhrase("PRT BCDF")).toBe(true);
     expect(isLikelyOcrNoisePhrase("")).toBe(true);
     expect(isLikelyOcrNoisePhrase("   ")).toBe(true);
+    expect(isLikelyOcrNoisePhrase(undefined as unknown as string)).toBe(true);
   });
 });
 
@@ -187,10 +211,13 @@ describe("stripUnbalancedTagNoise", () => {
 
   it("drops unmatched brackets anywhere in the text", () => {
     expect(stripUnbalancedTagNoise("AulN]|TOLDI")).toBe("AulN|TOLDI");
+    expect(stripUnbalancedTagNoise("Name[Tag]]")).toBe("Name[Tag");
+    expect(stripUnbalancedTagNoise("[[Name]")).toBe("Name]");
   });
 
   it("keeps balanced tags intact", () => {
     expect(stripUnbalancedTagNoise("[MAG] HuN")).toBe("[MAG] HuN");
+    expect(stripUnbalancedTagNoise(undefined as unknown as string)).toBe("");
   });
 });
 
@@ -214,6 +241,7 @@ describe("stripLeadingClippedToken", () => {
     expect(stripLeadingClippedToken("HuN | TOLDI")).toBe("HuN | TOLDI");
     expect(stripLeadingClippedToken("HuN|Lehel")).toBe("HuN|Lehel");
     expect(stripLeadingClippedToken("A")).toBe("A");
+    expect(stripLeadingClippedToken(undefined as unknown as string)).toBe("");
   });
 });
 
@@ -236,6 +264,19 @@ describe("correctClanNameConfusables", () => {
     // The override replaces the built-in table entirely.
     expect(correctClanNameConfusables("AulN|TOLDI", { ZzZ: "HuN" })).toBe("AulN|TOLDI");
     expect(correctClanNameConfusables("AulN|TOLDI", { AulN: "  " })).toBe("AulN|TOLDI");
+    expect(
+      correctClanNameConfusables(
+        "AulN|TOLDI",
+        { "": "HuN", AulN: 123 } as unknown as Record<string, string>,
+      ),
+    ).toBe("AulN|TOLDI");
+    expect(
+      correctClanNameConfusables(
+        "AulN|TOLDI",
+        null as unknown as Record<string, string>,
+      ),
+    ).toBe("AulN|TOLDI");
+    expect(correctClanNameConfusables(undefined as unknown as string)).toBe("");
   });
 });
 
@@ -270,6 +311,8 @@ describe("stripLeadingClippedTokens", () => {
     expect(stripLeadingClippedTokens("hd Myasnik")).toBe("Myasnik");
     expect(stripLeadingClippedTokens("фил army")).toBe("фил army");
     expect(stripLeadingClippedTokens("Myasnik")).toBe("Myasnik");
+    expect(stripLeadingClippedTokens("a b c d e Name")).toBe("e Name");
+    expect(stripLeadingClippedTokens(undefined as unknown as string)).toBe("");
   });
 });
 
@@ -301,6 +344,7 @@ describe("isStrongFirstPassResult", () => {
     expect(isStrongFirstPassResult({ data: { text: "HuN 123 MAG", confidence: 90 } })).toBe(false);
     expect(isStrongFirstPassResult({ data: { text: "|", confidence: 99 } })).toBe(false);
     expect(isStrongFirstPassResult({})).toBe(false);
+    expect(isStrongFirstPassResult(null as unknown as { data: { text: string } })).toBe(false);
   });
 });
 
@@ -345,5 +389,11 @@ describe("pickClanName", () => {
         "fallback",
       ),
     ).toBe("HuN High");
+  });
+
+  it("uses a valid Latin candidate when the fallback has no script", () => {
+    expect(pickClanName([{ text: "HuN TOLDI" }], "")).toBe("HuN TOLDI");
+    expect(pickClanName(undefined as unknown as { text: string }[], undefined as unknown as string))
+      .toBe("");
   });
 });

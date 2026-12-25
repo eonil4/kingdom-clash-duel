@@ -53,6 +53,18 @@ describe("parseScanArgs", () => {
       forceOcr: true,
     });
     expect(parseScanArgs(["--", "--limit", "2"]).limit).toBe(2);
+    expect(parseScanArgs(["--unknown"])).toEqual({
+      limit: undefined,
+      only: undefined,
+      debugCrops: false,
+      forceOcr: false,
+    });
+    expect(parseScanArgs([undefined] as unknown as string[])).toEqual({
+      limit: undefined,
+      only: undefined,
+      debugCrops: false,
+      forceOcr: false,
+    });
   });
 });
 

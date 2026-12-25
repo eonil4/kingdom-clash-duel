@@ -260,7 +260,7 @@ function resolveAbilityStats(config, abilityId, levelRow) {
  * @param {object} partial
  */
 function makeUnit(partial) {
-  const maxHp = Math.max(1, Number(partial.hp) || 1);
+  const maxHp = Math.max(1, Number(partial.hp));
   return {
     ...partial,
     hp: maxHp,

@@ -40,14 +40,14 @@ export function cleanupName(text) {
 
   const mixedCase = candidates.filter((c) => /[A-Z]/.test(c) && /[a-z]/.test(c));
   if (mixedCase.length > 0) {
-    return mixedCase[mixedCase.length - 1] ?? "";
+    return mixedCase[mixedCase.length - 1];
   }
 
   const titleCase = candidates.filter((c) =>
     /^[\p{Lu}][\p{L}\d_\-\\|\[\]]+$/u.test(c),
   );
   const pool = titleCase.length > 0 ? titleCase : candidates;
-  return pool[pool.length - 1] ?? "";
+  return pool[pool.length - 1];
 }
 
 export function cleanupNamePhrase(text) {
@@ -99,7 +99,6 @@ export function scoreNameCandidate(name) {
   if (!/^[\p{L}][\p{L}\d_\-\\|\[\]]{1,48}$/u.test(name)) return -1;
   let score = name.length;
   if (/\p{Lu}/u.test(name) && /\p{Ll}/u.test(name)) score += 4;
-  if (/^\d+$/.test(name)) score -= 10;
   if (/^(VS|LV|WWW)$/i.test(name)) score -= 3;
   if (/[\p{sc=Cyrillic}]/u.test(name) && /[A-Za-z]{2}/.test(name)) score += 6;
   if (/\\/.test(name)) score += 8;
@@ -201,7 +200,6 @@ export async function refineEnemyNameWithTestFolderCrops(
 
 /** Primary full screenshots in `test/` — not used as name-reference crops. */
 function isTestFolderPrimaryScreenshot(folderAbsPath, filePath) {
-  if (path.basename(folderAbsPath).toLowerCase() !== "test") return false;
   const base = path.basename(filePath);
   const lower = base.toLowerCase();
   return lower === "test.png" || /^screenshot_/i.test(base);
@@ -253,7 +251,7 @@ function extractNameFromTopRightWords(ocrData, width, height) {
 
   if (candidates.length === 0) return "";
   candidates.sort((a, b) => b.x0 - a.x0 || a.y0 - b.y0 || b.conf - a.conf);
-  return candidates[0]?.text ?? "";
+  return candidates[0].text;
 }
 
 function extractTopRightLineName(ocrData, width, height) {
@@ -276,7 +274,7 @@ function extractTopRightLineName(ocrData, width, height) {
     );
   if (candidates.length === 0) return "";
   candidates.sort((a, b) => b.x0 - a.x0 || a.y0 - b.y0 || b.conf - a.conf);
-  return candidates[0]?.text ?? "";
+  return candidates[0].text;
 }
 
 export function extractBestPhraseFromRawText(rawText) {
@@ -297,7 +295,7 @@ export function extractBestPhraseFromRawText(rawText) {
   }
   if (candidates.length === 0) return "";
   candidates.sort((a, b) => b.score - a.score);
-  return candidates[0]?.line ?? "";
+  return candidates[0].line;
 }
 
 const LATIN_WHITELIST =
@@ -493,7 +491,7 @@ export function pickClanName(candidates, fallbackName) {
       const chars = [...c.text];
       const letters = chars.filter((ch) => /\p{L}/u.test(ch)).length;
       const latin = chars.filter((ch) => /[A-Za-z]/.test(ch)).length;
-      const latinRatio = letters > 0 ? latin / letters : 0;
+      const latinRatio = latin / letters;
       return { ...c, letters, score: c.confidence + CLAN_NAME_PICK.latinBonus * latinRatio };
     })
     .sort((a, b) => b.score - a.score);
@@ -617,7 +615,7 @@ export async function ocrEnemyName(filePath, worker, workerRus, options = {}) {
     Object.assign(res, await recognizeGroups(remainingGroups));
     if (options.nameBoxStyle === "tight") {
       const latinGroup = NAME_RECOGNITION_GROUPS.find((group) => group.id === "textLatin");
-      for (const variant of latinGroup?.variants ?? []) {
+      for (const variant of latinGroup.variants) {
         const result = res[variant.key];
         clanLatinResults.push({ text: result.data.text, confidence: result.data.confidence });
       }
@@ -649,7 +647,7 @@ export async function ocrEnemyName(filePath, worker, workerRus, options = {}) {
     if (dq !== 0) return dq;
     return scoreNameCandidate(b) - scoreNameCandidate(a);
   });
-  let name = candidates[0] ?? "";
+  let name = candidates[0];
   log.debug(`[OCR] ${base} candidates: ${candidates.map((c) => JSON.stringify(c)).join(" | ")}`);
   const textAreaCandidates = [
     phraseCleanup(res.textNeutral.data.text),
@@ -680,7 +678,7 @@ export async function ocrEnemyName(filePath, worker, workerRus, options = {}) {
       (c) =>
         /[\p{sc=Cyrillic}]/u.test(c) &&
         c.split(/\s+/).filter(Boolean).length === 1 &&
-        (c.match(/\p{L}/gu) ?? []).length >= 3,
+        c.match(/\p{L}/gu).length >= 3,
     );
     // Lowercase Latin words ("army", "fil") and clean Latin names ("Mazza",
     // "OVERLORD") are valid reads and should compete with the Cyrillic tiers.
@@ -706,7 +704,7 @@ export async function ocrEnemyName(filePath, worker, workerRus, options = {}) {
         ...latinLowerCandidates,
       ]),
     ];
-    const baseMaxVote = basePool.reduce((max, c) => Math.max(max, votes.get(c) ?? 0), 0);
+    const baseMaxVote = basePool.reduce((max, c) => Math.max(max, votes.get(c)), 0);
     // A clean Latin name joins only when more variants read it than any non-Latin
     // candidate ("Mazza" x6, "OVERLORD" x7); otherwise a valid Cyrillic read wins.
     const latinCleanCandidates = uniq.filter((c) => {
@@ -718,7 +716,7 @@ export async function ocrEnemyName(filePath, worker, workerRus, options = {}) {
       ) {
         return false;
       }
-      const voteCount = votes.get(c) ?? 0;
+      const voteCount = votes.get(c);
       // All-caps Latin strings are often Cyrillic-layout lookalikes ("MCKAHAEP"):
       // they must clearly out-vote the Cyrillic reads to join the pool.
       const allCaps = !/[a-z]/.test(c);
@@ -748,11 +746,11 @@ export async function ocrEnemyName(filePath, worker, workerRus, options = {}) {
       const sa =
         arenaNameLineQuality(a) -
         arenaCandidatePenalty(a) +
-        voteWeight * (votes.get(a) ?? 0);
+        voteWeight * votes.get(a);
       const sb =
         arenaNameLineQuality(b) -
         arenaCandidatePenalty(b) +
-        voteWeight * (votes.get(b) ?? 0);
+        voteWeight * votes.get(b);
       if (sb !== sa) return sb - sa;
       const ds = scoreNamePhrase(b) - scoreNamePhrase(a);
       if (ds !== 0) return ds;
@@ -765,7 +763,7 @@ export async function ocrEnemyName(filePath, worker, workerRus, options = {}) {
       if (aw !== bw) return bw - aw;
       return b.length - a.length;
     });
-    name = pool[0] ?? name;
+    name = pool[0];
     log.debug(`[OCR] ${base} pool pick: ${JSON.stringify(name)}`);
     const allCapsCyrillic =
       /[\p{sc=Cyrillic}]/u.test(name) && !/\p{Ll}/u.test(name);
@@ -781,8 +779,7 @@ export async function ocrEnemyName(filePath, worker, workerRus, options = {}) {
             /[A-Za-z]/.test(c) &&
             /[a-z]/.test(c) &&
             !/[\p{sc=Cyrillic}]/u.test(c) &&
-            (c.match(/\p{L}/gu) ?? []).length >= 3 &&
-            arenaCandidatePenalty(c) === 0 &&
+            c.match(/\p{L}/gu).length >= 3 &&
             scoreNamePhrase(c) >= 4,
         )
         .sort((a, b) => a.length - b.length || scoreNamePhrase(b) - scoreNamePhrase(a));

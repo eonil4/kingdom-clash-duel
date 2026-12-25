@@ -2,10 +2,12 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import fs from "fs/promises";
 import os from "os";
 import path from "path";
+import { fileURLToPath } from "node:url";
 import {
   generateWikiTable,
   parseExtensions,
   resolveFolderPaths,
+  runIfMain,
   runWikiTableCli,
 } from "../../scripts/generate-wiki-table.mjs";
 import { escapeHtml } from "../../scripts/html-document.mjs";
@@ -75,11 +77,16 @@ describe("runWikiTableCli", () => {
 
     const dir = await tmpDir();
     await fs.writeFile(path.join(dir, "a.webp"), "");
+    await fs.writeFile(path.join(dir, "b.jpg"), "");
+    await fs.writeFile(path.join(dir, "c.png"), "");
     const ok = runWikiTableCli([dir, "webp"]);
     expect(ok.outputPath).toContain("index.html");
     expect(log.mock.calls.some(([line]) => String(line).includes("Successfully generated"))).toBe(
       true,
     );
+
+    const multipleExtensions = runWikiTableCli([dir, "jpg", "png"]);
+    expect(multipleExtensions).toMatchObject({ empty: false, images: 2 });
 
     const empty = runWikiTableCli([await tmpDir(), "webp"]);
     expect(empty).toMatchObject({ empty: true });
@@ -89,6 +96,38 @@ describe("runWikiTableCli", () => {
     const missing = runWikiTableCli([path.join(WORKSPACE_ROOT, "no-such-folder-xyz"), "webp"]);
     expect(missing.error).toBeTruthy();
     expect(error).toHaveBeenCalled();
+  });
+
+  it("runs main only when this module is the process entry point", async () => {
+    const dir = await tmpDir();
+    await fs.writeFile(path.join(dir, "a.webp"), "");
+    const entryPath = fileURLToPath(
+      new URL("../../scripts/generate-wiki-table.mjs", import.meta.url),
+    );
+    const log = vi.spyOn(console, "log").mockImplementation(() => {});
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+    const exit = vi.spyOn(process, "exit").mockImplementation(() => undefined as never);
+
+    try {
+      runIfMain([dir, "webp"], path.join(dir, "not-the-entrypoint.mjs"));
+      expect(exit).not.toHaveBeenCalled();
+
+      runIfMain([dir, "webp"], entryPath);
+      expect(log).toHaveBeenCalledWith(expect.stringContaining("Successfully generated"));
+
+      runIfMain([], entryPath);
+      runIfMain([path.join(WORKSPACE_ROOT, "missing-cli-folder"), "webp"], entryPath);
+
+      expect(error).toHaveBeenCalledWith("Error: Please provide the folder path!");
+      expect(error).toHaveBeenCalledWith(
+        expect.stringContaining("An error occurred while processing the folder:"),
+      );
+      expect(exit.mock.calls).toEqual([[1], [1]]);
+    } finally {
+      log.mockRestore();
+      error.mockRestore();
+      exit.mockRestore();
+    }
   });
 });
 
@@ -105,6 +144,7 @@ describe("parseExtensions", () => {
 
   it("splits comma, pipe and group forms", () => {
     expect(parseExtensions("jpg,png")).toEqual([".jpg", ".png"]);
+    expect(parseExtensions("jpg,.png")).toEqual([".jpg", ".png"]);
     expect(parseExtensions("jpg|png")).toEqual([".jpg", ".png"]);
     expect(parseExtensions(".(jpg|png)")).toEqual([".jpg", ".png"]);
     expect(parseExtensions("(jpg,png)")).toEqual([".jpg", ".png"]);

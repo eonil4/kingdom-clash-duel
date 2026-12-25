@@ -29,6 +29,7 @@ export function parseArgs(argv) {
  * @param {{
  *   dryRun?: boolean,
  *   rows?: { folderAbs: string, canonicalKey: string, originalFileName: string, entry: object }[],
+ *   loadRows?: () => Promise<{ folderAbs: string, canonicalKey: string, originalFileName: string, entry: object }[]>,
  *   access?: (filePath: string) => Promise<unknown>,
  *   write?: (from: string, to: string) => Promise<unknown>,
  * }} [options]
@@ -36,12 +37,11 @@ export function parseArgs(argv) {
 export async function runConvertToWebp({
   dryRun = false,
   rows,
+  loadRows = async () => collectEnemyEntriesFromMap(await loadEnemyMap(), WORKSPACE_ROOT),
   access = (filePath) => fs.access(filePath),
   write = writeWebpFromRasterFile,
 } = {}) {
-  const mappedRows =
-    rows ??
-    collectEnemyEntriesFromMap(await loadEnemyMap(), WORKSPACE_ROOT);
+  const mappedRows = rows ?? (await loadRows());
 
   let planned = 0;
   let skipped = 0;
@@ -89,15 +89,30 @@ export async function runConvertToWebp({
   return { planned, skipped, missing };
 }
 
-async function main() {
-  const { dryRun } = parseArgs(process.argv.slice(2));
-  const { planned, skipped, missing } = await runConvertToWebp({ dryRun });
-
-  console.log(
+/**
+ * Run the CLI flow with injectable conversion dependencies and output.
+ * @param {string[]} [argv]
+ * @param {{ log?: (...args: any[]) => void, rows?: object[], access?: (filePath: string) => Promise<unknown>, write?: (from: string, to: string) => Promise<unknown> }} [options]
+ */
+export async function runConvertToWebpCli(
+  argv = process.argv.slice(2),
+  { log = (...args) => console.log(...args), ...convertOptions } = {},
+) {
+  const { dryRun } = parseArgs(argv);
+  const { planned, skipped, missing } = await runConvertToWebp({
+    ...convertOptions,
+    dryRun,
+  });
+  log(
     dryRun
       ? `Dry-run: ${planned} would convert, ${skipped} already exist, ${missing} skipped (missing data/files).`
       : `Done: ${planned} converted, ${skipped} already existed, ${missing} skipped.`,
   );
+  return { planned, skipped, missing };
+}
+
+async function main() {
+  await runConvertToWebpCli();
 }
 
 if (isMain(import.meta.url)) {

@@ -726,6 +726,7 @@ export function parseExtractCliArgs(argv) {
  *   config?: object,
  *   reconcile?: typeof reconcileDataJsonWithCanonicalFiles,
  *   upsert?: typeof upsertDataJsonForImage,
+ *   writeWebp?: typeof writeWebpFromRasterFile,
  *   log?: (...args: any[]) => void,
  *   warn?: (...args: any[]) => void,
  * }} options
@@ -740,6 +741,7 @@ export async function runVisionExtract({
   config = loadLlmConfig(),
   reconcile = reconcileDataJsonWithCanonicalFiles,
   upsert = upsertDataJsonForImage,
+  writeWebp = writeWebpFromRasterFile,
   log = (...args) => console.log(...args),
   warn = (...args) => console.warn(...args),
 }) {
@@ -826,7 +828,7 @@ export async function runVisionExtract({
     } catch {
       // create from original raster
       try {
-        await writeWebpFromRasterFile(resolved, canonicalPath);
+        await writeWebp(resolved, canonicalPath);
         logger.info(`[Convert] wrote canonical webp: ${canonicalPath}`);
       } catch (err) {
         logger.warn(`[Convert] failed to write canonical webp: ${err instanceof Error ? err.message : String(err)}`);

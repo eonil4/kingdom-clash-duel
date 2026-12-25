@@ -97,6 +97,63 @@ describe("runOcrEnemyScan", () => {
     expect(logs.some((line) => line.includes("not a folder"))).toBe(true);
     expect(logs).toContain("Images: 1");
   });
+
+  it("handles an empty configured-folder list and reports runner errors", async () => {
+    const logs: string[] = [];
+    const warnings: unknown[] = [];
+    const error = new Error("unreadable image");
+    const run = vi.fn(async (options: any) => {
+      options.logError(error, { filePath: "broken.png" });
+      return {
+        writtenDataFiles: new Set(["data.json"]),
+      };
+    });
+    const makeStrategy = vi.fn((options) => options);
+
+    await runOcrEnemyScan(["--debug-crops", "--force-ocr"], {
+      loadFolders: async () => [],
+      run,
+      makeStrategy,
+      config: { marker: true },
+      log: (line) => logs.push(String(line)),
+      warn: (line) => warnings.push(line),
+    });
+
+    expect(run.mock.calls[0][0].folders).toEqual([]);
+    expect(makeStrategy).toHaveBeenCalledWith({
+      force: true,
+      debugCrops: true,
+      config: { marker: true },
+    });
+    expect(logs).toContain("Configured folders: (none)");
+    expect(logs).toContain("Images: 0");
+    expect(logs).toContain("Updated 1 data.json file(s)");
+    expect(warnings).toEqual(["Failed OCR: broken.png", error]);
+  });
+
+  it("uses the default warning logger for extraction errors", async () => {
+    const error = new Error("arena OCR failed");
+    const run = vi.fn(async (options: any) => {
+      options.logError(error, { filePath: "arena.png" });
+      return { writtenDataFiles: new Set<string>() };
+    });
+    const warning = vi.spyOn(console, "warn").mockImplementation(() => {});
+
+    try {
+      await runOcrEnemyScan([], {
+        loadFolders: async () => [],
+        run,
+        makeStrategy: () => ({}),
+        config: {},
+        log: () => {},
+      });
+
+      expect(warning).toHaveBeenNthCalledWith(1, "Failed OCR: arena.png");
+      expect(warning).toHaveBeenNthCalledWith(2, error);
+    } finally {
+      warning.mockRestore();
+    }
+  });
 });
 
 describe("runOcrClanScan", () => {
@@ -143,5 +200,61 @@ describe("runOcrClanScan", () => {
     });
     expect(calls[0].folders).toEqual([]);
     expect(logs).toContain("Clan folders: (none)");
+  });
+
+  it("passes force/debug flags and reports runner errors and updated files", async () => {
+    const logs: string[] = [];
+    const warnings: unknown[] = [];
+    const error = new Error("bad crop");
+    const run = vi.fn(async (options: any) => {
+      options.logError(error, { filePath: "clan.png" });
+      return {
+        writtenDataFiles: new Set(["clan/data.json"]),
+      };
+    });
+    const makeStrategy = vi.fn((options) => options);
+
+    await runOcrClanScan(["--debug-crops", "--force-ocr"], {
+      discover: async () => [],
+      run,
+      makeStrategy,
+      config: { marker: true },
+      log: (line) => logs.push(String(line)),
+      warn: (line) => warnings.push(line),
+    });
+
+    expect(run.mock.calls[0][0].folders).toEqual([]);
+    expect(makeStrategy).toHaveBeenCalledWith({
+      force: true,
+      debugCrops: true,
+      targetKey: "clan",
+      config: { marker: true },
+    });
+    expect(logs).toContain("Updated 1 data.json file(s)");
+    expect(warnings).toEqual(["Failed OCR: clan.png", error]);
+  });
+
+  it("uses the default warning logger for extraction errors", async () => {
+    const error = new Error("clan OCR failed");
+    const run = vi.fn(async (options: any) => {
+      options.logError(error, { filePath: "clan.png" });
+      return { writtenDataFiles: new Set<string>() };
+    });
+    const warning = vi.spyOn(console, "warn").mockImplementation(() => {});
+
+    try {
+      await runOcrClanScan([], {
+        discover: async () => [],
+        run,
+        makeStrategy: () => ({}),
+        config: {},
+        log: () => {},
+      });
+
+      expect(warning).toHaveBeenNthCalledWith(1, "Failed OCR: clan.png");
+      expect(warning).toHaveBeenNthCalledWith(2, error);
+    } finally {
+      warning.mockRestore();
+    }
   });
 });

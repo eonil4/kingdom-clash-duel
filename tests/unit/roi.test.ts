@@ -48,6 +48,21 @@ describe("resolveRoiReference", () => {
   });
 });
 
+describe("normalizeRoi", () => {
+  it("accepts legacy dimensions and rejects non-object or non-finite inputs", () => {
+    expect(normalizeRoi({ x: "3", y: 4, w: "5", h: 6 })).toEqual({
+      x: 3,
+      y: 4,
+      width: 5,
+      height: 6,
+    });
+    expect(normalizeRoi(null)).toBeUndefined();
+    expect(normalizeRoi("not-an-roi")).toBeUndefined();
+    expect(normalizeRoi({ x: Infinity, y: 0, width: 1, height: 1 })).toBeUndefined();
+    expect(normalizeRoi({ x: 0, y: 0, width: 1, height: -1 })).toBeUndefined();
+  });
+});
+
 describe("scaleRoiToImage", () => {
   it("scales reference pixels to the image size", () => {
     expect(scaleRoiToImage(NAME_ROI, REFERENCE, REFERENCE)).toEqual(NAME_ROI);
@@ -62,6 +77,8 @@ describe("scaleRoiToImage", () => {
   it("keeps raw pixels without a reference or metadata", () => {
     expect(scaleRoiToImage(NAME_ROI, REFERENCE, undefined)).toEqual(NAME_ROI);
     expect(scaleRoiToImage(NAME_ROI, {}, REFERENCE)).toBeUndefined();
+    expect(scaleRoiToImage(NAME_ROI, { width: 0, height: 10 }, REFERENCE)).toBeUndefined();
+    expect(scaleRoiToImage(NAME_ROI, null as never, REFERENCE)).toBeUndefined();
   });
 
   it("rejects invalid ROIs", () => {
@@ -92,6 +109,30 @@ describe("resolveCropConfig", () => {
   it("falls back when the config is missing", () => {
     expect(resolveCropConfig(undefined, "enemy", "name", fallback)).toEqual(fallback);
     expect(resolveCropConfig({ image: {} }, "clan", "name", fallback)).toEqual(fallback);
+  });
+
+  it("normalizes string and direct ROI values while falling back for malformed values", () => {
+    expect(resolveCropConfig({ image: { enemy: { name: "  custom prompt  " } } }, "enemy", "name", fallback))
+      .toEqual({ prompt: "custom prompt", roi: NAME_ROI });
+    expect(
+      resolveCropConfig(
+        { image: { enemy: { name: { prompt: " ", x: 2, y: 3, w: 4, h: 5 } } } },
+        "enemy",
+        "name",
+        fallback,
+      ),
+    ).toEqual({ prompt: "fallback", roi: { x: 2, y: 3, width: 4, height: 5 } });
+    expect(
+      resolveCropConfig(
+        { image: { enemy: { name: { prompt: " ", roi: { x: 2, y: 3, width: 0, height: 5 } } } } },
+        "enemy",
+        "name",
+        fallback,
+      ),
+    ).toEqual(fallback);
+    expect(
+      resolveCropConfig({ "image.enemy.name": [] }, "enemy", "name", fallback),
+    ).toEqual(fallback);
   });
 });
 

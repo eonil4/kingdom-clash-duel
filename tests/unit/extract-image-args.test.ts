@@ -1,9 +1,15 @@
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import fs from "fs/promises";
 import os from "os";
 import path from "path";
+import { fileURLToPath } from "node:url";
 import sharp from "sharp";
-import { parseArgs, runExtractImage } from "../../scripts/extract_image.mjs";
+import {
+  parseArgs,
+  runIfMain,
+  runExtractImage,
+  runExtractImageCli,
+} from "../../scripts/extract_image.mjs";
 import { UsageError } from "../../scripts/cli.mjs";
 
 sharp.cache(false);
@@ -83,6 +89,71 @@ describe("runExtractImage", () => {
     expect(logs.join("\n")).toContain("Extracted 30x20 at (10,10)");
   });
 
+  it("uses the default logger and writes the requested output format at the image edge", async () => {
+    const dir = await tmpDir();
+    const input = await samplePng(dir);
+    const output = path.join(dir, "edge.webp");
+    const log = vi.spyOn(console, "log").mockImplementation(() => {});
+
+    try {
+      await runExtractImage([input, output, "99", "79", "1", "1"]);
+
+      const meta = await sharp(output).metadata();
+      expect(meta).toMatchObject({ format: "webp", width: 1, height: 1 });
+      expect(log).toHaveBeenCalledTimes(3);
+    } finally {
+      log.mockRestore();
+    }
+  });
+
+  it("runs the image CLI only when this module is the process entry point", async () => {
+    const dir = await tmpDir();
+    const input = await samplePng(dir);
+    const output = path.join(dir, "entrypoint.webp");
+    const entryPath = fileURLToPath(
+      new URL("../../scripts/extract_image.mjs", import.meta.url),
+    );
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+    const exit = vi.spyOn(process, "exit").mockImplementation(() => undefined as never);
+
+    try {
+      await runIfMain(
+        [input, output, "0", "0", "5", "5"],
+        { argv1: path.join(dir, "not-the-entrypoint.mjs") },
+      );
+      expect(exit).not.toHaveBeenCalled();
+
+      await runIfMain([input, output, "0", "0", "5", "5"], { argv1: entryPath });
+      expect((await sharp(output).metadata()).width).toBe(5);
+
+      await runIfMain(["only-input"], { argv1: entryPath });
+      expect(error).toHaveBeenCalledWith(
+        "Missing arguments: <input> <output> <x> <y> <width> <height>",
+      );
+      expect(exit).toHaveBeenCalledWith(1);
+    } finally {
+      error.mockRestore();
+      exit.mockRestore();
+    }
+  });
+
+  it("rejects images whose metadata has no dimensions", async () => {
+    const dir = await tmpDir();
+    const input = path.join(dir, "unknown-dimensions.img");
+    await fs.writeFile(input, "placeholder");
+    const sharpFactory = vi.fn(() => ({
+      metadata: async () => ({ format: "png" }),
+    }));
+
+    await expect(
+      runExtractImage(
+        [input, path.join(dir, "out.png"), "0", "0", "1", "1"],
+        { sharpFactory: sharpFactory as never },
+      ),
+    ).rejects.toThrow("Could not read image dimensions");
+    expect(sharpFactory).toHaveBeenCalledTimes(1);
+  });
+
   it("rejects missing inputs and out-of-bounds crops", async () => {
     const dir = await tmpDir();
     const input = await samplePng(dir);
@@ -95,5 +166,79 @@ describe("runExtractImage", () => {
     await expect(
       runExtractImage([input, path.join(dir, "o.png"), "0", "70", "10", "20"]),
     ).rejects.toThrow("Crop out of bounds");
+  });
+});
+
+describe("runExtractImageCli", () => {
+  it("returns usage status and prints the required arguments", async () => {
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+
+    try {
+      await expect(runExtractImageCli(["only-input"])).resolves.toEqual({ code: 1 });
+      expect(error).toHaveBeenNthCalledWith(
+        1,
+        "Missing arguments: <input> <output> <x> <y> <width> <height>",
+      );
+      expect(error).toHaveBeenNthCalledWith(
+        2,
+        expect.stringContaining("Usage: node scripts/extract_image.mjs"),
+      );
+    } finally {
+      error.mockRestore();
+    }
+  });
+
+  it("returns successful results and reports runtime errors", async () => {
+    const result = { outputAbs: "out.png" };
+    const run = vi.fn(async () => result);
+    await expect(runExtractImageCli(["args"], { run: run as never })).resolves.toEqual({
+      code: 0,
+      result,
+    });
+    expect(run).toHaveBeenCalledWith(["args"]);
+
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+    try {
+      const failures = [new Error("crop failed"), "raw failure"];
+      for (const failure of failures) {
+        await expect(
+          runExtractImageCli([], {
+            run: (async () => {
+              throw failure;
+            }) as never,
+          }),
+        ).resolves.toEqual({ code: 1 });
+      }
+      expect(error.mock.calls).toEqual([["crop failed"], ["raw failure"]]);
+    } finally {
+      error.mockRestore();
+    }
+  });
+});
+
+describe("extract_image CLI rejection handler", () => {
+  it("logs Error and non-Error rejections from the entrypoint runner", async () => {
+    const entryPath = fileURLToPath(
+      new URL("../../scripts/extract_image.mjs", import.meta.url),
+    );
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+    const exit = vi.spyOn(process, "exit").mockImplementation(() => undefined as never);
+
+    try {
+      for (const failure of [new Error("unexpected failure"), "raw failure"]) {
+        await runIfMain([], {
+          argv1: entryPath,
+          run: async () => {
+            throw failure;
+          },
+        });
+      }
+
+      expect(error.mock.calls).toEqual([["unexpected failure"], ["raw failure"]]);
+      expect(exit.mock.calls).toEqual([[1], [1]]);
+    } finally {
+      error.mockRestore();
+      exit.mockRestore();
+    }
   });
 });

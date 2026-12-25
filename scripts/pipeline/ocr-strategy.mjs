@@ -242,7 +242,7 @@ export function createOcrStrategy({
         };
       }
 
-      const art = toLatin(displayName || latinHint || "");
+      const art = toLatin(displayName);
       let finalArt = art;
       if (latinHint) {
         const hintArt = toLatin(latinHint);
@@ -258,13 +258,13 @@ export function createOcrStrategy({
         power,
         nameLatinRaw: finalArt.latinRaw,
         nameEnglish: finalArt.nameEnglish,
-        nameRaw: displayName || latinHint || "",
+        nameRaw: displayName,
       });
       const canonical = path.posix.basename(canonicalKey);
 
       return {
         record: {
-          name: displayName || latinHint || "",
+          name: displayName,
           nameLatin: finalArt.latinRaw,
           power,
           language: null,
@@ -272,7 +272,7 @@ export function createOcrStrategy({
           ...(finalArt.nameEnglish ? { nameEnglish: finalArt.nameEnglish } : {}),
         },
         log:
-          `OK: ${filePath} -> ${canonical} { power: ${power}, name: "${displayName || latinHint}", ` +
+          `OK: ${filePath} -> ${canonical} { power: ${power}, name: "${displayName}", ` +
           `alphabet: "${finalArt.alphabet}", latinRaw: "${finalArt.latinRaw}"` +
           `${finalArt.nameEnglish ? `, nameEnglish: "${finalArt.nameEnglish}"` : ""} }`,
         warn,

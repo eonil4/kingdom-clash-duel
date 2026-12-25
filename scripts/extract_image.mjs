@@ -56,9 +56,15 @@ export function parseArgs(argv) {
 /**
  * Crop one region and write it; throws on missing input or out-of-bounds crops.
  * @param {string[]} argv
- * @param {{ log?: (...args: any[]) => void }} [deps]
+ * @param {{ log?: (...args: any[]) => void, sharpFactory?: typeof sharp }} [deps]
  */
-export async function runExtractImage(argv, { log = (...args) => console.log(...args) } = {}) {
+export async function runExtractImage(
+  argv,
+  {
+    log = (...args) => console.log(...args),
+    sharpFactory = sharp,
+  } = {},
+) {
   const { input, output, left, top, width, height } = parseArgs(argv);
 
   const inputAbs = path.resolve(input);
@@ -70,7 +76,7 @@ export async function runExtractImage(argv, { log = (...args) => console.log(...
     throw new Error(`Input image not found: ${inputAbs}`);
   }
 
-  const meta = await sharp(inputAbs).metadata();
+  const meta = await sharpFactory(inputAbs).metadata();
   if (!meta.width || !meta.height) {
     throw new Error(`Could not read image dimensions: ${inputAbs}`);
   }
@@ -84,7 +90,7 @@ export async function runExtractImage(argv, { log = (...args) => console.log(...
 
   await fs.mkdir(path.dirname(outputAbs), { recursive: true });
 
-  await sharp(inputAbs)
+  await sharpFactory(inputAbs)
     .extract({ left, top, width, height })
     .toFile(outputAbs);
 
@@ -96,18 +102,50 @@ export async function runExtractImage(argv, { log = (...args) => console.log(...
   return { inputAbs, outputAbs, meta };
 }
 
-async function main() {
-  await runExtractImage(process.argv.slice(2));
-}
-
-if (isMain(import.meta.url)) {
-  main().catch((err) => {
+/**
+ * CLI body; returns a status instead of exiting so callers can test error reporting.
+ * @param {string[]} argv
+ * @param {{ run?: typeof runExtractImage }} [deps]
+ */
+export async function runExtractImageCli(
+  argv = process.argv.slice(2),
+  { run = runExtractImage } = {},
+) {
+  try {
+    const result = await run(argv);
+    return { code: 0, result };
+  } catch (err) {
     if (err instanceof UsageError) {
       console.error(err.message);
       usage();
     } else {
       console.error(err instanceof Error ? err.message : err);
     }
-    process.exit(1);
-  });
+    return { code: 1 };
+  }
 }
+
+async function main(argv = process.argv.slice(2)) {
+  const { code } = await runExtractImageCli(argv);
+  if (code !== 0) process.exit(code);
+}
+
+/**
+ * Run the CLI only when this module is the process entry point.
+ * The injectable runner lets tests cover the top-level rejection handler.
+ * @param {string[]} [argv]
+ * @param {{ argv1?: string, run?: (argv: string[]) => Promise<unknown> }} [deps]
+ */
+export function runIfMain(
+  argv = process.argv.slice(2),
+  { argv1 = process.argv[1], run = main } = {},
+) {
+  if (isMain(import.meta.url, argv1)) {
+    return run(argv).catch((err) => {
+      console.error(err instanceof Error ? err.message : err);
+      process.exit(1);
+    });
+  }
+}
+
+runIfMain();

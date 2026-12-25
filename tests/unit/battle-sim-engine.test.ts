@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { simulateCombat } from "../../scripts/battle/combat-engine.mjs";
+import {
+  simulateCombat,
+  summarizeSide,
+} from "../../scripts/battle/combat-engine.mjs";
 
 function unit(side: "attacker" | "defender", id: string, overrides: Record<string, unknown> = {}) {
   return {
@@ -118,5 +121,137 @@ describe("simulateCombat", () => {
     const defender = sim.units.find((u: { instanceId: string }) => u.instanceId === "d1");
     expect(defender.hp + defender.damageTaken).toBe(100);
     expect(defender.damageTaken).toBeGreaterThan(0);
+  });
+
+  it("uses the default seed and duration and copies non-Set flags", () => {
+    const flags = ["canNotAttack"];
+    const sim = simulateCombat({
+      attackerUnits: [
+        unit("attacker", "a1", { flags }),
+        unit("attacker", "a2", { flags: undefined, aspd: 0, attackCooldown: 0 }),
+      ],
+      defenderUnits: [],
+    });
+
+    expect(sim).toMatchObject({
+      durationSec: 0,
+      timedOut: false,
+      outcome: { outcome: "Victory", outcomeReason: "enemy_wiped" },
+    });
+    expect(sim.units[0].flags).toEqual(new Set(flags));
+    expect(sim.units[0].flags).not.toBe(flags);
+    expect(sim.units[1].flags).toEqual(new Set());
+  });
+
+  it("filters untargetable and invulnerable units and skips no-damage targets", () => {
+    const sim = simulateCombat({
+      attackerUnits: [
+        unit("attacker", "a1", {
+          attack: 100,
+          attackCooldown: 0,
+          slotIndex: 2,
+        }),
+      ],
+      defenderUnits: [
+        unit("defender", "d1", { flags: new Set(["unTargetable"]) }),
+        unit("defender", "d2", { flags: new Set(["invulnerable"]) }),
+        unit("defender", "d3", { flags: new Set(["noDamage"]) }),
+      ],
+      seed: 8,
+      maxDurationSec: 2,
+    });
+
+    expect(
+      sim.units.slice(1).every((defender: { hp: number }) => defender.hp === 100),
+    ).toBe(true);
+    expect(
+      sim.units.slice(1).every((defender: { alive: boolean }) => defender.alive),
+    ).toBe(true);
+
+    const noTargets = simulateCombat({
+      attackerUnits: [unit("attacker", "a2", { attackCooldown: 0 })],
+      defenderUnits: [
+        unit("defender", "d4", { flags: new Set(["unTargetable"]) }),
+        unit("defender", "d5", { flags: new Set(["invulnerable"]) }),
+      ],
+      seed: 9,
+      maxDurationSec: 1,
+    });
+    expect(
+      noTargets.units.slice(1).every((defender: { hp: number }) => defender.hp === 100),
+    ).toBe(true);
+  });
+
+  it("applies non-lethal splash only to same-lane survivors", () => {
+    const sameLane = simulateCombat({
+      attackerUnits: [
+        unit("attacker", "a1", {
+          attack: 10,
+          attackCooldown: 0,
+          aoeRadius: 1,
+          slotIndex: 0,
+        }),
+      ],
+      defenderUnits: [
+        unit("defender", "d1", { hp: 50, maxHp: 50, slotIndex: 0 }),
+        unit("defender", "d2", { slotIndex: 0 }),
+      ],
+      seed: 6,
+      maxDurationSec: 1,
+    });
+    const splashTarget = sameLane.units.find(
+      (target: { instanceId: string; damageTaken: number; alive: boolean }) =>
+        target.instanceId === "d2",
+    );
+    expect(splashTarget?.damageTaken).toBeGreaterThan(0);
+    expect(splashTarget?.alive).toBe(true);
+
+    const otherLane = simulateCombat({
+      attackerUnits: [unit("attacker", "a2", { aoeRadius: 1, slotIndex: 4 })],
+      defenderUnits: [
+        unit("defender", "d3", { slotIndex: 0 }),
+        unit("defender", "d4", { slotIndex: 1 }),
+      ],
+      seed: 7,
+      maxDurationSec: 1,
+    });
+    expect(
+      otherLane.units.filter(
+        (target: { side: string; damageTaken: number }) =>
+          target.side === "defender" && target.damageTaken > 0,
+      ),
+    ).toHaveLength(1);
+  });
+});
+
+describe("summarizeSide", () => {
+  it("summarizes living, lost, hero, and troop damage for one side", () => {
+    const hero = unit("attacker", "hero", {
+      isHero: true,
+      hp: 30,
+      damageDealt: 12,
+      damageTaken: 3,
+      kills: 1,
+    });
+    const troop = unit("attacker", "troop", {
+      hp: 0,
+      alive: false,
+      damageDealt: 7,
+      damageTaken: 20,
+      kills: 2,
+    });
+    const enemy = unit("defender", "enemy", { damageDealt: 100 });
+
+    expect(summarizeSide([hero, troop, enemy], "attacker")).toEqual({
+      livingUnits: 1,
+      totalUnits: 2,
+      hpRemaining: 30,
+      damageDealt: 19,
+      damageTaken: 23,
+      unitsKilled: 3,
+      unitsLost: 1,
+      heroDamage: 12,
+      troopDamage: 7,
+    });
   });
 });

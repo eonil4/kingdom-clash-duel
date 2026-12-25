@@ -144,15 +144,17 @@ export function buildTargetBasename(entry) {
  * @param {object} mapRoot
  * @param {string | undefined} only
  * @param {string} [workspaceRoot]
+ * @param {typeof collectEnemyEntriesFromMap} [collectRows]
  * @returns {Promise<{ filePath: string, newPath: string, mode: "rename" | "convert" }[]>}
  */
 export async function collectRenamePlansFromMap(
   mapRoot,
   only,
   workspaceRoot = WORKSPACE_ROOT,
+  collectRows = collectEnemyEntriesFromMap,
 ) {
   const plans = [];
-  for (const row of collectEnemyEntriesFromMap(mapRoot, workspaceRoot)) {
+  for (const row of collectRows(mapRoot, workspaceRoot)) {
     let orig = row.originalFileName?.trim();
     if (!orig && typeof row.entry.originalFileName === "string") {
       orig = row.entry.originalFileName.trim();
@@ -316,6 +318,7 @@ export function findCanonicalKey(folderNode, mapping) {
  * @param {string[]} imageFiles
  * @param {string | undefined} only
  * @param {Set<string>} [usedFrom] resolved paths already planned from map rows
+ * @param {typeof getMappingForRename} [getMapping]
  * @returns {Promise<{ filePath: string, newPath: string, mode: "rename" | "convert" }[]>}
  */
 export async function collectRenamePlansFromDisk(
@@ -323,6 +326,7 @@ export async function collectRenamePlansFromDisk(
   imageFiles,
   only,
   usedFrom = new Set(),
+  getMapping = getMappingForRename,
 ) {
   const plans = [];
   for (const filePath of imageFiles) {
@@ -333,7 +337,7 @@ export async function collectRenamePlansFromDisk(
     const mapKey = toMapKey(filePath);
     if (only && oldName !== only && mapKey !== only) continue;
 
-    const mapping = await getMappingForRename(mapRoot, filePath);
+    const mapping = await getMapping(mapRoot, filePath);
 
     if (!mapping) {
       console.warn(

@@ -607,8 +607,9 @@ export function renderMatrixSection({
 /**
  * Build `<folder>/index.html` for the given parsed args.
  * @param {ReturnType<typeof parseArgs>} args
+ * @param {{ sharpFactory?: typeof sharp }} [deps]
  */
-export async function runMatrixGenerator(args) {
+export async function runMatrixGenerator(args, { sharpFactory = sharp } = {}) {
   const { abs: targetFolder, rel: repoRelativePath } = resolveFolderPaths(args.folder);
   const extensionSet = new Set(args.extensions.map((e) => e.toLowerCase()));
   const baseUrl = `${GITHUB_BASE_URL}/${GITHUB_USER}/${GITHUB_REPO}/refs/heads/${GITHUB_BRANCH}/${repoRelativePath}`;
@@ -666,7 +667,7 @@ export async function runMatrixGenerator(args) {
   await Promise.all(
     files.map(async (file) => {
       try {
-        const meta = await sharp(path.join(targetFolder, file)).metadata();
+        const meta = await sharpFactory(path.join(targetFolder, file)).metadata();
         if (meta.width && meta.height) {
           metaMap.set(file, { width: meta.width, height: meta.height });
         }
@@ -792,14 +793,27 @@ export async function runMatrixCli(argv, { log = (...args) => console.log(...arg
   return { code: 0, result };
 }
 
-async function main() {
-  const { code } = await runMatrixCli(process.argv.slice(2));
+async function main(argv) {
+  const { code } = await runMatrixCli(argv);
   process.exit(code);
 }
 
-if (isMain(import.meta.url)) {
-  main().catch((error) => {
-    console.error(`An error occurred: ${error instanceof Error ? error.message : error}`);
-    process.exit(1);
-  });
+/**
+ * Run the CLI only when this module is the process entry point.
+ * The injectable runner lets tests cover the top-level rejection handler.
+ * @param {string[]} [argv]
+ * @param {{ argv1?: string, run?: (argv: string[]) => Promise<unknown> }} [deps]
+ */
+export function runIfMain(
+  argv = process.argv.slice(2),
+  { argv1 = process.argv[1], run = main } = {},
+) {
+  if (isMain(import.meta.url, argv1)) {
+    return run(argv).catch((error) => {
+      console.error(`An error occurred: ${error instanceof Error ? error.message : error}`);
+      process.exit(1);
+    });
+  }
 }
+
+runIfMain();
