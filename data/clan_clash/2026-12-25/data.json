@@ -1,92 +1,128 @@
 {
   "Screenshot_2026.12.25_10.52.20.213.png": {
-    "name": "Mak$iBon",
-    "nameLatin": "MaksiBon",
+    "name": "Mak$1Bon",
+    "nameLatin": "Mak$1Bon",
     "power": 8621253,
-    "language": "Turkish",
-    "extractedAt": "2026-12-25T10:36:13.200Z",
-    "processingMs": 7840,
-    "canonical": "008_621_253-MaksiBon.webp"
+    "language": "Unknown",
+    "extractedAt": "2026-12-25T11:17:30.266Z",
+    "processingMs": 8807,
+    "canonical": "008_621_253-Mak_1Bon.webp"
   },
   "Screenshot_2026.12.25_10.52.56.564.png": {
     "name": "Nikolay",
     "nameLatin": "Nikolay",
-    "power": 9691583,
+    "power": 9601583,
     "language": "Russian",
-    "extractedAt": "2026-12-25T10:36:21.332Z",
-    "processingMs": 7790,
-    "canonical": "009_691_583-Nikolay.webp"
+    "extractedAt": "2026-12-25T11:17:38.593Z",
+    "processingMs": 8025,
+    "canonical": "009_601_583-Nikolay.webp"
   },
   "Screenshot_2026.12.25_10.53.12.532.png": {
-    "name": "cryOfSoul cφ",
-    "nameLatin": "cryOfSoul cφ",
+    "name": "cryOfSoul.сф",
+    "nameLatin": "cryOfSoul.sf",
     "power": 5686625,
-    "language": "English",
-    "extractedAt": "2026-12-25T10:36:49.511Z",
-    "processingMs": 27838,
-    "canonical": "005_686_625-cryOfSoul_c.webp"
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:17:47.513Z",
+    "processingMs": 8597,
+    "canonical": "005_686_625-cryOfSoul.sf.webp"
+  },
+  "Screenshot_2026.12.25_10.53.32.748.png": {
+    "name": "Андрэ СФ",
+    "nameLatin": "André SF",
+    "power": 6474660,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:17:56.576Z",
+    "processingMs": 8690,
+    "canonical": "006_474_660-Andr_SF.webp"
   },
   "Screenshot_2026.12.25_10.53.44.098.png": {
-    "name": "GSKA",
-    "nameLatin": "GSKA",
+    "name": "CSKA",
+    "nameLatin": "CSKA",
     "power": 10053434,
-    "language": "English",
-    "extractedAt": "2026-12-25T10:37:43.840Z",
-    "processingMs": 26851,
-    "canonical": "010_053_434-GSKA.webp"
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:18:04.784Z",
+    "processingMs": 7888,
+    "canonical": "010_053_434-CSKA.webp"
   },
   "Screenshot_2026.12.25_10.53.53.031.png": {
-    "name": "JackMosCP",
-    "nameLatin": "JackMosCP",
-    "power": 4742421,
-    "language": "English",
-    "extractedAt": "2026-12-25T10:38:11.353Z",
-    "processingMs": 27038,
-    "canonical": "004_742_421-JackMosCP.webp"
+    "name": "JackMosΦΦ",
+    "nameLatin": "JackMosΦΦ",
+    "power": 4743431,
+    "language": "Unknown",
+    "extractedAt": "2026-12-25T11:18:13.468Z",
+    "processingMs": 8294,
+    "canonical": "004_743_431-JackMos.webp"
   },
   "Screenshot_2026.12.25_10.54.23.463.png": {
     "name": "БЕЗСМЕРТНЫЙ СФ",
     "nameLatin": "BEZSMERTNYI SF",
-    "power": 7431883,
+    "power": 7431893,
     "language": "Russian",
-    "extractedAt": "2026-12-25T10:38:40.858Z",
-    "processingMs": 28998,
-    "canonical": "007_431_883-BEZSMERTNYI_SF.webp"
+    "extractedAt": "2026-12-25T11:18:23.659Z",
+    "processingMs": 9605,
+    "canonical": "007_431_893-BEZSMERTNYI_SF.webp"
+  },
+  "Screenshot_2026.12.25_10.54.35.633.png": {
+    "name": "Казанец СФ",
+    "nameLatin": "Kazaneц SF",
+    "power": 4697377,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:18:32.557Z",
+    "processingMs": 8287,
+    "canonical": "004_697_377-Kazane_SF.webp"
   },
   "Screenshot_2026.12.25_10.54.52.465.png": {
-    "name": "МИТЯЙ°СФ",
+    "name": "Митяй°СФ",
     "nameLatin": "Mitay°SF",
     "power": 8505476,
     "language": "Russian",
-    "extractedAt": "2026-12-25T10:39:38.691Z",
-    "processingMs": 29148,
+    "extractedAt": "2026-12-25T11:18:41.636Z",
+    "processingMs": 8519,
     "canonical": "008_505_476-Mitay_SF.webp"
   },
   "Screenshot_2026.12.25_10.55.07.366.png": {
-    "name": "Воин СФ",
+    "name": "Войн СФ",
     "nameLatin": "Voyn SF",
     "power": 2642369,
     "language": "Russian",
-    "extractedAt": "2026-12-25T10:40:07.984Z",
-    "processingMs": 28648,
+    "extractedAt": "2026-12-25T11:18:50.157Z",
+    "processingMs": 7971,
     "canonical": "002_642_369-Voyn_SF.webp"
+  },
+  "Screenshot_2026.12.25_10.55.52.699.png": {
+    "name": "Дяля Ваня",
+    "nameLatin": "Dyaly Vania",
+    "power": 208884,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:18:59.087Z",
+    "processingMs": 8271,
+    "canonical": "000_208_884-Dyaly_Vania.webp"
   },
   "Screenshot_2026.12.25_10.56.07.181.png": {
     "name": "Grizzly87/СФ",
-    "nameLatin": "Grizzly87/CS",
+    "nameLatin": "Grizzly87/СФ",
     "power": 7313460,
     "language": "Russian",
-    "extractedAt": "2026-12-25T10:41:11.103Z",
-    "processingMs": 32191,
-    "canonical": "007_313_460-Grizzly87%2FCS.webp"
+    "extractedAt": "2026-12-25T11:19:08.510Z",
+    "processingMs": 8787,
+    "canonical": "007_313_460-Grizzly87%2F.webp"
+  },
+  "Screenshot_2026.12.25_10.56.20.281.png": {
+    "name": "Хранитель СФ",
+    "nameLatin": "Khranitel' SF",
+    "power": 6817382,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:19:18.165Z",
+    "processingMs": 9011,
+    "canonical": "006_817_382-Khranitel%27_SF.webp"
   },
   "Screenshot_2026.12.25_10.56.36.064.png": {
     "name": "Ozzz СФ",
     "nameLatin": "Ozzz SF",
     "power": 9224628,
     "language": "Russian",
-    "extractedAt": "2026-12-25T10:42:10.292Z",
-    "processingMs": 29198,
+    "extractedAt": "2026-12-25T11:19:27.360Z",
+    "processingMs": 8506,
     "canonical": "009_224_628-Ozzz_SF.webp"
   },
   "Screenshot_2026.12.25_10.57.03.397.png": {
@@ -94,251 +130,224 @@
     "nameLatin": "Anti two",
     "power": 8785908,
     "language": "English",
-    "extractedAt": "2026-12-25T10:42:38.853Z",
-    "processingMs": 27956,
+    "extractedAt": "2026-12-25T11:19:35.851Z",
+    "processingMs": 7828,
     "canonical": "008_785_908-Anti_two.webp"
   },
   "Screenshot_2026.12.25_10.57.17.381.png": {
     "name": "KONK СФ",
     "nameLatin": "KONK SF",
     "power": 10155145,
-    "language": "Cyrillic",
-    "extractedAt": "2026-12-25T10:43:09.042Z",
-    "processingMs": 29610,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:19:45.389Z",
+    "processingMs": 8895,
     "canonical": "010_155_145-KONK_SF.webp"
   },
   "Screenshot_2026.12.25_10.57.28.733.png": {
-    "name": "ПЕРУН сф",
-    "nameLatin": "PERUN sf",
+    "name": "ПЕРУН.СФ",
+    "nameLatin": "PERUN.SF",
     "power": 8978404,
-    "language": "Cyrillic",
-    "extractedAt": "2026-12-25T10:43:38.538Z",
-    "processingMs": 28900,
-    "canonical": "008_978_404-PERUN_sf.webp"
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:19:55.308Z",
+    "processingMs": 9213,
+    "canonical": "008_978_404-PERUN.SF.webp"
   },
   "Screenshot_2026.12.25_10.57.45.399.png": {
-    "name": "ToRNDo cф",
-    "nameLatin": "ToRNDo cф",
-    "power": 4326066,
-    "language": "Cyrillic",
-    "extractedAt": "2026-12-25T10:44:08.838Z",
-    "processingMs": 29711,
-    "canonical": "004_326_066-ToRNDo_c.webp"
+    "name": "ToRNaDo.сф",
+    "nameLatin": "ToRNaDo.sf",
+    "power": 4326065,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:20:05.128Z",
+    "processingMs": 9110,
+    "canonical": "004_326_065-ToRNaDo.sf.webp"
   },
   "Screenshot_2026.12.25_10.58.07.764.png": {
     "name": "Аркаим СФ",
     "nameLatin": "Arkaim SF",
-    "power": 7634509,
+    "power": 7634508,
     "language": "Russian",
-    "extractedAt": "2026-12-25T10:44:37.700Z",
-    "processingMs": 28254,
-    "canonical": "007_634_509-Arkaim_SF.webp"
+    "extractedAt": "2026-12-25T11:20:14.345Z",
+    "processingMs": 8561,
+    "canonical": "007_634_508-Arkaim_SF.webp"
   },
   "Screenshot_2026.12.25_10.58.27.298.png": {
-    "name": "cdxb_CΦ",
-    "nameLatin": "cdxb_CΦ",
+    "name": "cdxb СФ",
+    "nameLatin": "cdxb SF",
     "power": 7913303,
-    "language": "Cyrillic",
-    "extractedAt": "2026-12-25T10:45:07.334Z",
-    "processingMs": 29111,
-    "canonical": "007_913_303-cdxb_C.webp"
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:20:23.429Z",
+    "processingMs": 8409,
+    "canonical": "007_913_303-cdxb_SF.webp"
   },
   "Screenshot_2026.12.25_10.58.41.848.png": {
     "name": "BOSS",
     "nameLatin": "BOSS",
-    "power": 9015927,
+    "power": 9015837,
     "language": "English",
-    "extractedAt": "2026-12-25T10:45:35.853Z",
-    "processingMs": 27980,
-    "canonical": "009_015_927-BOSS.webp"
-  },
-  "Screenshot_2026.12.25_10.59.53.398.png": {
-    "name": "!Иззя! СФ",
-    "nameLatin": "Izzy SF",
-    "power": 9214534,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T10:46:40.603Z",
-    "processingMs": 32151,
-    "canonical": "009_214_534-Izzy_SF.webp"
-  },
-  "Screenshot_2026.12.25_11.00.14.882.png": {
-    "name": "МагнираСФ",
-    "nameLatin": "MagniraSF",
-    "power": 7500472,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T10:47:12.378Z",
-    "processingMs": 31101,
-    "canonical": "007_500_472-MagniraSF.webp"
-  },
-  "Screenshot_2026.12.25_11.00.33.846.png": {
-    "name": "Skat",
-    "nameLatin": "Skat",
-    "power": 8152628,
-    "language": "English",
-    "extractedAt": "2026-12-25T10:47:42.521Z",
-    "processingMs": 29583,
-    "canonical": "008_152_628-Skat.webp"
-  },
-  "Screenshot_2026.12.25_11.00.56.080.png": {
-    "name": "Синташта",
-    "nameLatin": "Sintashta",
-    "power": 10688171,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T10:48:14.607Z",
-    "processingMs": 31477,
-    "canonical": "010_688_171-Sintashta.webp"
-  },
-  "Screenshot_2026.12.25_11.01.32.481.png": {
-    "name": "9LeGioN<<СФ>>",
-    "nameLatin": "9LeGioN<<CF>>",
-    "power": 9696345,
-    "language": "Cyrillic",
-    "extractedAt": "2026-12-25T10:48:47.786Z",
-    "processingMs": 32392,
-    "canonical": "009_696_345-9LeGioN%3C%3CCF%3E%3E.webp"
-  },
-  "Screenshot_2026.12.25_11.01.50.315.png": {
-    "name": "Wolfi_CΦ",
-    "nameLatin": "Wolfi_CΦ",
-    "power": 7660943,
-    "language": "Cyrillic",
-    "extractedAt": "2026-12-25T10:49:20.239Z",
-    "processingMs": 31670,
-    "canonical": "007_660_943-Wolfi_C.webp"
-  },
-  "Screenshot_2026.12.25_11.02.06.449.png": {
-    "name": "+|R_ostr1ng+|+",
-    "nameLatin": "R_ostr1ng",
-    "power": 10185450,
-    "language": "English",
-    "extractedAt": "2026-12-25T10:49:51.089Z",
-    "processingMs": 30046,
-    "canonical": "010_185_450-R_ostr1ng.webp"
-  },
-  "Screenshot_2026.12.25_11.02.22.332.png": {
-    "name": "ТРОЛЛЬ СФ",
-    "nameLatin": "TROLL SF",
-    "power": 11087044,
-    "language": "Cyrillic",
-    "extractedAt": "2026-12-25T10:50:23.025Z",
-    "processingMs": 31118,
-    "canonical": "011_087_044-TROLL_SF.webp"
-  },
-  "Screenshot_2026.12.25_11.02.44.098.png": {
-    "name": "UZNIK♣СФ",
-    "nameLatin": "UZNIK",
-    "power": 8955324,
-    "language": "Cyrillic",
-    "extractedAt": "2026-12-25T10:50:54.922Z",
-    "processingMs": 31091,
-    "canonical": "008_955_324-UZNIK.webp"
-  },
-  "Screenshot_2026.12.25_11.02.59.881.png": {
-    "name": "Рóмьїч",
-    "nameLatin": "Romych",
-    "power": 8957051,
-    "language": "Ukrainian",
-    "extractedAt": "2026-12-25T10:51:26.698Z",
-    "processingMs": 30837,
-    "canonical": "008_957_051-Romych.webp"
-  },
-  "Screenshot_2026.12.25_11.03.18.997.png": {
-    "name": "РыкСФ",
-    "nameLatin": "RyksF",
-    "power": 8883332,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T10:51:58.348Z",
-    "processingMs": 30848,
-    "canonical": "008_883_332-RyksF.webp"
-  },
-  "Screenshot_2026.12.25_11.03.51.897.png": {
-    "name": "КoMaP СФ",
-    "nameLatin": "KoMaP SF",
-    "power": 8536554,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T10:52:28.887Z",
-    "processingMs": 29640,
-    "canonical": "008_536_554-KoMaP_SF.webp"
-  },
-  "Screenshot_2026.12.25_11.04.29.997.png": {
-    "name": "CherryCP",
-    "nameLatin": "CherryCP",
-    "power": 6338646,
-    "language": "Chinese",
-    "extractedAt": "2026-12-25T10:52:59.007Z",
-    "processingMs": 29328,
-    "canonical": "006_338_646-CherryCP.webp"
-  },
-  "Screenshot_2026.12.25_11.04.46.933.png": {
-    "name": "Пепел СФ",
-    "nameLatin": "Pepel SF",
-    "power": 9847152,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T10:53:30.216Z",
-    "processingMs": 30314,
-    "canonical": "009_847_152-Pepel_SF.webp"
-  },
-  "Screenshot_2026.12.25_11.05.15.299.png": {
-    "name": "олег",
-    "nameLatin": "oleg",
-    "power": 4520097,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T10:54:01.311Z",
-    "processingMs": 30276,
-    "canonical": "004_520_097-oleg.webp"
-  },
-  "Screenshot_2026.12.25_11.05.39.148.png": {
-    "name": "-MisFits- СФ",
-    "nameLatin": "MisFits",
-    "power": 8436571,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T10:54:32.431Z",
-    "processingMs": 30217,
-    "canonical": "008_436_571-MisFits.webp"
-  },
-  "Screenshot_2026.12.25_10.53.32.748.png": {
-    "name": "Андрэ СФ",
-    "nameLatin": "André SF",
-    "power": 6474660,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T11:10:32.125Z",
-    "processingMs": 8479,
-    "canonical": "006_474_660-Andr_SF.webp"
-  },
-  "Screenshot_2026.12.25_10.54.35.633.png": {
-    "name": "Казанец СФ",
-    "nameLatin": "Kazaneц SF",
-    "power": 4697377,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T11:10:41.272Z",
-    "processingMs": 8358,
-    "canonical": "004_697_377-Kazane_SF.webp"
-  },
-  "Screenshot_2026.12.25_10.56.20.281.png": {
-    "name": "Хранитель СФ",
-    "nameLatin": "Khranitel' SF",
-    "power": 6817382,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T11:10:50.148Z",
-    "processingMs": 8004,
-    "canonical": "006_817_382-Khranitel%27_SF.webp"
+    "extractedAt": "2026-12-25T11:20:32.623Z",
+    "processingMs": 8502,
+    "canonical": "009_015_837-BOSS.webp"
   },
   "Screenshot_2026.12.25_10.59.19.881.png": {
     "name": "ЖИВОЙ СФ",
     "nameLatin": "ZHIVYJ SF",
     "power": 6038420,
     "language": "Russian",
-    "extractedAt": "2026-12-25T11:11:00.050Z",
-    "processingMs": 8462,
+    "extractedAt": "2026-12-25T11:20:42.320Z",
+    "processingMs": 8948,
     "canonical": "006_038_420-ZHIVYJ_SF.webp"
+  },
+  "Screenshot_2026.12.25_10.59.53.398.png": {
+    "name": "СФЯЗЯ!",
+    "nameLatin": "SFYAZYA!",
+    "power": 9214534,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:20:51.355Z",
+    "processingMs": 8296,
+    "canonical": "009_214_534-SFYAZYA.webp"
+  },
+  "Screenshot_2026.12.25_11.00.14.882.png": {
+    "name": "МагнираСФ",
+    "nameLatin": "MagniraSF",
+    "power": 7500473,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:21:00.578Z",
+    "processingMs": 8519,
+    "canonical": "007_500_473-MagniraSF.webp"
+  },
+  "Screenshot_2026.12.25_11.00.33.846.png": {
+    "name": "Skat",
+    "nameLatin": "Skat",
+    "power": 8152628,
+    "language": "Unknown",
+    "extractedAt": "2026-12-25T11:21:09.056Z",
+    "processingMs": 7717,
+    "canonical": "008_152_628-Skat.webp"
+  },
+  "Screenshot_2026.12.25_11.00.56.080.png": {
+    "name": "Синтацта",
+    "nameLatin": "Sintatsa",
+    "power": 10688171,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:21:18.206Z",
+    "processingMs": 8423,
+    "canonical": "010_688_171-Sintatsa.webp"
+  },
+  "Screenshot_2026.12.25_11.01.32.481.png": {
+    "name": "9LeGioN<<СФ>>",
+    "nameLatin": "9LeGioN<<SF>>",
+    "power": 9696345,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:21:28.374Z",
+    "processingMs": 9446,
+    "canonical": "009_696_345-9LeGioN%3C%3CSF%3E%3E.webp"
+  },
+  "Screenshot_2026.12.25_11.01.50.315.png": {
+    "name": "Wolfi СФ",
+    "nameLatin": "Wolfi SF",
+    "power": 7660843,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:21:37.395Z",
+    "processingMs": 8300,
+    "canonical": "007_660_843-Wolfi_SF.webp"
+  },
+  "Screenshot_2026.12.25_11.02.06.449.png": {
+    "name": "SMC",
+    "nameLatin": "SMC",
+    "power": 10185450,
+    "language": "Unknown",
+    "extractedAt": "2026-12-25T11:21:46.054Z",
+    "processingMs": 7929,
+    "canonical": "010_185_450-SMC.webp"
+  },
+  "Screenshot_2026.12.25_11.02.22.332.png": {
+    "name": "ТРОЛЛЬ",
+    "nameLatin": "TROLL",
+    "power": 11087044,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:21:55.039Z",
+    "processingMs": 8281,
+    "canonical": "011_087_044-TROLL.webp"
+  },
+  "Screenshot_2026.12.25_11.02.44.098.png": {
+    "name": "UZNÍK",
+    "nameLatin": "UZNÍK",
+    "power": 8955324,
+    "language": "Czech",
+    "extractedAt": "2026-12-25T11:22:04.343Z",
+    "processingMs": 8493,
+    "canonical": "008_955_324-UZN_K.webp"
+  },
+  "Screenshot_2026.12.25_11.02.59.881.png": {
+    "name": "Рóмйіч",
+    "nameLatin": "Rómyich",
+    "power": 8957051,
+    "language": "Ukrainian",
+    "extractedAt": "2026-12-25T11:22:14.395Z",
+    "processingMs": 9309,
+    "canonical": "008_957_051-R_myich.webp"
+  },
+  "Screenshot_2026.12.25_11.03.18.997.png": {
+    "name": "РыкСФ",
+    "nameLatin": "RykSF",
+    "power": 9993232,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:22:23.251Z",
+    "processingMs": 8134,
+    "canonical": "009_993_232-RykSF.webp"
+  },
+  "Screenshot_2026.12.25_11.03.51.897.png": {
+    "name": "КоМаР СФ",
+    "nameLatin": "KoMAR SF",
+    "power": 8536554,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:22:32.568Z",
+    "processingMs": 8637,
+    "canonical": "008_536_554-KoMAR_SF.webp"
+  },
+  "Screenshot_2026.12.25_11.04.29.997.png": {
+    "name": "CherryCP",
+    "nameLatin": "CherryCP",
+    "power": 6339646,
+    "language": "English",
+    "extractedAt": "2026-12-25T11:22:41.259Z",
+    "processingMs": 7940,
+    "canonical": "006_339_646-CherryCP.webp"
+  },
+  "Screenshot_2026.12.25_11.04.46.933.png": {
+    "name": "Пепел СФ",
+    "nameLatin": "Pepel SF",
+    "power": 9847153,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:22:50.384Z",
+    "processingMs": 8338,
+    "canonical": "009_847_153-Pepel_SF.webp"
+  },
+  "Screenshot_2026.12.25_11.05.15.299.png": {
+    "name": "oner",
+    "nameLatin": "oner",
+    "power": 4530987,
+    "language": "Chinese",
+    "extractedAt": "2026-12-25T11:22:58.464Z",
+    "processingMs": 7415,
+    "canonical": "004_530_987-oner.webp"
+  },
+  "Screenshot_2026.12.25_11.05.39.148.png": {
+    "name": "-MisFits- СФ",
+    "nameLatin": "-MisFits- SF",
+    "power": 8436571,
+    "language": "Russian",
+    "extractedAt": "2026-12-25T11:23:07.685Z",
+    "processingMs": 8549,
+    "canonical": "008_436_571--MisFits-_SF.webp"
   },
   "Screenshot_2026.12.25_11.05.50.897.png": {
     "name": "захид сф",
     "nameLatin": "zahid sf",
     "power": 6544550,
     "language": "Russian",
-    "extractedAt": "2026-12-25T11:11:10.385Z",
-    "processingMs": 7738,
+    "extractedAt": "2026-12-25T11:23:16.333Z",
+    "processingMs": 7933,
     "canonical": "006_544_550-zahid_sf.webp"
   },
   "Screenshot_2026.12.25_11.06.04.914.png": {
@@ -346,8 +355,8 @@
     "nameLatin": "Antraцит SF",
     "power": 6467595,
     "language": "Russian",
-    "extractedAt": "2026-12-25T11:11:18.799Z",
-    "processingMs": 8136,
+    "extractedAt": "2026-12-25T11:23:25.246Z",
+    "processingMs": 8239,
     "canonical": "006_467_595-Antra_SF.webp"
   },
   "Screenshot_2026.12.25_11.06.26.299.png": {
@@ -355,8 +364,8 @@
     "nameLatin": "Nurlan|SF]",
     "power": 6971936,
     "language": "Russian",
-    "extractedAt": "2026-12-25T11:11:27.522Z",
-    "processingMs": 8164,
+    "extractedAt": "2026-12-25T11:23:34.791Z",
+    "processingMs": 8860,
     "canonical": "006_971_936-Nurlan%7CSF].webp"
   },
   "Screenshot_2026.12.25_11.06.42.781.png": {
@@ -364,17 +373,8 @@
     "nameLatin": "mr.TARPELA sf",
     "power": 8611837,
     "language": "Russian",
-    "extractedAt": "2026-12-25T11:11:37.289Z",
-    "processingMs": 9152,
+    "extractedAt": "2026-12-25T11:23:44.730Z",
+    "processingMs": 9194,
     "canonical": "008_611_837-mr.TARPELA_sf.webp"
-  },
-  "Screenshot_2026.12.25_10.55.52.699.png": {
-    "name": "Дяля Ваня",
-    "nameLatin": "Dyaly Vania",
-    "power": 208884,
-    "language": "Russian",
-    "extractedAt": "2026-12-25T11:14:29.426Z",
-    "processingMs": 7797,
-    "canonical": "000_208_884-Dyaly_Vania.webp"
   }
 }
