@@ -112,11 +112,22 @@ describe("small helpers", () => {
     expect(parseExtractCliArgs(["--", "x.png", "--no-clear-cache"])).toEqual({
       imagePath: "x.png",
       clearCache: false,
+      useCrops: undefined,
+      force: false,
     });
     expect(parseExtractCliArgs(["--clear-cache", "y.png"])).toEqual({
       imagePath: "y.png",
       clearCache: true,
+      useCrops: undefined,
+      force: false,
     });
+    expect(parseExtractCliArgs(["z.png", "--crops", "--force"])).toEqual({
+      imagePath: "z.png",
+      clearCache: undefined,
+      useCrops: true,
+      force: true,
+    });
+    expect(parseExtractCliArgs(["z.png", "--full-image"]).useCrops).toBe(false);
   });
 });
 
@@ -482,15 +493,20 @@ describe("ROI cropping", () => {
 });
 
 describe("runVisionExtract", () => {
-  function fakeTarget() {
+  function fakeTarget(defaultUseCrops = false) {
     const calls: unknown[] = [];
     return {
       calls,
+      defaultUseCrops,
       async resolveModel(_host: string, model?: string) {
         return model ?? "resolved-model";
       },
       async extractFromScreenshot(file: string, options: unknown) {
-        calls.push({ file, options });
+        calls.push({ mode: "full", file, options });
+        return { name: "Alpha", nameLatin: "Alpha", power: 123 };
+      },
+      async extractFromNamePowerCrops(file: string, options: unknown) {
+        calls.push({ mode: "crops", file, options });
         return { name: "Alpha", nameLatin: "Alpha", power: 123 };
       },
     };
@@ -531,6 +547,34 @@ describe("runVisionExtract", () => {
     expect(warns).toEqual([]);
   });
 
+  it("uses the target's configured crop default and allows --full-image override", async () => {
+    const cropFile = await sampleImage();
+    const cropTarget = fakeTarget(true);
+    await runVisionExtract({
+      argv: [cropFile],
+      target: cropTarget as never,
+      env: {},
+      config: {},
+      reconcile: async () => {},
+      log: () => {},
+      warn: () => {},
+    });
+    expect(cropTarget.calls).toMatchObject([{ mode: "crops", file: cropFile }]);
+
+    const fullFile = await sampleImage();
+    const fullTarget = fakeTarget(true);
+    await runVisionExtract({
+      argv: [fullFile, "--full-image"],
+      target: fullTarget as never,
+      env: {},
+      config: {},
+      reconcile: async () => {},
+      log: () => {},
+      warn: () => {},
+    });
+    expect(fullTarget.calls).toMatchObject([{ mode: "full", file: fullFile }]);
+  });
+
   it("skips already-recorded images and reports usage", async () => {
     const dir = await tmpDir();
     const file = path.join(dir, "shot.png");
@@ -555,6 +599,31 @@ describe("runVisionExtract", () => {
     expect(
       await runVisionExtract({ argv: [], target: target as never, env: {}, config: {} }),
     ).toEqual({ usage: true });
+  });
+
+  it("uses crop extraction and reprocesses a saved entry when --force is set", async () => {
+    const dir = await tmpDir();
+    const file = path.join(dir, "shot.png");
+    await fs.writeFile(file, "x");
+    await fs.writeFile(
+      path.join(dir, "data.json"),
+      JSON.stringify({ "shot.png": { name: "Wrong", power: 179 } }),
+    );
+    const target = fakeTarget();
+
+    const outcome = await runVisionExtract({
+      argv: [file, "--crops", "--force"],
+      target: target as never,
+      env: {},
+      config: {},
+      reconcile: async () => {},
+      log: () => {},
+    });
+
+    expect(outcome.result).toMatchObject({ name: "Alpha", power: 123 });
+    expect(target.calls).toMatchObject([{ mode: "crops", file }]);
+    const entries = JSON.parse(await fs.readFile(path.join(dir, "data.json"), "utf8"));
+    expect(entries["shot.png"].power).toBe(123);
   });
 
   it("still returns the result when writing data.json fails", async () => {

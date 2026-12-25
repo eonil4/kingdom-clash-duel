@@ -24,9 +24,12 @@ function runNode(args, options = {}) {
 }
 
 async function main() {
-  const arg = process.argv[2];
+  const argv = process.argv.slice(2);
+  const arg = argv.find((value) => !value.startsWith("-"));
+  const force = argv.includes("--force");
+  const cacheFlag = argv.find((value) => value === "--clear-cache" || value === "--no-clear-cache");
   if (!arg) {
-    console.error("Usage: node scripts/llm/run-enemies-folder.mjs <folder-path>");
+    console.error("Usage: node scripts/llm/run-enemies-folder.mjs <folder-path> [--force] [--clear-cache|--no-clear-cache]");
     process.exit(1);
   }
   const folder = path.isAbsolute(arg) ? arg : path.resolve(process.cwd(), arg);
@@ -48,7 +51,10 @@ async function main() {
     for (const f of files) {
       const img = path.join(folder, f);
       console.log(`\n[LLM-enemy] ${f}`);
-      await runNode([path.join(__dirname, "llm-enemy-extract.mjs"), img], { env: process.env, logFd });
+      const extractArgs = [path.join(__dirname, "llm-enemy-extract.mjs"), img, "--crops"];
+      if (force) extractArgs.push("--force");
+      if (cacheFlag) extractArgs.push(cacheFlag);
+      await runNode(extractArgs, { env: process.env, logFd });
     }
 
     // Regenerate index.html for the folder (webp)

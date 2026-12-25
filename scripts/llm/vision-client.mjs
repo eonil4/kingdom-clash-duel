@@ -316,6 +316,7 @@ export function resolveUserPromptImage(userPrompt, fallbackPrompt) {
  *
  * @param {{
  *   targetKey: "enemy" | "clan",
+ *   defaultUseCrops?: boolean,
  *   defaultModelFallback: string,
  *   visionModelHints: string[],
  *   systemPromptFallback: string,
@@ -566,6 +567,7 @@ export function createVisionTarget(descriptor) {
   return {
     extractFromScreenshot,
     extractFromNamePowerCrops,
+    defaultUseCrops: descriptor.defaultUseCrops === true,
     resolveModel,
     resolveUserPromptImage: () => resolveUserPromptImage(userPrompt, descriptor.fullPromptFallback),
     /** @param {"name" | "power"} kind */
@@ -686,12 +688,18 @@ export function parseExtractCliArgs(argv) {
     imagePath: undefined,
     /** @type {boolean | undefined} */
     clearCache: undefined,
+    /** @type {boolean | undefined} */
+    useCrops: undefined,
+    force: false,
   };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--" || a === undefined) continue;
     if (a === "--clear-cache") args.clearCache = true;
     else if (a === "--no-clear-cache") args.clearCache = false;
+    else if (a === "--crops") args.useCrops = true;
+    else if (a === "--full-image") args.useCrops = false;
+    else if (a === "--force") args.force = true;
     else if (!a.startsWith("-") && !args.imagePath) args.imagePath = a;
   }
   return args;
@@ -735,9 +743,10 @@ export async function runVisionExtract({
   log = (...args) => console.log(...args),
   warn = (...args) => console.warn(...args),
 }) {
-  const { imagePath, clearCache } = parseExtractCliArgs(argv);
+  const { imagePath, clearCache, useCrops: useCropsOption, force } = parseExtractCliArgs(argv);
   if (!imagePath) return { usage: true };
 
+  const useCrops = useCropsOption ?? target.defaultUseCrops ?? false;
   const resolvedHost = host ?? resolveHost();
   const model = await target.resolveModel(resolvedHost, modelOption ?? env.LLM_MODEL);
   const resolved = path.resolve(imagePath);
@@ -749,6 +758,7 @@ export async function runVisionExtract({
   log(`Provider: LM Studio`);
   log(`Model: ${model}`);
   log(`Host: ${resolvedHost}`);
+  log(`Extraction mode: ${useCrops ? "configured ROI crops" : "full image"}`);
   log(`Clear cache before call: ${clearCacheBeforeEachCall}`);
   log(`Image: ${resolved}\n`);
 
@@ -758,28 +768,31 @@ export async function runVisionExtract({
     // ignore reconciliation errors
   }
 
-  try {
-    const folder = path.dirname(resolved);
-    const base = path.basename(resolved);
-    const dataPath = path.join(folder, "data.json");
-    const raw = await fs.readFile(dataPath, "utf8").catch(() => "");
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      if (
-        parsed &&
-        typeof parsed === "object" &&
-        Object.prototype.hasOwnProperty.call(parsed, base)
-      ) {
-        log(`[Skip] ${base} already present in ${dataPath}`);
-        return { skipped: true, resolved };
+  if (!force) {
+    try {
+      const folder = path.dirname(resolved);
+      const base = path.basename(resolved);
+      const dataPath = path.join(folder, "data.json");
+      const raw = await fs.readFile(dataPath, "utf8").catch(() => "");
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (
+          parsed &&
+          typeof parsed === "object" &&
+          Object.prototype.hasOwnProperty.call(parsed, base)
+        ) {
+          log(`[Skip] ${base} already present in ${dataPath}`);
+          return { skipped: true, resolved };
+        }
       }
+    } catch {
+      // ignore parse errors and continue
     }
-  } catch {
-    // ignore parse errors and continue
   }
 
   const start = performance.now();
-  const result = await target.extractFromScreenshot(resolved, {
+  const extract = useCrops ? target.extractFromNamePowerCrops : target.extractFromScreenshot;
+  const result = await extract(resolved, {
     host: resolvedHost,
     model,
     clearCacheBeforeEachCall,
@@ -846,7 +859,7 @@ export async function runVisionExtractCli({ scriptName, target, logPerFolder = f
   });
   if (outcome.usage) {
     console.error(
-      `Usage: node scripts/llm/${scriptName} <image.png> [--clear-cache|--no-clear-cache]`,
+      `Usage: node scripts/llm/${scriptName} <image.png> [--crops|--full-image] [--force] [--clear-cache|--no-clear-cache]`,
     );
     process.exit(1);
   }

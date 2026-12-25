@@ -789,3 +789,1122 @@ Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026
 Repo path: data/clan_clash/2026-12-25
 Extensions: .webp
 Total images in the table: 42
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.52.20.213.png
+
+[Skip] Screenshot_2026.12.25_10.52.20.213.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.52.56.564.png
+
+[Skip] Screenshot_2026.12.25_10.52.56.564.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.12.532.png
+
+[Skip] Screenshot_2026.12.25_10.53.12.532.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.32.748.png
+
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6474660,
+  "name": "Андрэ СФ",
+  "language": "Russian",
+  "nameLatin": "André SF"
+}
+[Time] LLM extraction: 8479ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json (processing 8479ms)
+[2026-12-25T11:10:32.257Z] Screenshot_2026.12.25_10.53.32.748.png processed 8479ms name="Андрэ СФ"
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\006_474_660-Andr_SF.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.44.098.png
+
+[Skip] Screenshot_2026.12.25_10.53.44.098.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.53.031.png
+
+[Skip] Screenshot_2026.12.25_10.53.53.031.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.54.23.463.png
+
+[Skip] Screenshot_2026.12.25_10.54.23.463.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.54.35.633.png
+
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 4697377,
+  "name": "Казанец СФ",
+  "language": "Russian",
+  "nameLatin": "Kazaneц SF"
+}
+[Time] LLM extraction: 8358ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json (processing 8358ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\004_697_377-Kazane_SF.webp
+[2026-12-25T11:10:41.410Z] Screenshot_2026.12.25_10.54.35.633.png processed 8358ms name="Казанец СФ"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.54.52.465.png
+
+[Skip] Screenshot_2026.12.25_10.54.52.465.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.55.07.366.png
+
+[Skip] Screenshot_2026.12.25_10.55.07.366.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.55.52.699.png
+
+[Skip] Screenshot_2026.12.25_10.55.52.699.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.56.07.181.png
+
+[Skip] Screenshot_2026.12.25_10.56.07.181.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.56.20.281.png
+
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6817382,
+  "name": "Хранитель СФ",
+  "language": "Russian",
+  "nameLatin": "Khranitel' SF"
+}
+[Time] LLM extraction: 8004ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json (processing 8004ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\006_817_382-Khranitel%27_SF.webp
+[2026-12-25T11:10:50.289Z] Screenshot_2026.12.25_10.56.20.281.png processed 8004ms name="Хранитель СФ"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.56.36.064.png
+
+[Skip] Screenshot_2026.12.25_10.56.36.064.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.03.397.png
+
+[Skip] Screenshot_2026.12.25_10.57.03.397.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.17.381.png
+
+[Skip] Screenshot_2026.12.25_10.57.17.381.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.28.733.png
+
+[Skip] Screenshot_2026.12.25_10.57.28.733.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.45.399.png
+
+[Skip] Screenshot_2026.12.25_10.57.45.399.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.58.07.764.png
+
+[Skip] Screenshot_2026.12.25_10.58.07.764.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.58.27.298.png
+
+[Skip] Screenshot_2026.12.25_10.58.27.298.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.58.41.848.png
+
+[Skip] Screenshot_2026.12.25_10.58.41.848.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.59.19.881.png
+
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6038420,
+  "name": "ЖИВОЙ СФ",
+  "language": "Russian",
+  "nameLatin": "ZHIVYJ SF"
+}
+[Time] LLM extraction: 8462ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json (processing 8462ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\006_038_420-ZHIVYJ_SF.webp
+[2026-12-25T11:11:00.185Z] Screenshot_2026.12.25_10.59.19.881.png processed 8462ms name="ЖИВОЙ СФ"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.59.53.398.png
+
+[Skip] Screenshot_2026.12.25_10.59.53.398.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.00.14.882.png
+
+[Skip] Screenshot_2026.12.25_11.00.14.882.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.00.33.846.png
+
+[Skip] Screenshot_2026.12.25_11.00.33.846.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.00.56.080.png
+
+[Skip] Screenshot_2026.12.25_11.00.56.080.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.01.32.481.png
+
+[Skip] Screenshot_2026.12.25_11.01.32.481.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.01.50.315.png
+
+[Skip] Screenshot_2026.12.25_11.01.50.315.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.06.449.png
+
+[Skip] Screenshot_2026.12.25_11.02.06.449.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.22.332.png
+
+[Skip] Screenshot_2026.12.25_11.02.22.332.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.44.098.png
+
+[Skip] Screenshot_2026.12.25_11.02.44.098.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.59.881.png
+
+[Skip] Screenshot_2026.12.25_11.02.59.881.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.03.18.997.png
+
+[Skip] Screenshot_2026.12.25_11.03.18.997.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.03.51.897.png
+
+[Skip] Screenshot_2026.12.25_11.03.51.897.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.04.29.997.png
+
+[Skip] Screenshot_2026.12.25_11.04.29.997.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.04.46.933.png
+
+[Skip] Screenshot_2026.12.25_11.04.46.933.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.05.15.299.png
+
+[Skip] Screenshot_2026.12.25_11.05.15.299.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.05.39.148.png
+
+[Skip] Screenshot_2026.12.25_11.05.39.148.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.05.50.897.png
+
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6544550,
+  "name": "захид сф",
+  "language": "Russian",
+  "nameLatin": "zahid sf"
+}
+[Time] LLM extraction: 7738ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json (processing 7738ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\006_544_550-zahid_sf.webp
+[2026-12-25T11:11:10.518Z] Screenshot_2026.12.25_11.05.50.897.png processed 7738ms name="захид сф"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.06.04.914.png
+
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6467595,
+  "name": "Антрацит СФ",
+  "language": "Russian",
+  "nameLatin": "Antraцит SF"
+}
+[Time] LLM extraction: 8136ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json (processing 8136ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\006_467_595-Antra_SF.webp
+[2026-12-25T11:11:19.092Z] Screenshot_2026.12.25_11.06.04.914.png processed 8136ms name="Антрацит СФ"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.06.26.299.png
+
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 6971936,
+  "name": "Nurlan|СФ]",
+  "language": "Russian",
+  "nameLatin": "Nurlan|SF]"
+}
+[Time] LLM extraction: 8164ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json (processing 8164ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\006_971_936-Nurlan%7CSF].webp
+[2026-12-25T11:11:27.854Z] Screenshot_2026.12.25_11.06.26.299.png processed 8164ms name="Nurlan|СФ]"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.06.42.781.png
+
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 8611837,
+  "name": "mr.ТАРПЕЛА сф",
+  "language": "Russian",
+  "nameLatin": "mr.TARPELA sf"
+}
+[Time] LLM extraction: 9152ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json (processing 9152ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\008_611_837-mr.TARPELA_sf.webp
+[2026-12-25T11:11:37.625Z] Screenshot_2026.12.25_11.06.42.781.png processed 9152ms name="mr.ТАРПЕЛА сф"
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\index.html
+Repo path: data/clan_clash/2026-12-25
+Extensions: .webp
+Total images in the table: 50
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.52.20.213.png
+
+[Skip] Screenshot_2026.12.25_10.52.20.213.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.52.56.564.png
+
+[Skip] Screenshot_2026.12.25_10.52.56.564.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.12.532.png
+
+[Skip] Screenshot_2026.12.25_10.53.12.532.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.32.748.png
+
+[Skip] Screenshot_2026.12.25_10.53.32.748.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.44.098.png
+
+[Skip] Screenshot_2026.12.25_10.53.44.098.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.53.031.png
+
+[Skip] Screenshot_2026.12.25_10.53.53.031.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.54.23.463.png
+
+[Skip] Screenshot_2026.12.25_10.54.23.463.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.54.35.633.png
+
+[Skip] Screenshot_2026.12.25_10.54.35.633.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.54.52.465.png
+
+[Skip] Screenshot_2026.12.25_10.54.52.465.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.55.07.366.png
+
+[Skip] Screenshot_2026.12.25_10.55.07.366.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.55.52.699.png
+
+[Skip] Screenshot_2026.12.25_10.55.52.699.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.56.07.181.png
+
+[Skip] Screenshot_2026.12.25_10.56.07.181.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.56.20.281.png
+
+[Skip] Screenshot_2026.12.25_10.56.20.281.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.56.36.064.png
+
+[Skip] Screenshot_2026.12.25_10.56.36.064.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.03.397.png
+
+[Skip] Screenshot_2026.12.25_10.57.03.397.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.17.381.png
+
+[Skip] Screenshot_2026.12.25_10.57.17.381.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.28.733.png
+
+[Skip] Screenshot_2026.12.25_10.57.28.733.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.45.399.png
+
+[Skip] Screenshot_2026.12.25_10.57.45.399.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.58.07.764.png
+
+[Skip] Screenshot_2026.12.25_10.58.07.764.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.58.27.298.png
+
+[Skip] Screenshot_2026.12.25_10.58.27.298.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.58.41.848.png
+
+[Skip] Screenshot_2026.12.25_10.58.41.848.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.59.19.881.png
+
+[Skip] Screenshot_2026.12.25_10.59.19.881.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.59.53.398.png
+
+[Skip] Screenshot_2026.12.25_10.59.53.398.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.00.14.882.png
+
+[Skip] Screenshot_2026.12.25_11.00.14.882.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.00.33.846.png
+
+[Skip] Screenshot_2026.12.25_11.00.33.846.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.00.56.080.png
+
+[Skip] Screenshot_2026.12.25_11.00.56.080.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.01.32.481.png
+
+[Skip] Screenshot_2026.12.25_11.01.32.481.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.01.50.315.png
+
+[Skip] Screenshot_2026.12.25_11.01.50.315.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.06.449.png
+
+[Skip] Screenshot_2026.12.25_11.02.06.449.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.22.332.png
+
+[Skip] Screenshot_2026.12.25_11.02.22.332.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.44.098.png
+
+[Skip] Screenshot_2026.12.25_11.02.44.098.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.59.881.png
+
+[Skip] Screenshot_2026.12.25_11.02.59.881.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.03.18.997.png
+
+[Skip] Screenshot_2026.12.25_11.03.18.997.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.03.51.897.png
+
+[Skip] Screenshot_2026.12.25_11.03.51.897.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.04.29.997.png
+
+[Skip] Screenshot_2026.12.25_11.04.29.997.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.04.46.933.png
+
+[Skip] Screenshot_2026.12.25_11.04.46.933.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.05.15.299.png
+
+[Skip] Screenshot_2026.12.25_11.05.15.299.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.05.39.148.png
+
+[Skip] Screenshot_2026.12.25_11.05.39.148.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.05.50.897.png
+
+[Skip] Screenshot_2026.12.25_11.05.50.897.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.06.04.914.png
+
+[Skip] Screenshot_2026.12.25_11.06.04.914.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.06.26.299.png
+
+[Skip] Screenshot_2026.12.25_11.06.26.299.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.06.42.781.png
+
+[Skip] Screenshot_2026.12.25_11.06.42.781.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\index.html
+Repo path: data/clan_clash/2026-12-25
+Extensions: .webp
+Total images in the table: 41
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.52.20.213.png
+
+[Skip] Screenshot_2026.12.25_10.52.20.213.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.52.56.564.png
+
+[Skip] Screenshot_2026.12.25_10.52.56.564.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.12.532.png
+
+[Skip] Screenshot_2026.12.25_10.53.12.532.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.32.748.png
+
+[Skip] Screenshot_2026.12.25_10.53.32.748.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.44.098.png
+
+[Skip] Screenshot_2026.12.25_10.53.44.098.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.53.53.031.png
+
+[Skip] Screenshot_2026.12.25_10.53.53.031.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.54.23.463.png
+
+[Skip] Screenshot_2026.12.25_10.54.23.463.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.54.35.633.png
+
+[Skip] Screenshot_2026.12.25_10.54.35.633.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.54.52.465.png
+
+[Skip] Screenshot_2026.12.25_10.54.52.465.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.55.07.366.png
+
+[Skip] Screenshot_2026.12.25_10.55.07.366.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.55.52.699.png
+
+	[Cache] Cleared before LLM crop calls: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+{
+  "power": 208884,
+  "name": "Дяля Ваня",
+  "language": "Russian",
+  "nameLatin": "Dyaly Vania"
+}
+[Time] LLM extraction: 7797ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json (processing 7797ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\000_208_884-Dyaly_Vania.webp
+[2026-12-25T11:14:29.566Z] Screenshot_2026.12.25_10.55.52.699.png processed 7797ms name="Дяля Ваня"
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.56.07.181.png
+
+[Skip] Screenshot_2026.12.25_10.56.07.181.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.56.20.281.png
+
+[Skip] Screenshot_2026.12.25_10.56.20.281.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.56.36.064.png
+
+[Skip] Screenshot_2026.12.25_10.56.36.064.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.03.397.png
+
+[Skip] Screenshot_2026.12.25_10.57.03.397.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.17.381.png
+
+[Skip] Screenshot_2026.12.25_10.57.17.381.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.28.733.png
+
+[Skip] Screenshot_2026.12.25_10.57.28.733.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.57.45.399.png
+
+[Skip] Screenshot_2026.12.25_10.57.45.399.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.58.07.764.png
+
+[Skip] Screenshot_2026.12.25_10.58.07.764.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.58.27.298.png
+
+[Skip] Screenshot_2026.12.25_10.58.27.298.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.58.41.848.png
+
+[Skip] Screenshot_2026.12.25_10.58.41.848.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.59.19.881.png
+
+[Skip] Screenshot_2026.12.25_10.59.19.881.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_10.59.53.398.png
+
+[Skip] Screenshot_2026.12.25_10.59.53.398.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.00.14.882.png
+
+[Skip] Screenshot_2026.12.25_11.00.14.882.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.00.33.846.png
+
+[Skip] Screenshot_2026.12.25_11.00.33.846.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.00.56.080.png
+
+[Skip] Screenshot_2026.12.25_11.00.56.080.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.01.32.481.png
+
+[Skip] Screenshot_2026.12.25_11.01.32.481.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.01.50.315.png
+
+[Skip] Screenshot_2026.12.25_11.01.50.315.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.06.449.png
+
+[Skip] Screenshot_2026.12.25_11.02.06.449.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.22.332.png
+
+[Skip] Screenshot_2026.12.25_11.02.22.332.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.44.098.png
+
+[Skip] Screenshot_2026.12.25_11.02.44.098.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.02.59.881.png
+
+[Skip] Screenshot_2026.12.25_11.02.59.881.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.03.18.997.png
+
+[Skip] Screenshot_2026.12.25_11.03.18.997.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.03.51.897.png
+
+[Skip] Screenshot_2026.12.25_11.03.51.897.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.04.29.997.png
+
+[Skip] Screenshot_2026.12.25_11.04.29.997.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.04.46.933.png
+
+[Skip] Screenshot_2026.12.25_11.04.46.933.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.05.15.299.png
+
+[Skip] Screenshot_2026.12.25_11.05.15.299.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.05.39.148.png
+
+[Skip] Screenshot_2026.12.25_11.05.39.148.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.05.50.897.png
+
+[Skip] Screenshot_2026.12.25_11.05.50.897.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.06.04.914.png
+
+[Skip] Screenshot_2026.12.25_11.06.04.914.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.06.26.299.png
+
+[Skip] Screenshot_2026.12.25_11.06.26.299.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Extraction mode: configured ROI crops
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\Screenshot_2026.12.25_11.06.42.781.png
+
+[Skip] Screenshot_2026.12.25_11.06.42.781.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\data.json
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\index.html
+Repo path: data/clan_clash/2026-12-25
+Extensions: .webp
+Total images in the table: 42

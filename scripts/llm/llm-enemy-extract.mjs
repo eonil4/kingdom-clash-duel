@@ -141,6 +141,7 @@ export function normalizeEnemyPowerExtraction(data) {
 
 const target = createVisionTarget({
   targetKey: "enemy",
+  defaultUseCrops: true,
   defaultModelFallback: "qwen/qwen3-vl-8b",
   visionModelHints: VISION_MODEL_HINTS,
   systemPromptFallback: SYSTEM_PROMPT,
