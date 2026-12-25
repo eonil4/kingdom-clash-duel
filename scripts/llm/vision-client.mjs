@@ -203,6 +203,10 @@ function clampRoi(roi, meta) {
   return { left, top, width, height };
 }
 
+function isUnknownName(name) {
+  return typeof name !== "string" || !name.trim() || name.trim().toLowerCase() === "unknown";
+}
+
 /**
  * @param {string} imagePath
  * @param {{ x: number, y: number, width: number, height: number }} roi
@@ -222,6 +226,19 @@ export async function cropRoiToPngBuffer(imagePath, roi) {
     { width: meta.width, height: meta.height },
   );
   return sharp(imagePath).extract(box).png().toBuffer();
+}
+
+/**
+ * Double a crop's width and height while preserving its center.
+ * @param {{ x: number, y: number, width: number, height: number }} roi
+ */
+export function doubleRoiAroundCenter(roi) {
+  return {
+    x: roi.x - roi.width / 2,
+    y: roi.y - roi.height / 2,
+    width: roi.width * 2,
+    height: roi.height * 2,
+  };
 }
 
 /**
@@ -328,6 +345,73 @@ export function createVisionTarget(descriptor) {
   }
 
   /**
+   * @param {string} imagePath
+   * @param {{ prompt: string, roi: { x: number, y: number, width: number, height: number } }} powerCfg
+   * @param {{ x: number, y: number, width: number, height: number }} roi
+   * @param {string} host
+   * @param {string} model
+   * @param {number} timeoutMs
+   */
+  async function requestCrop(imagePath, cropCfg, roi, host, model, timeoutMs) {
+    const bytes = await cropRoiToPngBuffer(imagePath, roi);
+    return chatVisionWithImages(
+      host,
+      model,
+      systemPrompt,
+      cropCfg.prompt,
+      [{ mime: "image/png", bytes }],
+      timeoutMs,
+    );
+  }
+
+  /**
+   * @param {string} imagePath
+   * @param {{ prompt: string, roi: { x: number, y: number, width: number, height: number } }} powerCfg
+   * @param {string} host
+   * @param {string} model
+   * @param {number} timeoutMs
+   */
+  async function retryPowerWithExpandedCrop(imagePath, powerCfg, host, model, timeoutMs) {
+    const expandedRoi = doubleRoiAroundCenter(powerCfg.roi);
+    logger.warn(
+      `[LLM] Invalid ${descriptor.targetKey} power; retrying with a doubled crop centered on the same point`,
+    );
+    const content = await requestCrop(
+      imagePath,
+      powerCfg,
+      expandedRoi,
+      host,
+      model,
+      timeoutMs,
+    );
+    return descriptor.normalizePower(parseJsonFromLlm(content));
+  }
+
+  /**
+   * @param {string} imagePath
+   * @param {{ prompt: string, roi: { x: number, y: number, width: number, height: number } }} nameCfg
+   * @param {{ x: number, y: number, width: number, height: number }} sourceRoi
+   * @param {string} host
+   * @param {string} model
+   * @param {number} timeoutMs
+   */
+  async function retryNameWithExpandedCrop(imagePath, nameCfg, sourceRoi, host, model, timeoutMs) {
+    const expandedRoi = doubleRoiAroundCenter(sourceRoi);
+    logger.warn(
+      `[LLM] Unknown ${descriptor.targetKey} name; retrying with a doubled crop centered on the same point`,
+    );
+    const content = await requestCrop(
+      imagePath,
+      nameCfg,
+      expandedRoi,
+      host,
+      model,
+      timeoutMs,
+    );
+    return descriptor.normalizeName(parseJsonFromLlm(content));
+  }
+
+  /**
    * @param {{ clearCacheBeforeEachCall?: boolean, cacheLabel?: string }} options
    */
   async function maybeClearCache(options) {
@@ -363,7 +447,50 @@ export function createVisionTarget(descriptor) {
       [{ mime: mimeForImagePath(imagePath), bytes: imageBytes }],
       timeoutMs,
     );
-    return descriptor.normalizeFull(parseJsonFromLlm(content));
+    let extracted = parseJsonFromLlm(content);
+    if (extracted && typeof extracted === "object" && !Array.isArray(extracted)) {
+      if (isUnknownName(extracted.name)) {
+        const nameCfg = resolveCropConfig(
+          userPrompt,
+          descriptor.targetKey,
+          "name",
+          descriptor.nameFallback,
+        );
+        const namePart = await retryNameWithExpandedCrop(
+          imagePath,
+          nameCfg,
+          nameCfg.roi,
+          host,
+          model,
+          timeoutMs,
+        );
+        extracted = { ...extracted, ...namePart };
+      }
+
+      let invalidPower = false;
+      try {
+        descriptor.normalizePower({ power: extracted.power });
+      } catch {
+        invalidPower = true;
+      }
+      if (invalidPower) {
+        const powerCfg = resolveCropConfig(
+          userPrompt,
+          descriptor.targetKey,
+          "power",
+          descriptor.powerFallback,
+        );
+        const powerPart = await retryPowerWithExpandedCrop(
+          imagePath,
+          powerCfg,
+          host,
+          model,
+          timeoutMs,
+        );
+        extracted = { ...extracted, power: powerPart.power };
+      }
+    }
+    return descriptor.normalizeFull(extracted);
   }
 
   /**
@@ -379,28 +506,54 @@ export function createVisionTarget(descriptor) {
 
     const nameCfg = resolveCropConfig(userPrompt, descriptor.targetKey, "name", descriptor.nameFallback);
     const powerCfg = resolveCropConfig(userPrompt, descriptor.targetKey, "power", descriptor.powerFallback);
-    const nameBytes = await cropRoiToPngBuffer(imagePath, options.nameRoi ?? nameCfg.roi);
-    const powerBytes = await cropRoiToPngBuffer(imagePath, powerCfg.roi);
-
-    const nameContent = await chatVisionWithImages(
+    const nameRoi = options.nameRoi ?? nameCfg.roi;
+    const nameContent = await requestCrop(
+      imagePath,
+      nameCfg,
+      nameRoi,
       host,
       model,
-      systemPrompt,
-      nameCfg.prompt,
-      [{ mime: "image/png", bytes: nameBytes }],
       timeoutMs,
     );
-    const namePart = descriptor.normalizeName(parseJsonFromLlm(nameContent));
+    let namePart;
+    let retryName = false;
+    try {
+      namePart = descriptor.normalizeName(parseJsonFromLlm(nameContent));
+      retryName = isUnknownName(namePart.name);
+    } catch {
+      retryName = true;
+    }
+    if (retryName) {
+      namePart = await retryNameWithExpandedCrop(
+        imagePath,
+        nameCfg,
+        nameRoi,
+        host,
+        model,
+        timeoutMs,
+      );
+    }
 
-    const powerContent = await chatVisionWithImages(
+    const powerContent = await requestCrop(
+      imagePath,
+      powerCfg,
+      powerCfg.roi,
       host,
       model,
-      systemPrompt,
-      powerCfg.prompt,
-      [{ mime: "image/png", bytes: powerBytes }],
       timeoutMs,
     );
-    const powerPart = descriptor.normalizePower(parseJsonFromLlm(powerContent));
+    let powerPart;
+    try {
+      powerPart = descriptor.normalizePower(parseJsonFromLlm(powerContent));
+    } catch {
+      powerPart = await retryPowerWithExpandedCrop(
+        imagePath,
+        powerCfg,
+        host,
+        model,
+        timeoutMs,
+      );
+    }
 
     return descriptor.normalizeFull({
       name: namePart.name,

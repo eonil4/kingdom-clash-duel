@@ -7,6 +7,7 @@ import {
   DEFAULT_HOST,
   createVisionTarget,
   cropRoiToPngBuffer,
+  doubleRoiAroundCenter,
   isInvokedDirectly,
   mimeForImagePath,
   parseExtractCliArgs,
@@ -276,6 +277,147 @@ describe("createVisionTarget", () => {
     });
   });
 
+  it("retries a full-image extraction with a doubled, centered name crop when name is unknown", async () => {
+    const file = await sampleImage();
+    const fetchMock = vi
+      .fn()
+      .mockResolvedValueOnce(jsonResponse(chatMessage('{"name":"UNKNOWN","power":123}')))
+      .mockResolvedValueOnce(
+        jsonResponse(chatMessage('{"name":"Recovered","nameLatin":"Recovered"}')),
+      );
+    vi.stubGlobal("fetch", fetchMock);
+    const target = createVisionTarget(descriptor);
+
+    const result = await target.extractFromScreenshot(file, {
+      host: "http://host",
+      model: "vision",
+      clearCacheBeforeEachCall: false,
+    });
+
+    expect(result).toEqual({ name: "Recovered", power: 123, nameLatin: "Recovered" });
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    const retryBody = JSON.parse((fetchMock.mock.calls[1][1] as RequestInit).body as string);
+    expect(retryBody.input[0].content).toBe(target.resolveCropConfig("name").prompt);
+
+    const retryBytes = Buffer.from(
+      String(retryBody.input[1].data_url).split(",")[1],
+      "base64",
+    );
+    const actualMeta = await sharp(retryBytes).metadata();
+    const nameRoi = target.resolveCropConfig("name").roi;
+    const expectedBytes = await cropRoiToPngBuffer(file, doubleRoiAroundCenter(nameRoi));
+    const expectedMeta = await sharp(expectedBytes).metadata();
+    expect(actualMeta).toMatchObject({
+      width: expectedMeta.width,
+      height: expectedMeta.height,
+    });
+  });
+
+  it("retries an unknown cropped name once using a doubled crop with the same center", async () => {
+    const file = await sampleImage();
+    const fetchMock = vi
+      .fn()
+      .mockResolvedValueOnce(jsonResponse(chatMessage('{"name":"UNKNOWN"}')))
+      .mockResolvedValueOnce(
+        jsonResponse(chatMessage('{"name":"Recovered","nameLatin":"Recovered"}')),
+      )
+      .mockResolvedValueOnce(jsonResponse(chatMessage('{"power":5678}')));
+    vi.stubGlobal("fetch", fetchMock);
+    const target = createVisionTarget(descriptor);
+
+    const result = await target.extractFromNamePowerCrops(file, {
+      host: "http://host",
+      model: "vision",
+      clearCacheBeforeEachCall: false,
+    });
+
+    expect(result).toEqual({ name: "Recovered", power: 5678, nameLatin: "Recovered" });
+    expect(fetchMock).toHaveBeenCalledTimes(3);
+    const retryBody = JSON.parse((fetchMock.mock.calls[1][1] as RequestInit).body as string);
+    const actualBytes = Buffer.from(
+      String(retryBody.input[1].data_url).split(",")[1],
+      "base64",
+    );
+    const actualMeta = await sharp(actualBytes).metadata();
+    const nameRoi = target.resolveCropConfig("name").roi;
+    const expectedBytes = await cropRoiToPngBuffer(file, doubleRoiAroundCenter(nameRoi));
+    const expectedMeta = await sharp(expectedBytes).metadata();
+    expect(actualMeta).toMatchObject({
+      width: expectedMeta.width,
+      height: expectedMeta.height,
+    });
+  });
+
+  it("retries a full-image extraction with a doubled, centered power crop when power is invalid", async () => {
+    const file = await sampleImage();
+    const fetchMock = vi
+      .fn()
+      .mockResolvedValueOnce(jsonResponse(chatMessage('{"name":"Alpha","power":0}')))
+      .mockResolvedValueOnce(jsonResponse(chatMessage('{"power":1234}')));
+    vi.stubGlobal("fetch", fetchMock);
+    const target = createVisionTarget(descriptor);
+
+    const result = await target.extractFromScreenshot(file, {
+      host: "http://host",
+      model: "vision",
+      clearCacheBeforeEachCall: false,
+    });
+
+    expect(result).toEqual({ name: "Alpha", power: 1234 });
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    const retryBody = JSON.parse((fetchMock.mock.calls[1][1] as RequestInit).body as string);
+    expect(retryBody.input[0].content).toBe(target.resolveCropConfig("power").prompt);
+
+    const retryBytes = Buffer.from(
+      String(retryBody.input[1].data_url).split(",")[1],
+      "base64",
+    );
+    const actualMeta = await sharp(retryBytes).metadata();
+    const powerRoi = target.resolveCropConfig("power").roi;
+    const expectedBytes = await cropRoiToPngBuffer(file, doubleRoiAroundCenter(powerRoi));
+    const expectedMeta = await sharp(expectedBytes).metadata();
+    expect(actualMeta).toMatchObject({
+      width: expectedMeta.width,
+      height: expectedMeta.height,
+    });
+  });
+
+  it("retries an invalid power crop once using a doubled crop with the same center", async () => {
+    const file = await sampleImage();
+    const fetchMock = vi
+      .fn()
+      .mockResolvedValueOnce(jsonResponse(chatMessage('{"name":"Alpha"}')))
+      .mockResolvedValueOnce(jsonResponse(chatMessage('{"power":0}')))
+      .mockResolvedValueOnce(jsonResponse(chatMessage('{"power":5678}')));
+    vi.stubGlobal("fetch", fetchMock);
+    const target = createVisionTarget(descriptor);
+
+    const result = await target.extractFromNamePowerCrops(file, {
+      host: "http://host",
+      model: "vision",
+      clearCacheBeforeEachCall: false,
+    });
+
+    expect(result).toEqual({ name: "Alpha", power: 5678 });
+    expect(fetchMock).toHaveBeenCalledTimes(3);
+
+    const getCropMeta = async (call: (typeof fetchMock.mock.calls)[number]) => {
+      const body = JSON.parse((call[1] as RequestInit).body as string);
+      const bytes = Buffer.from(String(body.input[1].data_url).split(",")[1], "base64");
+      return sharp(bytes).metadata();
+    };
+    const initialMeta = await getCropMeta(fetchMock.mock.calls[1]);
+    const retryMeta = await getCropMeta(fetchMock.mock.calls[2]);
+    const powerRoi = target.resolveCropConfig("power").roi;
+    const expectedRetry = await sharp(
+      await cropRoiToPngBuffer(file, doubleRoiAroundCenter(powerRoi)),
+    ).metadata();
+    expect(retryMeta.width).toBe(expectedRetry.width);
+    expect(retryMeta.height).toBe(expectedRetry.height);
+    expect(retryMeta.width).toBeGreaterThan(initialMeta.width);
+    expect(retryMeta.height).toBeGreaterThan(initialMeta.height);
+  });
+
   it("surfaces HTTP and transport errors", async () => {
     const file = await sampleImage();
     const target = createVisionTarget(descriptor);
@@ -318,6 +460,15 @@ describe("createVisionTarget", () => {
 });
 
 describe("ROI cropping", () => {
+  it("doubles ROI dimensions around the same center", () => {
+    const roi = { x: 100, y: 80, width: 40, height: 20 };
+    const expanded = doubleRoiAroundCenter(roi);
+
+    expect(expanded).toEqual({ x: 80, y: 70, width: 80, height: 40 });
+    expect(expanded.x + expanded.width / 2).toBe(roi.x + roi.width / 2);
+    expect(expanded.y + expanded.height / 2).toBe(roi.y + roi.height / 2);
+  });
+
   it("crops a scaled ROI to PNG and rejects invalid ROIs", async () => {
     const file = await sampleImage();
     const buffer = await cropRoiToPngBuffer(file, { x: 10, y: 10, width: 80, height: 40 });
