@@ -412,5 +412,14 @@
     "extractedAt": "2026-12-24T23:42:46.988Z",
     "processingMs": 26358,
     "canonical": "002_269_104-HuN_%7C_TOLDI.webp"
+  },
+  "Screenshot_2026.12.24_23.55.50.055.png": {
+    "name": "HuN | G-H€ro™",
+    "nameLatin": "HuN | G-H€ro™",
+    "power": 8300732,
+    "language": "Unknown",
+    "extractedAt": "2026-12-25T10:29:50.457Z",
+    "processingMs": 14328,
+    "canonical": "008_300_732-HuN_%7C_G-H_ro.webp"
   }
 }

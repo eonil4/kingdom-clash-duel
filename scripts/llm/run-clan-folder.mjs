@@ -51,9 +51,9 @@ async function main() {
       await runNode([path.join(__dirname, "llm-formation-extract.mjs"), img], { env: process.env, logFd });
     }
 
-    // Regenerate index.html for the clan folder (png)
+    // Regenerate index.html for the clan folder from canonical WebP files.
     console.log("\n[Wiki] regenerating index.html for clan folder");
-    await runNode([path.join(__dirname, "..", "generate-wiki-table.mjs"), folder, "png"], { env: process.env, logFd });
+    await runNode([path.join(__dirname, "..", "generate-wiki-table.mjs"), folder, "webp"], { env: process.env, logFd });
     console.log("Done");
   } finally {
     try {

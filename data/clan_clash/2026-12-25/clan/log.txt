@@ -793,3 +793,1014 @@ Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026
 Repo path: data/clan_clash/2026-12-25/clan
 Extensions: .png
 Total images in the table: 47
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.06.406.png
+
+[Skip] Screenshot_2026.12.24_23.54.06.406.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.13.905.png
+
+[Skip] Screenshot_2026.12.24_23.54.13.905.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.20.838.png
+
+[Skip] Screenshot_2026.12.24_23.54.20.838.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.28.806.png
+
+[Skip] Screenshot_2026.12.24_23.54.28.806.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.55.39.239.png
+
+[Skip] Screenshot_2026.12.24_23.55.39.239.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.55.50.055.png
+
+	[Cache] Cleared before LLM call: 1 path(s)
+	[Cache]   - C:\Users\ZsoltTakacs\.lmstudio\.internal\api-prediction-history\packs
+[LLM] Unknown clan name; retrying with a doubled crop centered on the same point
+[LLM] Invalid clan power; retrying with a doubled crop centered on the same point
+{
+  "power": 8300732,
+  "name": "HuN | G-H€ro™",
+  "language": "Unknown",
+  "nameLatin": "HuN | G-H€ro™"
+}
+[Time] LLM extraction: 14328ms
+[Data] wrote C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json (processing 14328ms)
+[Convert] wrote canonical webp: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\008_300_732-HuN_%7C_G-H_ro.webp
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.56.40.605.png
+
+[Skip] Screenshot_2026.12.24_23.56.40.605.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.56.58.255.png
+
+[Skip] Screenshot_2026.12.24_23.56.58.255.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.57.09.238.png
+
+[Skip] Screenshot_2026.12.24_23.57.09.238.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.57.18.388.png
+
+[Skip] Screenshot_2026.12.24_23.57.18.388.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.57.28.138.png
+
+[Skip] Screenshot_2026.12.24_23.57.28.138.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.58.11.705.png
+
+[Skip] Screenshot_2026.12.24_23.58.11.705.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.58.45.772.png
+
+[Skip] Screenshot_2026.12.24_23.58.45.772.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.59.32.256.png
+
+[Skip] Screenshot_2026.12.24_23.59.32.256.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.00.188.png
+
+[Skip] Screenshot_2026.12.25_00.00.00.188.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.08.255.png
+
+[Skip] Screenshot_2026.12.25_00.00.08.255.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.14.655.png
+
+[Skip] Screenshot_2026.12.25_00.00.14.655.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.21.555.png
+
+[Skip] Screenshot_2026.12.25_00.00.21.555.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.01.32.288.png
+
+[Skip] Screenshot_2026.12.25_00.01.32.288.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.01.40.221.png
+
+[Skip] Screenshot_2026.12.25_00.01.40.221.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.03.021.png
+
+[Skip] Screenshot_2026.12.25_00.02.03.021.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.11.788.png
+
+[Skip] Screenshot_2026.12.25_00.02.11.788.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.21.071.png
+
+[Skip] Screenshot_2026.12.25_00.02.21.071.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.36.455.png
+
+[Skip] Screenshot_2026.12.25_00.02.36.455.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.50.888.png
+
+[Skip] Screenshot_2026.12.25_00.02.50.888.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.03.02.055.png
+
+[Skip] Screenshot_2026.12.25_00.03.02.055.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.03.26.471.png
+
+[Skip] Screenshot_2026.12.25_00.03.26.471.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.03.35.671.png
+
+[Skip] Screenshot_2026.12.25_00.03.35.671.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.04.14.021.png
+
+[Skip] Screenshot_2026.12.25_00.04.14.021.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.04.20.455.png
+
+[Skip] Screenshot_2026.12.25_00.04.20.455.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.04.31.688.png
+
+[Skip] Screenshot_2026.12.25_00.04.31.688.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.12.505.png
+
+[Skip] Screenshot_2026.12.25_00.05.12.505.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.19.471.png
+
+[Skip] Screenshot_2026.12.25_00.05.19.471.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.25.154.png
+
+[Skip] Screenshot_2026.12.25_00.05.25.154.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.33.555.png
+
+[Skip] Screenshot_2026.12.25_00.05.33.555.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.39.588.png
+
+[Skip] Screenshot_2026.12.25_00.05.39.588.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.50.921.png
+
+[Skip] Screenshot_2026.12.25_00.05.50.921.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.57.205.png
+
+[Skip] Screenshot_2026.12.25_00.05.57.205.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.06.03.388.png
+
+[Skip] Screenshot_2026.12.25_00.06.03.388.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.06.12.271.png
+
+[Skip] Screenshot_2026.12.25_00.06.12.271.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.01.789.png
+
+[Skip] Screenshot_2026.12.25_00.07.01.789.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.13.588.png
+
+[Skip] Screenshot_2026.12.25_00.07.13.588.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.21.321.png
+
+[Skip] Screenshot_2026.12.25_00.07.21.321.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.30.871.png
+
+[Skip] Screenshot_2026.12.25_00.07.30.871.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.08.00.954.png
+
+[Skip] Screenshot_2026.12.25_00.08.00.954.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.08.07.521.png
+
+[Skip] Screenshot_2026.12.25_00.08.07.521.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.08.12.738.png
+
+[Skip] Screenshot_2026.12.25_00.08.12.738.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\index.html
+Repo path: data/clan_clash/2026-12-25/clan
+Extensions: .png
+Total images in the table: 47
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.06.406.png
+
+[Skip] Screenshot_2026.12.24_23.54.06.406.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.13.905.png
+
+[Skip] Screenshot_2026.12.24_23.54.13.905.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.20.838.png
+
+[Skip] Screenshot_2026.12.24_23.54.20.838.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.28.806.png
+
+[Skip] Screenshot_2026.12.24_23.54.28.806.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.55.39.239.png
+
+[Skip] Screenshot_2026.12.24_23.55.39.239.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.55.50.055.png
+
+[Skip] Screenshot_2026.12.24_23.55.50.055.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.56.40.605.png
+
+[Skip] Screenshot_2026.12.24_23.56.40.605.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.56.58.255.png
+
+[Skip] Screenshot_2026.12.24_23.56.58.255.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.57.09.238.png
+
+[Skip] Screenshot_2026.12.24_23.57.09.238.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.57.18.388.png
+
+[Skip] Screenshot_2026.12.24_23.57.18.388.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.57.28.138.png
+
+[Skip] Screenshot_2026.12.24_23.57.28.138.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.58.11.705.png
+
+[Skip] Screenshot_2026.12.24_23.58.11.705.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.58.45.772.png
+
+[Skip] Screenshot_2026.12.24_23.58.45.772.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.59.32.256.png
+
+[Skip] Screenshot_2026.12.24_23.59.32.256.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.00.188.png
+
+[Skip] Screenshot_2026.12.25_00.00.00.188.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.08.255.png
+
+[Skip] Screenshot_2026.12.25_00.00.08.255.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.14.655.png
+
+[Skip] Screenshot_2026.12.25_00.00.14.655.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.21.555.png
+
+[Skip] Screenshot_2026.12.25_00.00.21.555.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.01.32.288.png
+
+[Skip] Screenshot_2026.12.25_00.01.32.288.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.01.40.221.png
+
+[Skip] Screenshot_2026.12.25_00.01.40.221.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.03.021.png
+
+[Skip] Screenshot_2026.12.25_00.02.03.021.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.11.788.png
+
+[Skip] Screenshot_2026.12.25_00.02.11.788.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.21.071.png
+
+[Skip] Screenshot_2026.12.25_00.02.21.071.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.36.455.png
+
+[Skip] Screenshot_2026.12.25_00.02.36.455.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.50.888.png
+
+[Skip] Screenshot_2026.12.25_00.02.50.888.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.03.02.055.png
+
+[Skip] Screenshot_2026.12.25_00.03.02.055.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.03.26.471.png
+
+[Skip] Screenshot_2026.12.25_00.03.26.471.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.03.35.671.png
+
+[Skip] Screenshot_2026.12.25_00.03.35.671.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.04.14.021.png
+
+[Skip] Screenshot_2026.12.25_00.04.14.021.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.04.20.455.png
+
+[Skip] Screenshot_2026.12.25_00.04.20.455.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.04.31.688.png
+
+[Skip] Screenshot_2026.12.25_00.04.31.688.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.12.505.png
+
+[Skip] Screenshot_2026.12.25_00.05.12.505.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.19.471.png
+
+[Skip] Screenshot_2026.12.25_00.05.19.471.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.25.154.png
+
+[Skip] Screenshot_2026.12.25_00.05.25.154.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.33.555.png
+
+[Skip] Screenshot_2026.12.25_00.05.33.555.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.39.588.png
+
+[Skip] Screenshot_2026.12.25_00.05.39.588.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.50.921.png
+
+[Skip] Screenshot_2026.12.25_00.05.50.921.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.57.205.png
+
+[Skip] Screenshot_2026.12.25_00.05.57.205.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.06.03.388.png
+
+[Skip] Screenshot_2026.12.25_00.06.03.388.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.06.12.271.png
+
+[Skip] Screenshot_2026.12.25_00.06.12.271.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.01.789.png
+
+[Skip] Screenshot_2026.12.25_00.07.01.789.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.13.588.png
+
+[Skip] Screenshot_2026.12.25_00.07.13.588.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.21.321.png
+
+[Skip] Screenshot_2026.12.25_00.07.21.321.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.30.871.png
+
+[Skip] Screenshot_2026.12.25_00.07.30.871.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.08.00.954.png
+
+[Skip] Screenshot_2026.12.25_00.08.00.954.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.08.07.521.png
+
+[Skip] Screenshot_2026.12.25_00.08.07.521.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.08.12.738.png
+
+[Skip] Screenshot_2026.12.25_00.08.12.738.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\index.html
+Repo path: data/clan_clash/2026-12-25/clan
+Extensions: .png
+Total images in the table: 47
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.06.406.png
+
+[Skip] Screenshot_2026.12.24_23.54.06.406.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.13.905.png
+
+[Skip] Screenshot_2026.12.24_23.54.13.905.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.20.838.png
+
+[Skip] Screenshot_2026.12.24_23.54.20.838.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.54.28.806.png
+
+[Skip] Screenshot_2026.12.24_23.54.28.806.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.55.39.239.png
+
+[Skip] Screenshot_2026.12.24_23.55.39.239.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.55.50.055.png
+
+[Skip] Screenshot_2026.12.24_23.55.50.055.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.56.40.605.png
+
+[Skip] Screenshot_2026.12.24_23.56.40.605.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.56.58.255.png
+
+[Skip] Screenshot_2026.12.24_23.56.58.255.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.57.09.238.png
+
+[Skip] Screenshot_2026.12.24_23.57.09.238.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.57.18.388.png
+
+[Skip] Screenshot_2026.12.24_23.57.18.388.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.57.28.138.png
+
+[Skip] Screenshot_2026.12.24_23.57.28.138.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.58.11.705.png
+
+[Skip] Screenshot_2026.12.24_23.58.11.705.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.58.45.772.png
+
+[Skip] Screenshot_2026.12.24_23.58.45.772.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.24_23.59.32.256.png
+
+[Skip] Screenshot_2026.12.24_23.59.32.256.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.00.188.png
+
+[Skip] Screenshot_2026.12.25_00.00.00.188.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.08.255.png
+
+[Skip] Screenshot_2026.12.25_00.00.08.255.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.14.655.png
+
+[Skip] Screenshot_2026.12.25_00.00.14.655.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.00.21.555.png
+
+[Skip] Screenshot_2026.12.25_00.00.21.555.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.01.32.288.png
+
+[Skip] Screenshot_2026.12.25_00.01.32.288.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.01.40.221.png
+
+[Skip] Screenshot_2026.12.25_00.01.40.221.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.03.021.png
+
+[Skip] Screenshot_2026.12.25_00.02.03.021.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.11.788.png
+
+[Skip] Screenshot_2026.12.25_00.02.11.788.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.21.071.png
+
+[Skip] Screenshot_2026.12.25_00.02.21.071.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.36.455.png
+
+[Skip] Screenshot_2026.12.25_00.02.36.455.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.02.50.888.png
+
+[Skip] Screenshot_2026.12.25_00.02.50.888.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.03.02.055.png
+
+[Skip] Screenshot_2026.12.25_00.03.02.055.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.03.26.471.png
+
+[Skip] Screenshot_2026.12.25_00.03.26.471.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.03.35.671.png
+
+[Skip] Screenshot_2026.12.25_00.03.35.671.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.04.14.021.png
+
+[Skip] Screenshot_2026.12.25_00.04.14.021.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.04.20.455.png
+
+[Skip] Screenshot_2026.12.25_00.04.20.455.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.04.31.688.png
+
+[Skip] Screenshot_2026.12.25_00.04.31.688.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.12.505.png
+
+[Skip] Screenshot_2026.12.25_00.05.12.505.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.19.471.png
+
+[Skip] Screenshot_2026.12.25_00.05.19.471.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.25.154.png
+
+[Skip] Screenshot_2026.12.25_00.05.25.154.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.33.555.png
+
+[Skip] Screenshot_2026.12.25_00.05.33.555.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.39.588.png
+
+[Skip] Screenshot_2026.12.25_00.05.39.588.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.50.921.png
+
+[Skip] Screenshot_2026.12.25_00.05.50.921.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.05.57.205.png
+
+[Skip] Screenshot_2026.12.25_00.05.57.205.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.06.03.388.png
+
+[Skip] Screenshot_2026.12.25_00.06.03.388.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.06.12.271.png
+
+[Skip] Screenshot_2026.12.25_00.06.12.271.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.01.789.png
+
+[Skip] Screenshot_2026.12.25_00.07.01.789.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.13.588.png
+
+[Skip] Screenshot_2026.12.25_00.07.13.588.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.21.321.png
+
+[Skip] Screenshot_2026.12.25_00.07.21.321.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.07.30.871.png
+
+[Skip] Screenshot_2026.12.25_00.07.30.871.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.08.00.954.png
+
+[Skip] Screenshot_2026.12.25_00.08.00.954.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.08.07.521.png
+
+[Skip] Screenshot_2026.12.25_00.08.07.521.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Provider: LM Studio
+Model: qwen/qwen3-vl-8b
+Host: http://127.0.0.1:1234
+Clear cache before call: true
+Image: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\Screenshot_2026.12.25_00.08.12.738.png
+
+[Skip] Screenshot_2026.12.25_00.08.12.738.png already present in C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\data.json
+Successfully generated: C:\DEV\workspace\kingdom-clash-duel\data\clan_clash\2026-12-25\clan\index.html
+Repo path: data/clan_clash/2026-12-25/clan
+Extensions: .webp
+Total images in the table: 47

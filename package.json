@@ -25,7 +25,7 @@
     "llm:show-llm-config": "node scripts/llm/show-llm-config.mjs",
     "llm:convert:webp": "node scripts/llm/convert-to-webp.mjs",
     "generate-wiki-table:enemies": "node scripts/generate-wiki-table.mjs data/clan_clash/2026-12-25 webp",
-    "generate-wiki-table:clan": "node scripts/generate-wiki-table.mjs data/clan_clash/2026-12-25/clan jpg png",
+    "generate-wiki-table:clan": "node scripts/generate-wiki-table.mjs data/clan_clash/2026-12-25/clan webp",
     "generate-wiki-table:duels": "node scripts/generate-wiki-matrix.mjs data/clan_clash/2026-12-25/duels jpg png webp --compact --height 600",
     "ocr:enemy:latin": "node scripts/ocr/convert-text-to-latin.mjs",
     "ocr:enemy": "node scripts/ocr/ocr-enemy.mjs",
