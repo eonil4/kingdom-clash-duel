@@ -46,7 +46,7 @@ import path from "path";
 import sharp from "sharp";
 import { WORKSPACE_ROOT } from "./enemy-records.mjs";
 import { isMain } from "./cli.mjs";
-import { escapeHtml, wrapHtmlDocument } from "./html-document.mjs";
+import { decodeFilenameDisplay, escapeHtml } from "./html-document.mjs";
 
 const GITHUB_BASE_URL = "https://raw.githubusercontent.com";
 const GITHUB_USER = "eonil4";
@@ -483,14 +483,16 @@ export function renderMatrixSection({
 
       if (activeCols.length === 0) continue;
 
-    const rowId = toId(row);
-    html += `<h3 id="row-${rowId}"><a href="#row-${rowId}">${escapeHtml(row)}</a></h3>\n`;
+      const displayRow = decodeFilenameDisplay(row);
+      const rowId = toId(displayRow);
+      html += `<h3 id="row-${rowId}"><a href="#row-${rowId}">${escapeHtml(displayRow)}</a></h3>\n`;
       html += '<table style="border-collapse: collapse; white-space: nowrap;">\n';
       html += "  <tr>\n";
       if (!args.compact) {
-        html += `    <th align="center" valign="bottom" scope="col"><sub><b>${escapeHtml(row)}</b></sub></th>\n`;
+        html += `    <th align="center" valign="bottom" scope="col"><sub><b>${escapeHtml(displayRow)}</b></sub></th>\n`;
       }
       for (const col of activeCols) {
+        const displayCol = decodeFilenameDisplay(col);
         const colW = colWidthMap.get(col) ?? fallbackColW;
         const origColW = origColWidthMap.get(col) ?? origFallbackColW;
         const thWidth = colW ? ` width="${colW}"` : "";
@@ -500,7 +502,7 @@ export function renderMatrixSection({
         // establishes an intrinsic min-content width, enabling horizontal table scrolling on GitHub.
         const nbspCount = Math.max(1, Math.round((colW + 20) / 4.1));
         const spacer = `<span class="col-spacer">${"&nbsp;".repeat(nbspCount)}</span>`;
-        html += `    <th align="center" valign="bottom"${thWidth}${thStyle} data-orig-w="${origColW}" scope="col"><sub><b>${escapeHtml(col)}</b></sub><br />${spacer}</th>\n`;
+        html += `    <th align="center" valign="bottom"${thWidth}${thStyle} data-orig-w="${origColW}" scope="col"><sub><b>${escapeHtml(displayCol)}</b></sub><br />${spacer}</th>\n`;
       }
       html += "  </tr>\n";
 
@@ -509,7 +511,7 @@ export function renderMatrixSection({
         html +=
           `    <th align="center" valign="middle" ` +
           `style="writing-mode: vertical-rl; text-orientation: mixed; white-space: nowrap;">` +
-          `<sub><b>${escapeHtml(row)}</b></sub></th>\n`;
+          `<sub><b>${escapeHtml(displayRow)}</b></sub></th>\n`;
       }
 
       for (const col of activeCols) {
@@ -523,7 +525,7 @@ export function renderMatrixSection({
           continue;
         }
         const imageUrl = `${baseUrl}/${encodeURIComponent(file)}`;
-        const alt = path.basename(file, path.extname(file));
+        const alt = decodeFilenameDisplay(path.basename(file, path.extname(file)));
 
         const meta = metaMap.get(file);
         const imgAttrs = buildImgAttrs(meta, args);
@@ -550,22 +552,24 @@ export function renderMatrixSection({
     html += "  <tr>\n";
     html += '    <th align="center" valign="bottom"></th>\n';
     for (const col of cols) {
+      const displayCol = decodeFilenameDisplay(col);
       const colW = colWidthMap.get(col) ?? fallbackColW;
       const origColW = origColWidthMap.get(col) ?? origFallbackColW;
       const thWidth = colW ? ` width="${colW}"` : "";
       const thStyle = colW ? ` style="min-width: ${colW}px;"` : "";
       const nbspCount = Math.max(1, Math.round((colW + 20) / 4.1));
       const spacer = `<span class="col-spacer">${"&nbsp;".repeat(nbspCount)}</span>`;
-      html += `    <th align="center" valign="bottom"${thWidth}${thStyle} data-orig-w="${origColW}" scope="col"><sub><b>${escapeHtml(col)}</b></sub><br />${spacer}</th>\n`;
+      html += `    <th align="center" valign="bottom"${thWidth}${thStyle} data-orig-w="${origColW}" scope="col"><sub><b>${escapeHtml(displayCol)}</b></sub><br />${spacer}</th>\n`;
     }
     html += "  </tr>\n";
 
     for (const row of rows) {
+      const displayRow = decodeFilenameDisplay(row);
       html += "  <tr>\n";
       html +=
         `    <th align="center" valign="middle" scope="row" ` +
         `style="writing-mode: vertical-rl; text-orientation: mixed; white-space: nowrap;">` +
-        `<sub><b>${escapeHtml(row)}</b></sub></th>\n`;
+        `<sub><b>${escapeHtml(displayRow)}</b></sub></th>\n`;
 
       const rowMap = matrixMap.get(row) ?? new Map();
       for (const col of cols) {
@@ -579,7 +583,7 @@ export function renderMatrixSection({
           continue;
         }
         const imageUrl = `${baseUrl}/${encodeURIComponent(file)}`;
-        const alt = path.basename(file, path.extname(file));
+        const alt = decodeFilenameDisplay(path.basename(file, path.extname(file)));
 
         const meta = metaMap.get(file);
         const imgAttrs = buildImgAttrs(meta, args);

@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { WORKSPACE_ROOT } from './enemy-records.mjs';
 import { isMain } from './cli.mjs';
-import { escapeHtml, wrapHtmlDocument } from './html-document.mjs';
+import { decodeFilenameDisplay, escapeHtml } from './html-document.mjs';
 
 // Configuration updated to match the exact working GitHub structure
 const GITHUB_BASE_URL = 'https://raw.githubusercontent.com';
@@ -97,7 +97,7 @@ export function generateWikiTable(targetFolderArg, extensionArg = '.webp') {
     const encodedImageName = encodeURIComponent(imageName);
     const imageUrl = `${baseUrl}/${encodedImageName}`;
 
-    const displayName = path.basename(imageName, path.extname(imageName));
+    const displayName = decodeFilenameDisplay(path.basename(imageName, path.extname(imageName)));
     const safeName = escapeHtml(displayName);
 
     const id = displayName.replace(/[^a-z0-9]+/gi, '-').replace(/^-+|-+$/g, '').toLowerCase();

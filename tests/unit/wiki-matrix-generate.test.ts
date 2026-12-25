@@ -103,6 +103,18 @@ describe("runMatrixGenerator", () => {
     expect(html).toContain("Alfa%23Beta");
   });
 
+  it("decodes reserved filename escapes in labels and alt text, not image URLs", async () => {
+    const dir = await tmpDir();
+    const filename = "Khranitel%27_SF#Boss%7C1.png";
+    await tinyImage(path.join(dir, filename));
+    const result = await runMatrixGenerator(parseArgs([dir, "png", "--view", "enemy"]));
+
+    expect(result.html).toContain('<h3 id="row-boss-1"><a href="#row-boss-1">Boss|1</a></h3>');
+    expect(result.html).toContain("<sub><b>Khranitel'_SF</b></sub>");
+    expect(result.html).toContain('alt="Khranitel\'_SF#Boss|1"');
+    expect(result.html).toContain("Khranitel%2527_SF%23Boss%257C1.png");
+  });
+
   it("renders a single table with and without the frame", async () => {
     const dir = await sampleFolder();
     const framed = await runMatrixGenerator(parseArgs([dir, "--single-table", "--no-slider"]));

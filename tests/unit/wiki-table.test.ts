@@ -42,6 +42,21 @@ describe("generateWikiTable", () => {
     expect(html).not.toContain("c.png");
   });
 
+  it("decodes reserved filename escapes for labels but leaves image URLs encoded", async () => {
+    const dir = await tmpDir();
+    const filename = "006_817_382-Khranitel%27%7C_SF.webp";
+    await fs.writeFile(path.join(dir, filename), "");
+
+    const result = generateWikiTable(dir, ".webp");
+    const html = await fs.readFile(result.outputPath, "utf8");
+
+    expect(html).toContain(
+      `<h3 id="img-006-817-382-khranitel-sf"><a href="#img-006-817-382-khranitel-sf">006_817_382-Khranitel'|_SF</a></h3>`,
+    );
+    expect(html).toContain('alt="006_817_382-Khranitel\'|_SF"');
+    expect(html).toContain("006_817_382-Khranitel%2527%257C_SF.webp");
+  });
+
   it("joins multiple extensions and reports empty folders", async () => {
     const dir = await tmpDir();
     await fs.writeFile(path.join(dir, "a.jpg"), "");

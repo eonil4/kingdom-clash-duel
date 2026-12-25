@@ -1,5 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { escapeHtml, wrapHtmlDocument } from "../../scripts/html-document.mjs";
+import {
+  decodeFilenameDisplay,
+  escapeHtml,
+  wrapHtmlDocument,
+} from "../../scripts/html-document.mjs";
 
 describe("wrapHtmlDocument", () => {
   it("emits a self-describing document around the body", () => {
@@ -23,5 +27,13 @@ describe("escapeHtml", () => {
   it("escapes markup characters", () => {
     expect(escapeHtml('A&B <c> "d"')).toBe("A&amp;B &lt;c&gt; &quot;d&quot;");
     expect(escapeHtml("plain-name")).toBe("plain-name");
+  });
+});
+
+describe("decodeFilenameDisplay", () => {
+  it("decodes filename escapes once and tolerates malformed percent text", () => {
+    expect(decodeFilenameDisplay("Khranitel%27%7C_SF")).toBe("Khranitel'|_SF");
+    expect(decodeFilenameDisplay("literal%2527")).toBe("literal%27");
+    expect(decodeFilenameDisplay("bad%ZZ%27")).toBe("bad%ZZ'");
   });
 });
