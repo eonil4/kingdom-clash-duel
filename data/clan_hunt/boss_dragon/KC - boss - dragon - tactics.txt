@@ -1,3 +1,6 @@
+middle: Calyra
+right: Bone Dragon
+
 preset - [auto off][x1 speed]
 
 ***
