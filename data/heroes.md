@@ -12,16 +12,16 @@
 |:-------------------------------:|:----:|
 | Bumi the Dreamwalker            |   10 |
 | Bone Dragon                     |    9 |
-| Dragon Rider                    |    9 |
-| Drake Terror of the Seas        |    9 |
+| Dragon Rider                    |   11 |
+| Drake Terror of the Seas        |   10 |
 | Edelina, Queen of the Forest    |   10 |
 | Firetamer Anavin                |   10 |
 | Inquisitor Duran                |   10 |
 | Keyra the Water Mage            |   10 |
-| Lirael, Aria of Triumph         |    5 |
+| Lirael, Aria of Triumph         |    6 |
 | Morgana the Dark Mage           |   10 |
 | Ophelia the Spellcaster         |    9 |
-| Plague Lord Morgane             |    7 |
+| Plague Lord Morgane             |    8 |
 | Sigurd the Ice Mage             |    8 |
 | Zaheer the Airlord              |    9 |
 
