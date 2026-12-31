@@ -1,50 +1,30 @@
 /**
- * Clan Clash points / token estimates (placeholder weights until RE confirms).
+ * Clan Clash points and tokens (ClanClashPvpPointsCalculator, 3.4.1).
  */
-import { CLASH_OUTCOME_MULTIPLIERS } from "../constants.mjs";
+const DEFAULT_TOKEN_RATE = 0.00037;
+const DEFAULT_TOKEN_LIMIT = 2000;
 
 /**
- * Placeholder: points from attacker power, enemy power, and units defeated.
+ * points = (enemy power + own power) * share of the enemy power that was defeated
  * @param {{
  *   attackerPower: number,
  *   defenderPower: number,
- *   unitsDefeated: number,
- *   outcome: string,
- *   clanConstants: { pvpClashPointToTokenRate?: number, pvpClashTokenBattleLimit?: number }
+ *   defeatedPower: number,
+ *   clanConstants?: { pvpClashPointToTokenRate?: number, pvpClashTokenBattleLimit?: number },
  * }} args
  */
-export function estimateClashScore(args) {
-  const rate = Number(args.clanConstants?.pvpClashPointToTokenRate) || 0.00037;
-  const limit = Number(args.clanConstants?.pvpClashTokenBattleLimit) || 2000;
-
-  const w1 = 0.00002;
-  const w2 = 0.00001;
-  const w3 = 50;
-  const outcomeMult =
-    CLASH_OUTCOME_MULTIPLIERS[args.outcome] ?? CLASH_OUTCOME_MULTIPLIERS.Defeat;
-
-  const pointsEstimate = Math.max(
-    0,
-    Math.round(
-      outcomeMult *
-        (w1 * args.attackerPower + w2 * args.defenderPower + w3 * args.unitsDefeated),
-    ),
-  );
-
-  const tokenRaw = pointsEstimate * rate;
-  const tokenEstimate = Math.min(limit, Math.round(tokenRaw));
+export function calculateClashScore({ attackerPower, defenderPower, defeatedPower, clanConstants }) {
+  const tokenRate = Number(clanConstants?.pvpClashPointToTokenRate) || DEFAULT_TOKEN_RATE;
+  const tokenBattleLimit = Number(clanConstants?.pvpClashTokenBattleLimit) || DEFAULT_TOKEN_LIMIT;
+  const defeatedShare = defenderPower > 0 ? Math.min(1, defeatedPower / defenderPower) : 0;
+  const points = Math.round((defenderPower + attackerPower) * defeatedShare);
 
   return {
-    pointsEstimate,
-    pointsFormula: "placeholder: outcomeMult*(0.00002*atkPower + 0.00001*defPower + 50*kills)",
-    tokenEstimate,
-    tokenRate: rate,
-    tokenBattleLimit: limit,
-    components: {
-      attackerPower: args.attackerPower,
-      defenderPower: args.defenderPower,
-      unitsDefeated: args.unitsDefeated,
-      outcomeMult,
-    },
+    points,
+    pointsFormula: "round((defenderPower + attackerPower) * defeatedPower / defenderPower)",
+    tokens: Math.max(1, Math.min(tokenBattleLimit, Math.round(points * tokenRate))),
+    tokenRate,
+    tokenBattleLimit,
+    components: { attackerPower, defenderPower, defeatedPower, defeatedShare },
   };
 }
