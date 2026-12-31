@@ -1,1 +1,4 @@
-preset - [auto on][x2 speed]
+preset - [auto off][x2 speed]
+
+***
+04:53 - [auto on]
