@@ -42,6 +42,29 @@ describe("OCR CLI entrypoints", () => {
     }
   });
 
+  it("runs the direct-entrypoint guard when isMain identifies the module", async () => {
+    const previousArgv = process.argv;
+    const scriptPath = path.resolve("scripts/ocr/ocr-enemy-name.mjs");
+    process.argv = [process.argv[0] ?? "node", scriptPath];
+    vi.doMock("../../scripts/cli.mjs", () => ({ isMain: () => true }));
+    const exit = vi.spyOn(process, "exit").mockImplementation(() => undefined as never);
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+
+    try {
+      await import("../../scripts/ocr/ocr-enemy-name.mjs");
+      await vi.waitFor(() => expect(exit).toHaveBeenCalledWith(1));
+      expect(error).toHaveBeenCalledWith(
+        expect.stringContaining("Usage: node scripts/ocr-enemy-name.mjs"),
+      );
+    } finally {
+      process.argv = previousArgv;
+      exit.mockRestore();
+      error.mockRestore();
+      vi.doUnmock("../../scripts/cli.mjs");
+      vi.resetModules();
+    }
+  });
+
   it("reports missing power-image arguments when run as the entry point", async () => {
     const previousArgv = process.argv;
     const scriptPath = path.resolve("scripts/ocr/ocr-enemy-power.mjs");
@@ -130,8 +153,7 @@ describe("OCR CLI entrypoints", () => {
   it("runs name OCR through the default CLI worker factory", async () => {
     const file = await sampleImage();
     const previousArgv = process.argv;
-    const scriptPath = path.resolve("scripts/ocr/ocr-enemy-name.mjs");
-    process.argv = [process.argv[0] ?? "node", scriptPath, file];
+    process.argv = [process.argv[0] ?? "node", path.resolve("scripts/ocr/ocr-enemy-name.mjs"), file];
     const worker = {
       setParameters: vi.fn(async () => {}),
       recognize: vi.fn(async () => ({ data: { text: "Clan|Fighter99", confidence: 90 } })),
@@ -139,6 +161,7 @@ describe("OCR CLI entrypoints", () => {
     };
     const createWorker = vi.fn(async () => worker);
     vi.doMock("tesseract.js", () => ({ createWorker }));
+    vi.doMock("../../scripts/cli.mjs", () => ({ isMain: () => true }));
     const exit = vi.spyOn(process, "exit").mockImplementation(() => undefined as never);
     const log = vi.spyOn(console, "log").mockImplementation(() => {});
 
@@ -154,6 +177,7 @@ describe("OCR CLI entrypoints", () => {
       exit.mockRestore();
       log.mockRestore();
       vi.doUnmock("tesseract.js");
+      vi.doUnmock("../../scripts/cli.mjs");
       vi.resetModules();
     }
   });
